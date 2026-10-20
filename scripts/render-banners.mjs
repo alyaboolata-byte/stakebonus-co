@@ -1,4 +1,4 @@
-import sharp from '/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/sharp/dist/index.mjs';
+import sharp from 'sharp';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
@@ -9,7 +9,7 @@ const assets = path.join(root, 'public/assets');
 const outDir = path.join(assets, 'banners');
 await fs.mkdir(outDir, { recursive: true });
 const run = promisify(execFile);
-const fontPath = '/opt/codex/runtimes/codex-primary-runtime/dependencies/native/libreoffice-headless/libreoffice/share/fonts/truetype/NotoSans-Bold.ttf';
+const fontPath = path.join(assets, 'fonts/NotoSans-Bold.ttf');
 const tmpDir = path.join(root, '.banner-tmp');
 await fs.rm(tmpDir, { recursive: true, force: true });
 await fs.mkdir(tmpDir, { recursive: true });

@@ -1,4 +1,4 @@
-import sharp from '/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/sharp/dist/index.mjs';
+import sharp from 'sharp';
 import path from 'node:path';
 
 const root = path.resolve(import.meta.dirname, '..');

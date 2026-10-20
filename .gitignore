@@ -1,4 +1,5 @@
 .banner-tmp/
 dist/
+node_modules/
 *.tar.gz
 .DS_Store

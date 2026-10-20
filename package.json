@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "dependencies": {
+    "sharp": "^0.34.4"
+  },
   "scripts": {
     "assets": "node scripts/extract-logo.mjs && node scripts/render-banners.mjs",
     "build": "node scripts/build-site.mjs",

@@ -1,0 +1,4 @@
+.banner-tmp/
+dist/
+*.tar.gz
+.DS_Store

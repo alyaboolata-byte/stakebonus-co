@@ -1,0 +1,34 @@
+.intent-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.intent-list li {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #0b2933;
+  color: #d9eef2;
+}
+
+.notice {
+  margin-top: 24px;
+  padding: 20px 24px;
+  border: 1px solid #e8c95b;
+  border-radius: 16px;
+  background: #332d14;
+  color: #fff7d5;
+}
+
+.notice p {
+  margin: 8px 0 0;
+  color: #e8ddac;
+}
+
+@media (max-width: 700px) {
+  .intent-list { grid-template-columns: 1fr; }
+}

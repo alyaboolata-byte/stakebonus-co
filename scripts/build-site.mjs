@@ -482,5 +482,6 @@ const urls = Object.keys(languages).flatMap(code=>[
 ]);
 await write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(u=>`<url><loc>${u}</loc><lastmod>2026-10-21</lastmod></url>`).join('')}</urlset>`);
 await write('robots.txt',`User-agent: *\nAllow: /\nSitemap: ${site.domain}/sitemap.xml\n`);
+await write('50d42c5e639a4d3c9f55b84b1587a1e0.txt','50d42c5e639a4d3c9f55b84b1587a1e0\n');
 console.log(`Built ${urls.length} indexable URLs across ${Object.keys(languages).length} locales`);
 

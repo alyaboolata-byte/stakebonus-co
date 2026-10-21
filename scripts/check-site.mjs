@@ -11,6 +11,7 @@ const html=files.filter(f=>f.endsWith('.html'));
 if(html.length!==222) throw new Error(`Expected 222 HTML files, found ${html.length}`);
 const forbidden=['😀','🎰','🚀','независимый гид','обзорный портал','This page answers a distinct search intent'];
 const locales=['ru','pl','en','pt','uk','hi','uz','kk','tg','de','it','es','tr','az','hy','ro-md','fr'];
+const partnerUrl='https://r1wanhe.com/?p=8lbq';
 const metrics=source=>{
   const main=source.match(/<main>[\s\S]*?<\/main>/)?.[0]||'';
   const plain=main.replace(/<script[\s\S]*?<\/script>/g,' ').replace(/<[^>]+>/g,' ').replace(/&[^;]+;/g,' ');
@@ -23,6 +24,11 @@ for(const file of html){
   const source=await fs.readFile(file,'utf8');
   for(const word of forbidden) if(source.includes(word)) throw new Error(`${word} in ${file}`);
   if(file!==path.join(dist,'index.html')) for(const required of ['rel="canonical"','hreflang="x-default"','application/ld+json','og:image','twitter:card']) if(!source.includes(required)) throw new Error(`${required} missing in ${file}`);
+  if(file!==path.join(dist,'index.html')){
+    const partnerLinks=(source.match(/https:\/\/r1wanhe\.com\/\?p=8lbq/g)||[]).length;
+    if(partnerLinks<4) throw new Error(`${file}: expected at least 4 partner CTA links, found ${partnerLinks}`);
+    if(source.includes('data-pending="true"')) throw new Error(`${file}: partner CTA is still marked pending`);
+  }
 }
 
 const banners=files.filter(f=>/assets\/banners\/.+-(hero|mobile|og)\.webp$/.test(f));

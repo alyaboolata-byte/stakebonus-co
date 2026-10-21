@@ -84,12 +84,7 @@ const rows = (data) => data.map(row => `<tr>${row.map(cell => `<td>${esc(cell)}<
 const table = (heads,data,klass='data-table') => `<div class="table-wrap"><table class="${klass}"><thead><tr>${heads.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows(data)}</tbody></table></div>`;
 const sectionKeyByIndex = ['home','casino','originals','live','casino','bonus','crypto','registration','sports','vip','app','login','faq','faq'];
 const contentFacts = code => { const f=localizedFacts(code); return [f[0],f[2],f[3],f[4]]; };
-const assetName = (key,label) => `${key}-${String(label).normalize('NFKD').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'').toLowerCase()||'stake'}`;
-const colorHash = value => [...String(value)].reduce((sum,char)=>(sum+char.codePointAt(0)*17)%360,0);
-const catalogSvg = (label,key) => {
-  const hue=colorHash(label+key), safe=esc(label), sub=esc(key==='originals'?'Stake Originals':key==='crypto'?'Stake Crypto':key==='sports'?'Stake Sportsbook':key==='vip'?'Stake VIP':'Stake Casino');
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="${safe}"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="hsl(${hue} 62% 24%)"/><stop offset="1" stop-color="#061b23"/></linearGradient><radialGradient id="r"><stop stop-color="hsl(${(hue+38)%360} 88% 68%)" stop-opacity=".82"/><stop offset="1" stop-color="hsl(${hue} 80% 38%)" stop-opacity="0"/></radialGradient></defs><rect width="640" height="400" rx="32" fill="url(#g)"/><circle cx="510" cy="95" r="170" fill="url(#r)"/><path d="M70 278C160 170 247 316 350 180s163-37 226-104" fill="none" stroke="#6ef2dd" stroke-opacity=".32" stroke-width="18"/><path d="M72 76h74v74H72z" rx="18" fill="#6ef2dd" opacity=".16"/><text x="74" y="116" fill="#f8ffff" font-family="Arial,sans-serif" font-weight="800" font-size="24">STAKE</text><text x="74" y="292" fill="#fff" font-family="Arial,sans-serif" font-weight="800" font-size="36">${safe}</text><text x="74" y="332" fill="#9feee2" font-family="Arial,sans-serif" font-size="20">${sub}</text></svg>`;
-};
+const assetSlug = label => String(label).normalize('NFKD').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'').toLowerCase()||'stake';
 
 function richParagraph(code, key, section, term, offset=0){
   const terms=termsFor(code,key,languages[code],deepUi[code]);
@@ -97,9 +92,30 @@ function richParagraph(code, key, section, term, offset=0){
   return sectionCopy(code,section,ordered,offset);
 }
 
-function catalogCards(items, code, key){
+function gameCards(items, code, key){
   const ui=deepUi[code];
-  return `<div class="catalog-grid visual-catalog">${items.map((row)=>{const a=Array.isArray(row)?row:[row,'Stake',''];const label=String(a[0]);return `<article class="catalog-card"><img src="/assets/catalog/${assetName(key,label)}.svg" width="640" height="400" loading="lazy" alt="${esc(label)} — Stake"><div class="catalog-body"><h3>${esc(label)}</h3><p><b>${esc(a[1]||'Stake')}</b>${a[2]?` · ${esc(a[2])}`:''}</p><a href="${hrefFor(code,key)}">${esc(ui[17])}</a></div></article>`}).join('')}</div>`;
+  return `<div class="catalog-grid game-catalog">${items.map((row)=>{const a=Array.isArray(row)?row:[row,'Stake',''];const label=String(a[0]);return `<article class="catalog-card game-card"><a class="catalog-media" href="${hrefFor(code,key)}"><img src="/assets/games/${assetSlug(label)}.webp" width="480" height="640" loading="lazy" alt="${esc(label)} — ${esc(a[1]||'Stake')}"></a><div class="catalog-body"><h3>${esc(label)}</h3><p><b>${esc(a[1]||'Stake')}</b>${a[2]?` · ${esc(a[2])}`:''}</p><a href="${hrefFor(code,key)}">${esc(ui[17])}</a></div></article>`}).join('')}</div>`;
+}
+
+function providerCards(items, code){
+  const ui=deepUi[code];
+  return `<div class="logo-grid">${items.map(row=>{const label=String(Array.isArray(row)?row[0]:row);return `<article class="logo-card"><div class="logo-stage"><img src="/assets/providers/${assetSlug(label)}.webp" width="160" height="160" loading="lazy" alt="${esc(label)} logo"></div><h3>${esc(label)}</h3><a href="${hrefFor(code,'casino')}">${esc(ui[17])}</a></article>`}).join('')}</div>`;
+}
+
+const cryptoIcon = ticker => ticker==='POL'?'matic':ticker.toLowerCase();
+function cryptoCards(items, code){
+  const ui=deepUi[code];
+  return `<div class="coin-catalog">${items.map(([name,ticker,network])=>`<article class="coin-card"><img src="/assets/crypto/${cryptoIcon(ticker)}.webp" width="128" height="128" loading="lazy" alt="${esc(name)} ${esc(ticker)} logo"><div><h3>${esc(name)}</h3><p><b>${esc(ticker)}</b> · ${esc(network)}</p><a href="${hrefFor(code,'crypto')}">${esc(ui[17])}</a></div></article>`).join('')}</div>`;
+}
+
+function vipCards(items, code){
+  const ui=deepUi[code];
+  return `<div class="vip-grid">${items.map(([level,position,benefit])=>`<article class="vip-card vip-${assetSlug(level).replace(/-.*/, '')}"><div class="vip-medallion" aria-hidden="true"><span></span></div><h3>${esc(level)}</h3><p><b>${esc(position)}</b></p><p>${esc(benefit)}</p><a href="${hrefFor(code,'vip')}">${esc(ui[17])}</a></article>`).join('')}</div>`;
+}
+
+function sportCards(items, code){
+  const ui=deepUi[code];
+  return `<div class="sports-catalog">${items.map(label=>`<article class="sport-card"><span class="sport-mark" aria-hidden="true"></span><h3>${esc(label)}</h3><a href="${hrefFor(code,'sports')}">${esc(ui[17])}</a></article>`).join('')}</div>`;
 }
 
 function topicSection(code, key, heading, index, withImage=false){
@@ -120,12 +136,12 @@ function homeContent(code){
   return `<nav class="toc" aria-label="Contents"><strong>${esc(ui[2])}</strong><ul>${topics.map(([k,h],i)=>`<li><a href="#topic-${i}">${esc(h)}</a></li>`).join('')}</ul></nav>
   <section class="section compact"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[2])}</h2><p>${esc(facts[0])} ${esc(languages[code].banner)}.</p></div>${table([ui[20],ui[21]],quickRows)}</section>
   ${topics.map(([k,h],i)=>topicSection(code,k,h,i,i<6)).join('')}
-  <section class="section"><div class="section-head"><p class="eyebrow">Stake Casino</p><h2>${esc(ui[3])}</h2><p>${esc(richParagraph(code,'casino',ui[3],'Stake Casino',2))}</p></div>${catalogCards(casinoGames,code,'casino')}</section>
-  <section class="section"><div class="section-head"><p class="eyebrow">Stake Originals</p><h2>${esc(ui[4])}</h2><p>${esc(richParagraph(code,'originals',ui[4],homeTerms[3],3))}</p></div>${catalogCards(originals,code,'originals')}${table(compactTableHeadings(ui,3),originals.map(([name],i)=>[name,termsFor(code,'originals',languages[code],ui)[(i+1)%9],ui[22]]))}</section>
-  <section class="section"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[6])}</h2><p>${esc(richParagraph(code,'casino',ui[6],homeTerms[4],4))}</p></div>${catalogCards(providers,code,'casino')}</section>
-  <section class="section"><div class="section-head"><p class="eyebrow">Crypto</p><h2>${esc(ui[8])}</h2><p>${esc(richParagraph(code,'crypto',ui[8],homeTerms[5],5))}</p></div>${catalogCards(cryptoAssets,code,'crypto')}${table(compactTableHeadings(ui,3),cryptoAssets.map(([name,ticker,network])=>[name,ticker,network]))}</section>
-  <section class="section"><div class="section-head"><p class="eyebrow">Stake VIP</p><h2>${esc(ui[11])}</h2><p>${esc(richParagraph(code,'vip',ui[11],homeTerms[7],7))}</p></div>${catalogCards(vipLevels,code,'vip')}${table(compactTableHeadings(ui,3),vipLevels.map(([level],i)=>[level,termsFor(code,'vip',languages[code],ui)[(i+1)%9],ui[22]]))}</section>
-  <section class="section"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[10])}</h2><p>${esc(richParagraph(code,'sports',ui[10],homeTerms[6],6))}</p></div>${catalogCards(sports,code,'sports')}${table(compactTableHeadings(ui,3),termsFor(code,'sports',languages[code],ui).slice(1).map((term,i)=>[term,homeTerms[(i+2)%homeTerms.length],ui[22]]))}</section>
+  <section class="section"><div class="section-head"><p class="eyebrow">Stake Casino</p><h2>${esc(ui[3])}</h2><p>${esc(richParagraph(code,'casino',ui[3],'Stake Casino',2))}</p></div>${gameCards(casinoGames,code,'casino')}</section>
+  <section class="section"><div class="section-head"><p class="eyebrow">Stake Originals</p><h2>${esc(ui[4])}</h2><p>${esc(richParagraph(code,'originals',ui[4],homeTerms[3],3))}</p></div>${gameCards(originals,code,'originals')}${table(compactTableHeadings(ui,3),originals.map(([name],i)=>[name,termsFor(code,'originals',languages[code],ui)[(i+1)%9],ui[22]]))}</section>
+  <section class="section"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[6])}</h2><p>${esc(richParagraph(code,'casino',ui[6],homeTerms[4],4))}</p></div>${providerCards(providers,code)}</section>
+  <section class="section"><div class="section-head"><p class="eyebrow">Crypto</p><h2>${esc(ui[8])}</h2><p>${esc(richParagraph(code,'crypto',ui[8],homeTerms[5],5))}</p></div>${cryptoCards(cryptoAssets,code)}${table(compactTableHeadings(ui,3),cryptoAssets.map(([name,ticker,network])=>[name,ticker,network]))}</section>
+  <section class="section"><div class="section-head"><p class="eyebrow">Stake VIP</p><h2>${esc(ui[11])}</h2><p>${esc(richParagraph(code,'vip',ui[11],homeTerms[7],7))}</p></div>${vipCards(vipLevels,code)}${table(compactTableHeadings(ui,3),vipLevels.map(([level],i)=>[level,termsFor(code,'vip',languages[code],ui)[(i+1)%9],ui[22]]))}</section>
+  <section class="section"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[10])}</h2><p>${esc(richParagraph(code,'sports',ui[10],homeTerms[6],6))}</p></div>${sportCards(sports,code)}${table(compactTableHeadings(ui,3),termsFor(code,'sports',languages[code],ui).slice(1).map((term,i)=>[term,homeTerms[(i+2)%homeTerms.length],ui[22]]))}</section>
   <section class="section"><div class="section-head"><p class="eyebrow">FAQ</p><h2>${esc(ui[15])}</h2></div>${faq.map((f,i)=>`<details ${i===0?'open':''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>`;
 }
 
@@ -134,11 +150,12 @@ function intentContent(code,key,title){
   const sectionHeadings = sectionHeadingsFor(code,key,title,languages[code],ui);
   const data = key==='casino'||key==='live'?casinoGames.map(([name,provider])=>[name,provider]):key==='originals'?originals.map(([name],i)=>[name,terms[(i+1)%terms.length]]):key==='crypto'||key==='payments'?cryptoAssets.map(([name,ticker,network])=>[name,ticker,network]):key==='vip'?vipLevels.map(([level],i)=>[level,terms[(i+1)%terms.length]]):key==='sports'?terms.slice(1).map((term,i)=>[term,terms[(i+3)%terms.length]]):terms.slice(0,8).map((term,i)=>[term,terms[(i+2)%terms.length],ui[22]]);
   const faqs=Array.from({length:12},(_,i)=>({q:faqQuestion(code,terms[i%terms.length],i),a:richParagraph(code,key,sectionHeadings[i%sectionHeadings.length],terms[i%terms.length],i)}));
+  const related = key==='casino'||key==='live'||key==='bonus' ? gameCards(casinoGames.slice(0,12),code,key==='live'?'live':'casino') : key==='originals' ? gameCards(originals.slice(0,12),code,'originals') : key==='crypto'||key==='payments' ? cryptoCards(cryptoAssets.slice(0,12),code) : key==='sports' ? sportCards(sports.slice(0,12),code) : key==='vip' ? vipCards(vipLevels,code) : providerCards(providers.slice(0,12),code);
   return `<nav class="toc" aria-label="Contents"><strong>${esc(title)}</strong><ul>${sectionHeadings.map((s,i)=>`<li><a href="#section-${i}">${esc(s)}</a></li>`).join('')}</ul></nav>
   <section class="section media-section"><div><p class="eyebrow">Stake · ${esc(terms[0])}</p><h2>${esc(title)}</h2><p>${esc(richParagraph(code,key,sectionHeadings[0],terms[0],0))}</p></div><figure class="section-visual"><img src="${imageMap[key]}" width="768" height="512" loading="eager" alt="${esc(title)} — Stake"><figcaption>Stake · ${esc(terms.slice(0,3).join(' · '))}</figcaption></figure></section>
   ${sectionHeadings.map((heading,i)=>`<section class="section content-section" id="section-${i}"><div class="section-head"><p class="eyebrow">${esc(terms[i%terms.length])}</p><h2>${esc(heading)}</h2><p>${esc(richParagraph(code,key,heading,terms[i%terms.length],i))}</p></div><div class="feature-grid">${terms.slice(0,3).map((term,j)=>`<article class="feature-card"><h3>${esc(term)} — ${esc(heading)}</h3><p>${esc(richParagraph(code,key,heading,term,i+j+1))}</p><ul>${terms.slice(j+2,j+5).map(item).join('')}</ul></article>`).join('')}</div></section>`).join('')}
   <section class="section"><div class="section-head"><p class="eyebrow">${esc(ui[19])}</p><h2>${esc(ui[18])}: ${esc(title)}</h2></div>${table(compactTableHeadings(ui,data[0]?.length||3),data)}</section>
-  <section class="section"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[17])}</h2></div>${catalogCards((key==='casino'?casinoGames:key==='originals'?originals:key==='crypto'?cryptoAssets:key==='sports'?sports:providers).slice(0,12),code,key)}</section>
+  <section class="section"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[17])}</h2></div>${related}</section>
   <section class="section"><div class="section-head"><p class="eyebrow">FAQ</p><h2>${esc(ui[15])}</h2></div>${faqs.map((f,i)=>`<details ${i===0?'open':''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>`;
 }
 
@@ -192,12 +209,6 @@ ${home ? homeContent(code) : intentContent(code,key,title)}
 async function write(rel, content){ const file=path.join(dist,rel); await fs.mkdir(path.dirname(file),{recursive:true}); await fs.writeFile(file,content); }
 await fs.rm(dist,{recursive:true,force:true}); await fs.mkdir(dist,{recursive:true});
 await fs.cp(publicDir,dist,{recursive:true});
-
-const catalogSets=[['casino',casinoGames],['originals',originals],['casino',providers],['crypto',cryptoAssets],['sports',sports],['vip',vipLevels]];
-for(const [key,items] of catalogSets) for(const row of items){
-  const label=Array.isArray(row)?row[0]:row;
-  await write(`assets/catalog/${assetName(key,label)}.svg`,catalogSvg(label,key));
-}
 
 for (const code of Object.keys(languages)) for (const [key,slug] of site.pages) await write(`${code}/${slug ? `${slug}/` : ''}index.html`,renderPage(code,key));
 

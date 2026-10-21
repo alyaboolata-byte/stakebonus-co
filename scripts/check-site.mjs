@@ -51,8 +51,13 @@ for(const locale of locales) for(const mode of ['hero','mobile','og']){
 }
 const bannerSource=await fs.readFile(path.join(root,'scripts/render-banners.mjs'),'utf8');
 if(!bannerSource.includes('stake-wordmark.png')||!bannerSource.includes('input: logo')) throw new Error('Banner generator must embed the Stake wordmark in every raster output');
-const catalogAssets=files.filter(f=>/assets\/catalog\/.+\.svg$/.test(f));
-if(catalogAssets.length!==102) throw new Error(`Expected 102 original catalog visuals, found ${catalogAssets.length}`);
+const gameAssets=files.filter(f=>/assets\/games\/.+\.webp$/.test(f));
+const providerAssets=files.filter(f=>/assets\/providers\/.+\.webp$/.test(f));
+const cryptoIcons=files.filter(f=>/assets\/crypto\/.+\.webp$/.test(f));
+if(gameAssets.length!==32) throw new Error(`Expected 32 official game covers, found ${gameAssets.length}`);
+if(providerAssets.length!==24) throw new Error(`Expected 24 provider marks, found ${providerAssets.length}`);
+if(cryptoIcons.length!==16) throw new Error(`Expected 16 crypto icons, found ${cryptoIcons.length}`);
+if(files.some(f=>f.includes(`${path.sep}assets${path.sep}catalog${path.sep}`))) throw new Error('Legacy generated catalog artwork must not be shipped');
 
 for(const locale of locales){
   const pages=html.filter(file=>file.includes(`/dist/${locale}/`));
@@ -67,8 +72,8 @@ for(const locale of locales){
     sets.push(tokenSet(source));
     const m=metrics(source),isHome=file===path.join(dist,locale,'index.html');
     if(isHome){
-      if(m.words<3000||m.h2<16||m.h3<30||m.tables<4||m.lists<9||m.faq<12||m.images<100||m.links<100) throw new Error(`${locale} home below editorial floor: ${JSON.stringify(m)}`);
-    }else if(m.words<1200||m.h2<10||m.h3<24||m.tables<1||m.lists<8||m.faq<12||m.images<3) throw new Error(`${file} below intent-page floor: ${JSON.stringify(m)}`);
+      if(m.words<3000||m.h2<16||m.h3<30||m.tables<4||m.lists<9||m.faq<12||m.images<75||m.links<100) throw new Error(`${locale} home below editorial floor: ${JSON.stringify(m)}`);
+    }else if(m.words<1200||m.h2<10||m.h3<24||m.tables<1||m.lists<8||m.faq<12||m.images<2) throw new Error(`${file} below intent-page floor: ${JSON.stringify(m)}`);
     if((source.match(/hreflang=/g)||[]).length<18) throw new Error(`${file}: incomplete hreflang matrix`);
   }
   if(titles.size!==13||descriptions.size!==13||headings.size!==13) throw new Error(`${locale}: titles, descriptions and H1 must be unique`);
@@ -79,4 +84,4 @@ for(const locale of locales){
 
 const sitemap=await fs.readFile(path.join(dist,'sitemap.xml'),'utf8');
 if((sitemap.match(/<url>/g)||[]).length!==221||!sitemap.includes('<lastmod>2026-10-21</lastmod>')) throw new Error('Sitemap URL count or lastmod is incorrect');
-console.log(`Validated ${html.length} HTML pages, 221 indexable URLs, ${banners.length} branded localized banners and all editorial depth floors`);
+console.log(`Validated ${html.length} HTML pages, 221 indexable URLs, ${banners.length} branded localized banners, authentic catalog assets and all editorial depth floors`);

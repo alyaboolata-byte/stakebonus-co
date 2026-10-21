@@ -242,7 +242,128 @@ const partnerAttrs = 'data-partner rel="sponsored nofollow noopener"';
 const registerLink = (code,klass='button primary') => `<a class="${klass}" href="${partnerHref(code)}" ${partnerAttrs}>${esc(languages[code].cta)}</a>`;
 const decisionCta = (code, eyebrow='Stake') => `<aside class="decision-cta"><div><p class="eyebrow">${esc(eyebrow)}</p><strong>${esc(languages[code].banner)}</strong></div>${registerLink(code,'button primary')}</aside>`;
 
+const ruIntentProfiles={
+  home:[
+    'Stake устроен как единый кабинет для казино, собственных быстрых игр, live-столов, спорта и криптовалютного кошелька. Удобнее сразу выбрать нужный раздел, чем пытаться разобраться во всём каталоге с главного экрана.',
+    'Главная страница полезна как карта сервиса: отсюда можно перейти к правилам бонуса, конкретной игре, спортивному рынку, VIP-уровню или инструкции по платежам. Каждый из этих сценариев требует своей проверки.',
+    'Перед регистрацией стоит решить две вещи: какую валюту аккаунта вы будете использовать и зачем открываете платформу. Это снижает вероятность случайно выбрать не ту сеть, игру или предложение.',
+    'На телефоне основные действия помещаются в нижней навигации и меню. До перехода по кнопке проверьте адрес страницы, а после входа — валюту, лимиты и выбранный раздел.',
+    'Я бы не начинал знакомство с яркого баннера. Сначала полезнее открыть правила интересующей функции, посмотреть доступность для аккаунта и только затем принимать решение.',
+    'Материалы на сайте разделены по намерению пользователя: вход не смешан с бонусом, платежи — с играми, а спортивная линия — с казино. Так нужный ответ находится быстрее.'
+  ],
+  bonus:[
+    'Предложение 500% относится к первому криптовалютному депозиту, но крупная цифра в заголовке не раскрывает всех условий. До пополнения нужно открыть карточку акции и проверить валюту, минимальную сумму, лимит начисления и срок.',
+    'Бонусный баланс и основной баланс — не одно и то же. В интерфейсе стоит отдельно посмотреть, куда зачислены средства, какие игры участвуют в отыгрыше и что произойдёт при выводе до выполнения условий.',
+    'Промокод не следует вводить наугад: если поле присутствует, значение и результат активации должны быть видны до депозита. После отправки криптовалюты изменить выбранное предложение обычно уже нельзя.',
+    'Самая частая ошибка — считать процент гарантированной выплатой. Это надбавка с правилами использования, поэтому реальная ценность зависит от требований к обороту, допустимых ставок и срока действия.',
+    'Если условия акции не помещаются на одном экране, сохраните их до активации. Позже будет проще проверить начисление и объяснить поддержке, какой вариант был выбран.',
+    'Для спокойной проверки достаточно пройти путь без оплаты: открыть предложение, выбрать криптовалюту и убедиться, что все ограничения показаны понятным языком. Депозит имеет смысл только после этого.'
+  ],
+  crypto:[
+    'В криптовалютном кошельке главная проверка — совпадение монеты и сети. Одинаковое название токена ещё не означает, что адрес подходит для выбранного блокчейна.',
+    'Адрес лучше копировать кнопкой и затем сверять первые и последние символы. При крупном переводе разумно сначала отправить небольшую тестовую сумму, если комиссии и минимальный депозит это позволяют.',
+    'Скорость зачисления зависит не только от Stake, но и от загрузки сети и числа необходимых подтверждений. Хеш транзакции помогает понять, где именно находится перевод.',
+    'USDT и другие токены могут работать в нескольких сетях. Выбор дешёвой комиссии не спасёт перевод, если сеть отправителя не совпадает с сетью адреса пополнения.',
+    'При выводе проверьте адрес, сеть, минимальную сумму и итог после комиссии. Эти четыре пункта важнее предполагаемого времени обработки.',
+    'Если перевод задержался, не создавайте второй такой же платёж. Сначала найдите транзакцию в блокчейн-обозревателе и подготовьте хеш для поддержки.'
+  ],
+  casino:[
+    'Каталог казино удобнее читать не по обложкам, а по механике. У слота важны правила комбинаций и бонуса, у настольной игры — вариант правил, у live-стола — лимиты и скорость раунда.',
+    'RTP описывает математическую модель длинной дистанции, а не обещание конкретной сессии. Волатильность показывает характер разброса, но тоже не предсказывает следующий результат.',
+    'Перед запуском игры откройте справку и найдите стоимость раунда, таблицу выплат и условия специальной функции. На это уходит меньше минуты, зато исключаются самые дорогие ошибки интерфейса.',
+    'Демо-режим полезен для знакомства с кнопками и механикой, но не меняет случайность и не гарантирует такой же короткой серии в игре на деньги.',
+    'Провайдера стоит проверять вместе с названием: похожие игры могут отличаться полем, лимитами и расчётом бонуса. Карточка конкретной версии важнее общего описания жанра.',
+    'На мобильном экране я бы отдельно проверил видимость общей ставки и кнопки остановки автоигры. Быстрый темп часто влияет на расход сильнее самой темы игры.'
+  ],
+  originals:[
+    'Stake Originals построены вокруг коротких правил, которые игрок настраивает сам: число мин, целевой множитель, риск или момент выхода. Простота интерфейса не означает, что исход становится предсказуемым.',
+    'В Crash и Limbo решение принимается до или во время короткого раунда; в Mines и Dragon Tower риск растёт с каждым дополнительным шагом. Для каждого формата нужен отдельный предел остановки.',
+    'Provably fair позволяет проверить уже завершённый результат через серверный и клиентский seed. Это инструмент аудита раунда, а не подсказка для следующей ставки.',
+    'Автоматический cashout исполняет выбранное условие, но не гарантирует, что множитель успеет до него дойти. Его лучше воспринимать как дисциплину выхода, а не стратегию выигрыша.',
+    'Перед серией зафиксируйте ставку, уровень риска и число раундов. Менять все три параметра после проигрыша — самый быстрый способ потерять контроль над расходом.',
+    'История показывает, что уже произошло, и удобна для сверки расчётов. Использовать её как сигнал «теперь точно должно выпасть» математически неверно.'
+  ],
+  live:[
+    'В live casino важны не только правила игры, но и конкретный стол: студия, лимиты, скорость, язык ведущего и доступные побочные ставки. Эти параметры проверяются до посадки.',
+    'Рулетка, блэкджек и баккара выглядят знакомо, однако варианты правил отличаются. В блэкджеке особенно важны действия дилера, число колод, удвоение и разделение рук.',
+    'Задержка трансляции не должна превращаться в спешку. Если ставка не успела подтвердиться до закрытия окна, лучше пропустить раунд, чем выбирать соседний рынок вслепую.',
+    'Игровые шоу добавляют множители и бонусные сектора, но базовый результат всё равно определяется текущим раундом. История колеса не делает следующий сектор более вероятным.',
+    'На телефоне проверьте качество соединения, ориентацию экрана и видимость таймера. При нестабильной связи не стоит подтверждать ставку в последнюю секунду.',
+    'Перед входом за стол сравните минимальную и максимальную ставку с бюджетом сессии. Подходящий стол — тот, где не приходится менять план ради одного раунда.'
+  ],
+  registration:[
+    'Регистрация начинается с проверки адреса сайта и доступности сервиса для вашей страны. Затем выбираются контактные данные, валюта и пароль — эти решения лучше не принимать на автомате.',
+    'Почта и телефон должны принадлежать пользователю и оставаться доступными: через них приходят коды подтверждения и сообщения о восстановлении аккаунта.',
+    'Валюту аккаунта стоит выбрать до первого депозита. Последующая смена может быть недоступна или потребовать обращения в поддержку.',
+    'Надёжный пароль не используется на других сайтах, а двухфакторная защита включается сразу после создания аккаунта. Код 2FA нельзя передавать даже человеку, который представляется поддержкой.',
+    'Проверка личности может понадобиться не в момент регистрации, а позже. Имя, дата рождения и страна должны совпадать с документами с первого заполнения.',
+    'Если форма показывает ошибку, не создавайте второй аккаунт. Сначала проверьте формат данных и доступность региона, затем используйте официальный канал поддержки.'
+  ],
+  login:[
+    'Для входа используйте тот же способ, который был указан при регистрации: почту или телефон. Перед вводом пароля проверьте домен и защищённое соединение.',
+    'Код двухфакторной защиты действует недолго и вводится только в форме входа. Поддержка не просит пересылать его в чате или сообщении.',
+    'Если пароль не подходит, не перебирайте варианты подряд. Запустите восстановление, проверьте почту и убедитесь, что письмо пришло с ожидаемого адреса.',
+    'После входа с чужого устройства завершите сессию и удалите сохранённые данные. На своём устройстве полезно периодически проверять список активных сеансов.',
+    'Встроенный браузер мессенджера может некорректно сохранять авторизацию. На телефоне надёжнее открыть страницу в обычном Safari или Chrome.',
+    'При подозрении на фишинг ничего не вводите. Закройте страницу, откройте сохранённый официальный адрес и при необходимости смените пароль из аккаунта.'
+  ],
+  app:[
+    'Мобильный доступ Stake чаще всего работает как веб-приложение: сайт открывается в браузере и при желании добавляется на главный экран. Отдельный установочный файл нужен не во всех регионах.',
+    'На iPhone ярлык создаётся через меню «Поделиться», на Android — через меню браузера. Такой ярлык открывает актуальную веб-версию и обновляется вместе с сайтом.',
+    'Перед установкой любого файла проверьте источник и разрешения. Сторонний APK с похожим логотипом не становится официальным приложением.',
+    'Мобильный кошелёк требует той же внимательности к сети и адресу, что и компьютерная версия. Маленький экран — причина перепроверить данные, а не пропускать проверку.',
+    'Биометрия защищает доступ к устройству, но не заменяет уникальный пароль и 2FA аккаунта. Уведомления о входе лучше оставить включёнными.',
+    'Если интерфейс отображается криво, сначала обновите браузер, очистите данные конкретного сайта и заново откройте страницу. Переустановка ярлыка обычно занимает меньше минуты.'
+  ],
+  vip:[
+    'VIP-программа состоит из отдельных уровней, а не одной общей награды. В профиле видны текущая ступень, прогресс и предложения, доступные именно этому аккаунту.',
+    'Rakeback, еженедельные и ежемесячные начисления рассчитываются по своим правилам. Название награды без периода, лимита и способа получения ничего не говорит о её ценности.',
+    'Условия соседнего уровня нельзя автоматически переносить на текущий. Gold, Platinum I и Platinum II имеют разные карточки и отдельную шкалу прогресса.',
+    'Персональное предложение проверяется после входа. Скриншот другого пользователя или старое рекламное описание не подтверждают, что те же условия действуют сейчас.',
+    'Если награда не появилась, подготовьте дату, тип начисления и историю операций. Конкретные данные помогают поддержке быстрее найти причину.',
+    'Не стоит увеличивать активность только ради следующего статуса. Сначала сравните оставшийся прогресс с реальной ценностью доступных преимуществ.'
+  ],
+  sports:[
+    'Спортивную линию лучше начинать не с коэффициента, а с события: турнир, участники, формат и время начала. Только после этого имеет смысл выбирать конкретный рынок.',
+    'Победитель, фора, тотал и статистика игрока описывают разные сценарии. Один прогноз на матч нельзя без проверки переносить сразу на все типы ставок.',
+    'В live важны счёт, время, удаления, состав и реальный рисунок игры. Движение коэффициента само по себе не объясняет, что изменилось на площадке.',
+    'Экспресс увеличивает число условий: ошибка в одном выборе обычно влияет на весь купон. Если аргумент по событию слабый, общий коэффициент не делает его сильнее.',
+    'Перед подтверждением прочитайте турнир, участника, период расчёта и правила овертайма. Похожие рынки часто стоят рядом и рассчитываются по-разному.',
+    'После матча полезно оценить ход анализа отдельно от результата. Один удачный исход не превращает поспешное решение в рабочую систему.'
+  ],
+  payments:[
+    'Пополнение и вывод начинаются с выбора операции, монеты и сети. Ошибка в любом из этих трёх пунктов важнее предполагаемой скорости обработки.',
+    'Для депозита копируйте адрес из активного кошелька Stake и сверяйте его с сетью отправителя. Старый адрес из истории лучше не использовать без повторной проверки.',
+    'При выводе заранее посмотрите минимум, комиссию и сумму, которая фактически уйдёт на внешний кошелёк. Адрес проверяется до подтверждения, а не после.',
+    'Статус транзакции и её хеш дают больше информации, чем таймер ожидания. Если сеть ещё не набрала подтверждения, повторное обращение не ускорит блокчейн.',
+    'Проверка безопасности может занять дополнительное время. Это не повод создавать дубликат вывода или менять реквизиты в середине процесса.',
+    'При вопросе к поддержке подготовьте монету, сеть, сумму, время и хеш. Никому не отправляйте seed-фразу или приватный ключ — они не нужны для поиска платежа.'
+  ],
+  faq:[
+    'Хороший ответ по Stake начинается с контекста: страна, тип аккаунта, выбранная монета, игра или рынок. Без этих деталей общий совет легко оказывается неточным.',
+    'Условия бонуса и лимиты платежей могут зависеть от аккаунта. Финальная проверка всегда выполняется в активной карточке после входа.',
+    'Проблемы входа, платежей и расчёта ставки требуют разных данных. Чем точнее сформулирован вопрос, тем меньше лишних действий придётся повторять.',
+    'Для игры сначала открывают правила конкретной версии, для спорта — правила рынка, для криптовалюты — сеть и хеш транзакции. Универсальной проверки для всех разделов нет.',
+    'Если ответ касается безопасности, приоритет всегда у официального адреса, 2FA и данных внутри аккаунта. Коды, пароль и ключи кошелька не передаются поддержке.',
+    'Материал помогает разобраться в логике раздела, но персональный статус операции виден только после авторизации. Для него нужна история аккаунта.'
+  ]
+};
+
+function ruIntentParagraph(key,section,term,offset=0){
+  const bank=ruIntentProfiles[key]||ruIntentProfiles.home;
+  const base=bank[Math.abs(offset)%bank.length];
+  const tails=[
+    `Я бы начал с пункта «${term}» и только после его проверки переходил к следующему действию.`,
+    `В теме «${section}» особенно важно не подтверждать действие, пока на экране остаётся непонятное поле или условие.`,
+    `На телефоне откройте «${term}» полностью: ключевые детали иногда находятся ниже первого экрана.`,
+    `Практический ориентир для пункта «${term}» — данные текущего аккаунта, а не старый скриншот или чужая инструкция.`,
+    `Если по разделу «${section}» остаётся сомнение, лучше остановиться на этапе проверки и не отправлять платёж или ставку вслепую.`
+  ];
+  return `${base} ${tails[Math.floor(Math.abs(offset)/bank.length)%tails.length]}`;
+}
+
 function richParagraph(code, key, section, term, offset=0){
+  if(code==='ru')return ruIntentParagraph(key,section,term,offset);
   const terms=termsFor(code,key,languages[code],deepUi[code]);
   const ordered=[term,...terms.filter(value=>value!==term)];
   return sectionCopy(code,section,ordered,offset);
@@ -277,7 +398,7 @@ function sportCards(items, code){
 
 function topicSection(code, key, heading, index){
   const ui=deepUi[code], terms=termsFor(code,key,languages[code],ui);
-  return `<section class="section content-section" id="topic-${index}"><div class="section-head"><p class="eyebrow">Stake Casino</p><h2>${esc(heading)}</h2><p>${esc(richParagraph(code,key,heading,terms[0],index))}</p></div><div class="feature-grid">${terms.slice(0,3).map((term,j)=>`<article class="feature-card"><h3>${esc(term)}</h3><p>${esc(richParagraph(code,key,heading,term,index+j+1))}</p><ul>${terms.slice(j+2,j+5).map(item).join('')}</ul></article>`).join('')}</div><a class="text-link" href="${hrefFor(code,key)}">${esc(ui[17])}: ${esc(heading)}</a>${index%2===1?decisionCta(code,heading):''}</section>`;
+  return `<section class="section content-section" id="topic-${index}"><div class="section-head"><p class="eyebrow">Stake Casino</p><h2>${esc(heading)}</h2><p>${esc(richParagraph(code,key,heading,terms[0],index*4))}</p></div><div class="feature-grid">${terms.slice(0,3).map((term,j)=>`<article class="feature-card"><h3>${esc(term)}</h3><p>${esc(richParagraph(code,key,heading,term,index*4+j+1))}</p><ul>${terms.slice(j+2,j+5).map(item).join('')}</ul></article>`).join('')}</div><a class="text-link" href="${hrefFor(code,key)}">${esc(ui[17])}: ${esc(heading)}</a>${index%2===1?decisionCta(code,heading):''}</section>`;
 }
 
 function homeContent(code){
@@ -288,7 +409,7 @@ function homeContent(code){
     [ui[20],'Stake'],[ui[21],'stakebonus.co'],[ui[7],languages[code].banner],[ui[3],`${ui[4]}, ${ui[5]}, ${ui[10]}`],[ui[8],'BTC, ETH, USDT, SOL, DOGE'],[ui[12],languages[code].titles[8]]
   ];
   const homeTerms=termsFor(code,'home',languages[code],ui);
-  const faq=Array.from({length:12},(_,i)=>({q:faqQuestion(code,homeTerms[i%homeTerms.length],i),a:richParagraph(code,sectionKeyByIndex[i%sectionKeyByIndex.length],ui[(i%14)+2],homeTerms[i%homeTerms.length],i)}));
+  const faq=Array.from({length:12},(_,i)=>({q:faqQuestion(code,homeTerms[i%homeTerms.length],i),a:richParagraph(code,sectionKeyByIndex[i%sectionKeyByIndex.length],ui[(i%14)+2],homeTerms[i%homeTerms.length],100+i)}));
   return `<nav class="toc" aria-label="Contents"><strong>${esc(ui[2])}</strong><ul>${topics.map(([k,h],i)=>`<li><a href="#topic-${i}">${esc(h)}</a></li>`).join('')}</ul></nav>
   <section class="section compact"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[2])}</h2><p>${esc(facts[0])} ${esc(languages[code].banner)}.</p></div>${table([ui[20],ui[21]],quickRows)}${decisionCta(code)}</section>
   ${topics.map(([k,h],i)=>topicSection(code,k,h,i)).join('')}
@@ -305,12 +426,12 @@ function intentContent(code,key,title){
   const ui=deepUi[code], bp=pageBlueprints[key], terms=termsFor(code,key,languages[code],ui);
   const sectionHeadings = sectionHeadingsFor(code,key,title,languages[code],ui);
   const data = key==='casino'||key==='live'?casinoGames.map(([name,provider])=>[name,provider]):key==='originals'?originals.map(([name],i)=>[name,terms[(i+1)%terms.length]]):key==='crypto'||key==='payments'?cryptoAssets.map(([name,ticker,network])=>[name,ticker,network]):key==='vip'?vipLevels.map(([level],i)=>[level,terms[(i+1)%terms.length]]):key==='sports'?terms.slice(1).map((term,i)=>[term,terms[(i+3)%terms.length]]):terms.slice(0,8).map((term,i)=>[term,terms[(i+2)%terms.length],ui[22]]);
-  const faqs=Array.from({length:12},(_,i)=>({q:faqQuestion(code,terms[i%terms.length],i),a:richParagraph(code,key,sectionHeadings[i%sectionHeadings.length],terms[i%terms.length],i)}));
+  const faqs=Array.from({length:12},(_,i)=>({q:faqQuestion(code,terms[i%terms.length],i),a:richParagraph(code,key,sectionHeadings[i%sectionHeadings.length],terms[i%terms.length],100+i)}));
   const liveGames=casinoGames.filter(([, , category])=>category.startsWith('Live')||category==='Game show');
   const related = key==='live' ? gameCards(liveGames,code,'live') : key==='casino'||key==='bonus' ? gameCards(casinoGames.slice(0,12),code,'casino') : key==='originals' ? gameCards(originals.slice(0,12),code,'originals') : key==='crypto'||key==='payments' ? cryptoCards(cryptoAssets.slice(0,12),code) : key==='sports' ? sportCards(sports.slice(0,12),code) : key==='vip' ? vipCards(vipLevels,code) : providerCards(providers.slice(0,12),code);
   return `<nav class="toc" aria-label="Contents"><strong>${esc(title)}</strong><ul>${sectionHeadings.map((s,i)=>`<li><a href="#section-${i}">${esc(s)}</a></li>`).join('')}</ul></nav>
-  <section class="section intro-section"><div class="section-head"><p class="eyebrow">Stake · ${esc(terms[0])}</p><h2>${esc(title)}</h2><p>${esc(richParagraph(code,key,sectionHeadings[0],terms[0],0))}</p></div>${decisionCta(code,title)}</section>
-  ${sectionHeadings.map((heading,i)=>`<section class="section content-section" id="section-${i}"><div class="section-head"><p class="eyebrow">${esc(terms[i%terms.length])}</p><h2>${esc(heading)}</h2><p>${esc(richParagraph(code,key,heading,terms[i%terms.length],i))}</p></div><div class="feature-grid">${terms.slice(0,3).map((term,j)=>`<article class="feature-card"><h3>${esc(term)} — ${esc(heading)}</h3><p>${esc(richParagraph(code,key,heading,term,i+j+1))}</p><ul>${terms.slice(j+2,j+5).map(item).join('')}</ul></article>`).join('')}</div>${i%2===1?decisionCta(code,heading):''}</section>`).join('')}
+  <section class="section intro-section"><div class="section-head"><p class="eyebrow">Stake · ${esc(terms[0])}</p><h2>${esc(title)}</h2><p>${esc(richParagraph(code,key,sectionHeadings[0],terms[0],50))}</p></div>${decisionCta(code,title)}</section>
+  ${sectionHeadings.map((heading,i)=>`<section class="section content-section" id="section-${i}"><div class="section-head"><p class="eyebrow">${esc(terms[i%terms.length])}</p><h2>${esc(heading)}</h2><p>${esc(richParagraph(code,key,heading,terms[i%terms.length],10+i*4))}</p></div><div class="feature-grid">${terms.slice(0,3).map((term,j)=>`<article class="feature-card"><h3>${esc(code==='ru'?term:`${term} — ${heading}`)}</h3><p>${esc(richParagraph(code,key,heading,term,11+i*4+j))}</p><ul>${terms.slice(j+2,j+5).map(item).join('')}</ul></article>`).join('')}</div>${i%2===1?decisionCta(code,heading):''}</section>`).join('')}
   <section class="section"><div class="section-head"><p class="eyebrow">${esc(ui[19])}</p><h2>${esc(ui[18])}: ${esc(title)}</h2></div>${table(compactTableHeadings(ui,data[0]?.length||3),data)}</section>
   <section class="section"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[17])}</h2></div>${related}${decisionCta(code,title)}</section>
   <section class="section"><div class="section-head"><p class="eyebrow">FAQ</p><h2>${esc(ui[15])}</h2></div>${faqs.map((f,i)=>`<details ${i===0?'open':''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>`;
@@ -450,7 +571,7 @@ ${langLinks(key)}
 </head><body>
 <header class="site-header"><a class="brand" href="/${code}/" aria-label="Stake Bonus"><img src="/assets/stake-wordmark.png" width="122" height="48" alt="Stake"></a><button class="menu" aria-expanded="false" aria-controls="nav">${esc(ui.menu)}</button><nav id="nav">${nav.map(([k,t])=>`<a href="${hrefFor(code,k)}">${esc(t)}</a>`).join('')}</nav><a class="header-cta" href="${partnerHref(code)}" ${partnerAttrs}>${esc(l.cta)}</a><details class="language"><summary>${esc(l.name)}</summary><div>${localeLinks(key)}</div></details></header>
 <main>
-<section class="hero"><div class="hero-copy"><p class="eyebrow">Stake Casino</p><h1>${esc(title)}</h1><p>${esc(home ? l.lead : sectionCopy(code,title,terms,1))}</p><div class="hero-actions">${registerLink(code)}<a class="button secondary" href="${hrefFor(code,'crypto')}">${esc(l.nav.crypto)}</a></div><div class="trust-row"><span>BTC</span><span>ETH</span><span>USDT</span><span>SOL</span><span>DOGE</span></div></div><a class="hero-banner" href="${partnerHref(code)}" ${partnerAttrs} aria-label="${esc(l.banner)}"><picture><source media="(max-width:700px)" srcset="${mobile}"><img src="${banner}" width="1600" height="900" alt="${esc(l.banner)}" fetchpriority="high"></picture></a></section>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">Stake Casino</p><h1>${esc(title)}</h1><p>${esc(home ? l.lead : richParagraph(code,key,title,terms[0],60))}</p><div class="hero-actions">${registerLink(code)}<a class="button secondary" href="${hrefFor(code,'crypto')}">${esc(l.nav.crypto)}</a></div><div class="trust-row"><span>BTC</span><span>ETH</span><span>USDT</span><span>SOL</span><span>DOGE</span></div></div><a class="hero-banner" href="${partnerHref(code)}" ${partnerAttrs} aria-label="${esc(l.banner)}"><picture><source media="(max-width:700px)" srcset="${mobile}"><img src="${banner}" width="1600" height="900" alt="${esc(l.banner)}" fetchpriority="high"></picture></a></section>
 <section class="ticker" aria-label="Stake"><div>${ui.ticker.map(text=>`<span>${esc(text)}</span>`).join('')}</div></section>
 ${home ? homeContent(code) : intentContent(code,key,title)}
 <section class="final-cta"><img src="/assets/stake-wordmark.png" alt="Stake" width="240"><h2>${esc(l.banner)}</h2>${registerLink(code,'button light')}</section>

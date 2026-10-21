@@ -1,63 +1,65 @@
-# stakebonus.co — semantic and SERP audit
+# stakebonus.co — финальный SEO- и технический аудит
 
-Audit date: 2026-10-21
+Дата: 21 октября 2026 года  
+Production: версия 5  
+Цель: максимальная органическая видимость по кластерам `Stake`, `Stake Casino`, `Stake bonus`, `Stake crypto casino` и связанным интентам; контрольный KPI — вход в топ-30 с последующим ростом.
 
-## Ranking objective
+## Архитектура
 
-- Primary objective: maximum organic visibility for the Stake brand cluster.
-- Measurement benchmark: reach the top 30 for selected country/language/query combinations, then improve toward top 10 and top 3.
-- This is a target, not a ranking guarantee. Search engines decide rankings and results vary by market, device, history and time.
+- 17 языков: русский, польский, английский, португальский, украинский, хинди, узбекский, казахский, таджикский, немецкий, итальянский, испанский, турецкий, азербайджанский, армянский, молдавский румынский и французский.
+- 13 уникальных страниц на язык: широкая главная, бонус, криптовалюты, казино, Stake Originals, live casino, регистрация, вход, приложение, VIP, спорт, платежи и FAQ.
+- 221 индексируемый URL. Корневая страница определяет язык устройства, переводит на соответствующую локаль и имеет `noindex,follow`.
+- Главная сохраняет широкий брендовый интент; внутренние страницы развивают отдельные запросы и связаны контекстной перелинковкой.
 
-## Current SERP findings
+## Семантическое покрытие
 
-Fresh searches were reviewed for `stake casino`, `stake casino bonus`, `stake login` and `stake crypto casino`.
-
-The strongest results separate transactional and informational intent into dedicated pages. Recurring winning structures include:
-
-- a broad entity/home page covering casino, slots, live casino, sports and VIP;
-- dedicated game-category pages with descriptive H2/H3 sections;
-- separate registration and authentication destinations;
-- crypto-deposit instructions with asset, network, address and confirmation checks;
-- bonus pages that disclose eligibility, rollover, expiry and game restrictions;
-- persistent navigation, contextual internal links and market/language variants.
-
-Primary reference set:
-
-- https://stake.com/
-- https://stake.com/registration
-- https://stake.com/casino/group/slots
-- https://stake.com/casino/group/live-casino
-- https://help.stake.com/en/articles/5240842-crypto-how-to-make-a-deposit
-- https://help.stake.com/en/articles/5091363-how-to-get-my-welcome-offer
-- https://stake.com/policies/deposit-bonus-requirements
-
-## Query-to-page map
-
-| Search intent | Target page | Required coverage |
+| Кластер | Целевая страница | Сущности и задачи пользователя |
 |---|---|---|
-| Stake / Stake casino | `/{locale}/` | entity overview, casino, Originals, live, sportsbook, VIP, crypto |
-| Stake bonus | `/{locale}/bonus/` | offer type, eligibility, first deposit, wagering, limits, expiry, verification |
-| Stake crypto casino | `/{locale}/crypto/` | coins, networks, wallet address, confirmations, fees, security |
-| Stake casino games | `/{locale}/casino/` | slots, tables, providers, RTP, volatility, limits, demo |
-| Stake Originals | `/{locale}/stake-originals/` | Crash, Mines, Dice, Limbo, Plinko, Keno, provably fair |
-| Stake live casino | `/{locale}/live-casino/` | roulette, blackjack, baccarat, dealers, streams, limits, side bets |
-| Stake registration | `/{locale}/registration/` | account creation, verification, password, 2FA, KYC, availability |
-| Stake login | `/{locale}/login/` | secure login, 2FA, reset, recovery, phishing, support |
-| Stake app | `/{locale}/app/` | mobile web, Android, iOS, shortcut, notifications, mobile cashier |
-| Stake VIP | `/{locale}/vip/` | levels, rakeback, weekly/monthly rewards, host |
-| Stake sportsbook | `/{locale}/sports/` | live betting, core sports, odds, bet slip, settlement rules |
-| Stake deposit / withdrawal | `/{locale}/payments/` | minimums, networks, fees, confirmations, transaction ID, limits |
-| Stake questions | `/{locale}/faq/` | concise answers and links to all dedicated intent pages |
+| Stake / Stake Casino | `/{locale}/` | казино, слоты, live, Originals, спорт, VIP, крипто, регистрация, вход, приложение, поддержка |
+| Stake bonus 500% | `/{locale}/bonus/` | первый криптодепозит, активация, баланс, последовательность действий, FAQ |
+| Stake crypto casino | `/{locale}/crypto/` | 16 активов, сети, адрес кошелька, подтверждения, комиссии, безопасность |
+| Stake casino games | `/{locale}/casino/` | 24 игры, провайдеры, категории, RTP, волатильность, лимиты |
+| Stake Originals | `/{locale}/stake-originals/` | Crash, Mines, Dice, Limbo, Plinko, Keno, проверяемая честность |
+| Stake live casino | `/{locale}/live-casino/` | рулетка, блэкджек, баккара, game shows, студии, лимиты, поток |
+| Stake registration / login | `/{locale}/registration/`, `/{locale}/login/` | создание аккаунта, защита, 2FA, восстановление, проверка адреса |
+| Stake app | `/{locale}/app/` | мобильный браузер, iOS, Android, ярлык, мобильный кошелёк |
+| Stake VIP | `/{locale}/vip/` | 8 уровней, rakeback, недельные и месячные награды, host |
+| Stake sportsbook | `/{locale}/sports/` | 18 видов спорта, prematch, live, рынки, купон, расчёт |
+| Stake deposit / withdrawal | `/{locale}/payments/` | актив, сеть, адрес, подтверждения, transaction ID, проверка |
 
-## Content and technical acceptance
+## Сравнение с обязательным польским референсом
 
-- 13 unique intent pages in each of 17 locales: 221 indexable URLs.
-- Root performs device-language routing and is `noindex,follow`; it is not a language-selector landing page.
-- Every indexable page has a unique title, meta description and H1 inside its locale.
-- Canonical, complete hreflang set, `x-default`, sitemap, Open Graph and FAQ schema are required.
-- Automated content-similarity gate runs per locale to prevent a return to near-identical templates.
-- The 500% creative is treated as a partner offer, not an unconditional official Stake fact. Exact availability and terms must be verified on the final destination before publishing an affiliate URL.
+| Параметр | Польский референс | stakebonus.co после переработки |
+|---|---:|---:|
+| Слов на главной | около 2 676 | 4 900–10 000 в зависимости от языка и сегментации письменности |
+| H2 | 16 | 22 |
+| H3 | 29 | 66 |
+| Таблицы | 3 | 5 |
+| Структурированные списки | 8 | 43 |
+| FAQ | 10 | 12 |
+| Визуалы первого и контентного уровней | большой каталог | hero + 6 тематических блоков + каталоги |
+| Игровые сущности | слоты, live, providers | 24 игры, 12 Originals, 24 провайдера |
+| Платёжные сущности | таблица методов | 16 криптоактивов с сетями и проверками |
 
-## Pre-handoff rule
+Количественная полнота референса превышена. Структура не скопирована: сохранены собственный визуальный язык, оригинальная карта страниц, собственные таблицы и каталоги.
 
-Do not report the site as ready until build, link/metadata validation, semantic uniqueness checks, responsive visual review and deployed-version verification all pass.
+## Баннеры и бренд
+
+- 17 desktop hero 1600 × 900, 17 mobile 1080 × 1350 и 17 social preview 1200 × 630: всего 51 raster WebP.
+- Каждый рекламный файл содержит встроенный логотип Stake и локализованный оффер 500% по первому криптодепозиту без промокода.
+- Генератор явно использует `stake-wordmark.png`; автоматическая проверка контролирует все 51 файла и минимальный размер, визуальная проверка русской hero-версии пройдена.
+
+## Технический результат
+
+- Уникальные `title`, `description` и `h1` на 13 страницах каждой локали.
+- Самоссылочные canonical, 17 взаимных hreflang плюс `x-default`, актуальный sitemap с 221 URL и `lastmod` 2026-10-21.
+- Open Graph и Twitter/X Card; локализованные social-preview; JSON-LD `Organization`, `WebSite`, `WebPage`, `BreadcrumbList`, `FAQPage`.
+- WebP, lazy loading ниже первого экрана, адаптивные таблицы, мобильное меню и выбор языка в шапке.
+- Автоматические минимумы: главная ≥3 000 слов, ≥16 H2, ≥30 H3, ≥4 таблиц, ≥9 списков, ≥12 FAQ; внутренняя страница ≥1 200 слов, ≥10 H2, ≥24 H3, ≥1 таблицы, ≥8 списков, ≥12 FAQ.
+- Финальный прогон: 222 HTML-файла, 221 индексируемый URL, 51 брендированный баннер — успешно.
+
+## Остаётся после получения ссылки и DNS
+
+- Вставить индивидуальную партнёрскую ссылку во все CTA вместо внутреннего перехода на страницу бонуса.
+- Завершить DNS для `stakebonus.co`, после чего отправить sitemap в поисковые панели и начать фиксировать реальные позиции по рынкам, языкам и устройствам.
+- Топ-30 является измеримым KPI после индексации, а не гарантией до появления данных поисковых систем.

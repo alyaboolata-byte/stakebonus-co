@@ -1,0 +1,15 @@
+{
+  "project": "stakebonus-co",
+  "sites": [
+    {
+      "host": "stakebonus.co",
+      "projectId": "prj_Qm79ClzXMtLdbckMlPkSzEUFdSq6",
+      "key": "9e55a03618cbe3fc0a9b3069f1d70da8",
+      "keyLocation": "https://stakebonus.co/9e55a03618cbe3fc0a9b3069f1d70da8.txt",
+      "markerUrl": "https://stakebonus.co/indexnow-deployment.json",
+      "fallbackUrls": [
+        "https://stakebonus.co/"
+      ]
+    }
+  ]
+}

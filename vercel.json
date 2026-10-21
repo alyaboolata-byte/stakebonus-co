@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "outputDirectory": "dist",
+  "buildCommand": "npm run build && python3 .indexnow/prepare.py dist"
+}

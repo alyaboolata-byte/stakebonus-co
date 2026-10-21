@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "sharp": "^0.34.4"
+    "sharp": "^0.35.5"
   },
   "scripts": {
     "assets": "node scripts/extract-logo.mjs && node scripts/render-banners.mjs",

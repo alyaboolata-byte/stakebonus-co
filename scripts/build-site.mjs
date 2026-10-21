@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { site, languages, localizedFacts } from '../src/site-data.mjs';
-import { casinoGames, originals, providers, cryptoAssets, sports, betTypes, vipLevels, pageBlueprints, deepUi, imageMap } from '../src/content-model.mjs';
+import { casinoGames, originals, providers, cryptoAssets, sports, betTypes, vipLevels, pageBlueprints, deepUi } from '../src/content-model.mjs';
 import { termsFor, sectionHeadingsFor, compactTableHeadings, faqQuestion, sectionCopy } from '../src/localized-depth.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
@@ -118,10 +118,9 @@ function sportCards(items, code){
   return `<div class="sports-catalog">${items.map(label=>`<article class="sport-card"><span class="sport-mark" aria-hidden="true"></span><h3>${esc(label)}</h3><a href="${hrefFor(code,'sports')}">${esc(ui[17])}</a></article>`).join('')}</div>`;
 }
 
-function topicSection(code, key, heading, index, withImage=false){
+function topicSection(code, key, heading, index){
   const ui=deepUi[code], terms=termsFor(code,key,languages[code],ui);
-  const img=withImage?`<figure class="section-visual"><img src="${imageMap[key]||imageMap.home}" width="768" height="512" loading="lazy" alt="${esc(heading)} — Stake"><figcaption>Stake · ${esc(heading)}</figcaption></figure>`:'';
-  return `<section class="section content-section" id="topic-${index}"><div class="section-head"><p class="eyebrow">Stake Casino</p><h2>${esc(heading)}</h2><p>${esc(richParagraph(code,key,heading,terms[0],index))}</p></div>${img}<div class="feature-grid">${terms.slice(0,3).map((term,j)=>`<article class="feature-card"><h3>${esc(term)}</h3><p>${esc(richParagraph(code,key,heading,term,index+j+1))}</p><ul>${terms.slice(j+2,j+5).map(item).join('')}</ul></article>`).join('')}</div><a class="text-link" href="${hrefFor(code,key)}">${esc(ui[17])}: ${esc(heading)}</a></section>`;
+  return `<section class="section content-section" id="topic-${index}"><div class="section-head"><p class="eyebrow">Stake Casino</p><h2>${esc(heading)}</h2><p>${esc(richParagraph(code,key,heading,terms[0],index))}</p></div><div class="feature-grid">${terms.slice(0,3).map((term,j)=>`<article class="feature-card"><h3>${esc(term)}</h3><p>${esc(richParagraph(code,key,heading,term,index+j+1))}</p><ul>${terms.slice(j+2,j+5).map(item).join('')}</ul></article>`).join('')}</div><a class="text-link" href="${hrefFor(code,key)}">${esc(ui[17])}: ${esc(heading)}</a></section>`;
 }
 
 function homeContent(code){
@@ -135,7 +134,7 @@ function homeContent(code){
   const faq=Array.from({length:12},(_,i)=>({q:faqQuestion(code,homeTerms[i%homeTerms.length],i),a:richParagraph(code,sectionKeyByIndex[i%sectionKeyByIndex.length],ui[(i%14)+2],homeTerms[i%homeTerms.length],i)}));
   return `<nav class="toc" aria-label="Contents"><strong>${esc(ui[2])}</strong><ul>${topics.map(([k,h],i)=>`<li><a href="#topic-${i}">${esc(h)}</a></li>`).join('')}</ul></nav>
   <section class="section compact"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[2])}</h2><p>${esc(facts[0])} ${esc(languages[code].banner)}.</p></div>${table([ui[20],ui[21]],quickRows)}</section>
-  ${topics.map(([k,h],i)=>topicSection(code,k,h,i,i<6)).join('')}
+  ${topics.map(([k,h],i)=>topicSection(code,k,h,i)).join('')}
   <section class="section"><div class="section-head"><p class="eyebrow">Stake Casino</p><h2>${esc(ui[3])}</h2><p>${esc(richParagraph(code,'casino',ui[3],'Stake Casino',2))}</p></div>${gameCards(casinoGames,code,'casino')}</section>
   <section class="section"><div class="section-head"><p class="eyebrow">Stake Originals</p><h2>${esc(ui[4])}</h2><p>${esc(richParagraph(code,'originals',ui[4],homeTerms[3],3))}</p></div>${gameCards(originals,code,'originals')}${table(compactTableHeadings(ui,3),originals.map(([name],i)=>[name,termsFor(code,'originals',languages[code],ui)[(i+1)%9],ui[22]]))}</section>
   <section class="section"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[6])}</h2><p>${esc(richParagraph(code,'casino',ui[6],homeTerms[4],4))}</p></div>${providerCards(providers,code)}</section>
@@ -150,9 +149,10 @@ function intentContent(code,key,title){
   const sectionHeadings = sectionHeadingsFor(code,key,title,languages[code],ui);
   const data = key==='casino'||key==='live'?casinoGames.map(([name,provider])=>[name,provider]):key==='originals'?originals.map(([name],i)=>[name,terms[(i+1)%terms.length]]):key==='crypto'||key==='payments'?cryptoAssets.map(([name,ticker,network])=>[name,ticker,network]):key==='vip'?vipLevels.map(([level],i)=>[level,terms[(i+1)%terms.length]]):key==='sports'?terms.slice(1).map((term,i)=>[term,terms[(i+3)%terms.length]]):terms.slice(0,8).map((term,i)=>[term,terms[(i+2)%terms.length],ui[22]]);
   const faqs=Array.from({length:12},(_,i)=>({q:faqQuestion(code,terms[i%terms.length],i),a:richParagraph(code,key,sectionHeadings[i%sectionHeadings.length],terms[i%terms.length],i)}));
-  const related = key==='casino'||key==='live'||key==='bonus' ? gameCards(casinoGames.slice(0,12),code,key==='live'?'live':'casino') : key==='originals' ? gameCards(originals.slice(0,12),code,'originals') : key==='crypto'||key==='payments' ? cryptoCards(cryptoAssets.slice(0,12),code) : key==='sports' ? sportCards(sports.slice(0,12),code) : key==='vip' ? vipCards(vipLevels,code) : providerCards(providers.slice(0,12),code);
+  const liveGames=casinoGames.filter(([, , category])=>category.startsWith('Live')||category==='Game show');
+  const related = key==='live' ? gameCards(liveGames,code,'live') : key==='casino'||key==='bonus' ? gameCards(casinoGames.slice(0,12),code,'casino') : key==='originals' ? gameCards(originals.slice(0,12),code,'originals') : key==='crypto'||key==='payments' ? cryptoCards(cryptoAssets.slice(0,12),code) : key==='sports' ? sportCards(sports.slice(0,12),code) : key==='vip' ? vipCards(vipLevels,code) : providerCards(providers.slice(0,12),code);
   return `<nav class="toc" aria-label="Contents"><strong>${esc(title)}</strong><ul>${sectionHeadings.map((s,i)=>`<li><a href="#section-${i}">${esc(s)}</a></li>`).join('')}</ul></nav>
-  <section class="section media-section"><div><p class="eyebrow">Stake · ${esc(terms[0])}</p><h2>${esc(title)}</h2><p>${esc(richParagraph(code,key,sectionHeadings[0],terms[0],0))}</p></div><figure class="section-visual"><img src="${imageMap[key]}" width="768" height="512" loading="eager" alt="${esc(title)} — Stake"><figcaption>Stake · ${esc(terms.slice(0,3).join(' · '))}</figcaption></figure></section>
+  <section class="section intro-section"><div class="section-head"><p class="eyebrow">Stake · ${esc(terms[0])}</p><h2>${esc(title)}</h2><p>${esc(richParagraph(code,key,sectionHeadings[0],terms[0],0))}</p></div></section>
   ${sectionHeadings.map((heading,i)=>`<section class="section content-section" id="section-${i}"><div class="section-head"><p class="eyebrow">${esc(terms[i%terms.length])}</p><h2>${esc(heading)}</h2><p>${esc(richParagraph(code,key,heading,terms[i%terms.length],i))}</p></div><div class="feature-grid">${terms.slice(0,3).map((term,j)=>`<article class="feature-card"><h3>${esc(term)} — ${esc(heading)}</h3><p>${esc(richParagraph(code,key,heading,term,i+j+1))}</p><ul>${terms.slice(j+2,j+5).map(item).join('')}</ul></article>`).join('')}</div></section>`).join('')}
   <section class="section"><div class="section-head"><p class="eyebrow">${esc(ui[19])}</p><h2>${esc(ui[18])}: ${esc(title)}</h2></div>${table(compactTableHeadings(ui,data[0]?.length||3),data)}</section>
   <section class="section"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[17])}</h2></div>${related}</section>

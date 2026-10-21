@@ -44,7 +44,6 @@ export const pageBlueprints = {
   payments:{hero:['Stake deposits','Stake withdrawals','crypto payment checks'],sections:['Wallet overview','Crypto deposit','Crypto withdrawal','Minimums and limits','Network fees','Confirmation time','Transaction ID','Security review'],table:['Operation','Critical data','Typical status','Resolution'],steps:['Open the wallet','Choose deposit or withdrawal','Select asset and network','Verify every address character','Confirm and track the transaction']},
   faq:{hero:['Stake questions','casino and bonus answers','account and payments'],sections:['Stake Casino','500% offer','Account access','Crypto deposits','Withdrawals','Games and fairness','VIP rewards','Mobile access'],table:['Topic','Short answer','Detailed page'],steps:['Choose a question','Read the short answer','Open the detailed page','Verify current account data','Use official support when account-specific']}
 };
-
 const baseLabels = ['Official Stake website','Updated','Quick facts','Casino games','Stake Originals','Live casino','Game providers','500% crypto bonus','Cryptocurrency payments','Registration and login','Sportsbook','VIP Club','Mobile app','Security','Customer support','Frequently asked questions','Open official website','Learn more','Step by step','Important checks','Category','Details','Availability','Action'];
 
 export const deepUi = {
@@ -65,8 +64,4 @@ export const deepUi = {
   hy:['Stake-ի պաշտոնական կայք','Թարմացվել է','Կարճ տեղեկություն','Կազինո խաղեր','Stake Originals','Կենդանի կազինո','Խաղերի մատակարարներ','500% կրիպտո բոնուս','Կրիպտո վճարումներ','Գրանցում և մուտք','Սպորտային խաղադրույքներ','VIP ակումբ','Բջջային հավելված','Անվտանգություն','Աջակցություն','Հաճախակի հարցեր','Բացել պաշտոնական կայքը','Ավելին','Քայլ առ քայլ','Կարևոր ստուգումներ','Կատեգորիա','Մանրամասներ','Հասանելիություն','Գործողություն'],
   'ro-md':['Site-ul oficial Stake','Actualizat','Informații rapide','Jocuri de cazino','Stake Originals','Cazino live','Furnizori de jocuri','Bonus cripto de 500%','Plăți în criptomonede','Înregistrare și autentificare','Pariuri sportive','Club VIP','Aplicație mobilă','Securitate','Asistență','Întrebări frecvente','Deschide site-ul oficial','Află mai multe','Pas cu pas','Verificări importante','Categorie','Detalii','Disponibilitate','Acțiune'],
   fr:['Site officiel de Stake','Mis à jour','Informations essentielles','Jeux de casino','Stake Originals','Casino en direct','Fournisseurs de jeux','Bonus crypto de 500 %','Paiements en cryptomonnaie','Inscription et connexion','Paris sportifs','Club VIP','Application mobile','Sécurité','Assistance','Questions fréquentes','Ouvrir le site officiel','En savoir plus','Étapes détaillées','Vérifications importantes','Catégorie','Détails','Disponibilité','Action']
-};
-
-export const imageMap = {
-  casino:'/assets/editorial/slots.webp',live:'/assets/editorial/live.webp',originals:'/assets/editorial/originals.webp',sports:'/assets/editorial/sports.webp',vip:'/assets/editorial/vip.webp',crypto:'/assets/editorial/crypto.webp',payments:'/assets/editorial/crypto.webp',bonus:'/assets/editorial/crypto.webp',registration:'/assets/editorial/vip.webp',login:'/assets/editorial/vip.webp',app:'/assets/editorial/crypto.webp',faq:'/assets/editorial/live.webp',home:'/assets/editorial/slots.webp'
 };

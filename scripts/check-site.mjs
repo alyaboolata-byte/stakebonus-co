@@ -25,6 +25,7 @@ const jaccard=(a,b)=>{let overlap=0;for(const token of a)if(b.has(token))overlap
 for(const file of html){
   const source=await fs.readFile(file,'utf8');
   for(const word of forbidden) if(source.includes(word)) throw new Error(`${word} in ${file}`);
+  if(source.includes('/assets/editorial/')||source.includes('section-visual')) throw new Error(`Generic editorial artwork found in ${file}`);
   if(/class="(?:index|card-no)"/.test(source)) throw new Error(`Decorative numbering found in ${file}`);
   if(/<nav class="toc"[\s\S]*?<ol>/.test(source)) throw new Error(`Numbered contents navigation found in ${file}`);
   if(file!==path.join(dist,'index.html')) for(const required of ['rel="canonical"','hreflang="x-default"','application/ld+json','og:image','twitter:card']) if(!source.includes(required)) throw new Error(`${required} missing in ${file}`);
@@ -72,7 +73,7 @@ for(const locale of locales){
     sets.push(tokenSet(source));
     const m=metrics(source),isHome=file===path.join(dist,locale,'index.html');
     if(isHome){
-      if(m.words<3000||m.h2<16||m.h3<30||m.tables<4||m.lists<9||m.faq<12||m.images<75||m.links<100) throw new Error(`${locale} home below editorial floor: ${JSON.stringify(m)}`);
+      if(m.words<3000||m.h2<16||m.h3<30||m.tables<4||m.lists<9||m.faq<12||m.images<78||m.links<100) throw new Error(`${locale} home below editorial floor: ${JSON.stringify(m)}`);
     }else if(m.words<1200||m.h2<10||m.h3<24||m.tables<1||m.lists<8||m.faq<12||m.images<2) throw new Error(`${file} below intent-page floor: ${JSON.stringify(m)}`);
     if((source.match(/hreflang=/g)||[]).length<18) throw new Error(`${file}: incomplete hreflang matrix`);
   }

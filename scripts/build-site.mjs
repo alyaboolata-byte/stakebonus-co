@@ -335,7 +335,28 @@ function renderDetailPage(code,type,entity){
   const entityTerms=isGame?[label,entity[1],...baseTerms]:type==='vip'?[label,...baseTerms]:[label,...baseTerms];
   const terms=[...new Set(entityTerms.filter(Boolean))];
   const detailCopy=(section,index)=>code==='ru'?ruDetailParagraph(type,label,entity,index):sectionCopy(code,section,terms,index);
-  const sectionHeadings=[
+  const sectionHeadings=code==='ru'?(type==='games'?[
+    `Как устроена ${label}`,
+    `Главная механика ${label}`,
+    `Бонусные функции и особенности`,
+    `Ставка, темп и длина сессии`,
+    `${label} на телефоне`,
+    `Что проверить до запуска`
+  ]:type==='sports'?[
+    `Что влияет на рынок ${label}`,
+    `Прематч: от события к исходу`,
+    `Live: что меняется по ходу события`,
+    `Как выбрать подходящий рынок`,
+    `Проверка купона перед ставкой`,
+    `Ошибки, которых можно избежать`
+  ]:[
+    `Что означает уровень ${label}`,
+    `Место ${label} в VIP-программе`,
+    `Прогресс и переход на следующую ступень`,
+    `Какие награды проверять в аккаунте`,
+    `Как выглядит уровень на телефоне`,
+    `Что делать при вопросе по начислению`
+  ]):[
     `${frame[0]} ${label}`,
     `${ui[18]}: ${terms[1]}`,
     `${ui[19]}: ${terms[2]}`,
@@ -343,6 +364,7 @@ function renderDetailPage(code,type,entity){
     `${ui[21]}: ${terms[4]}`,
     `${ui[23]}: ${terms[5]}`
   ];
+  const ruCardHeadings=type==='games'?['Механика раунда','Бонус и специальные символы','Практичный контроль ставки']:type==='sports'?['Контекст события','Прематч и статистика','Live и проверка купона']:['Статус аккаунта','Прогресс уровня','Награды и условия'];
   const faqs=code==='ru'?ruDetailFaq(type,label,entity):Array.from({length:8},(_,i)=>({q:faqQuestion(code,terms[i%terms.length],i),a:sectionCopy(code,label,[terms[i%terms.length],...terms],i)}));
   const description=(code==='ru'?`${title}. ${detailCopy(label,0)}`:`${title}: ${terms.slice(1,6).join(', ')}. ${sectionCopy(code,label,terms,2)}`).slice(0,190);
   const canonical=`${site.domain}${detailHref(code,type,label)}`;
@@ -373,7 +395,7 @@ ${detailLangLinks(type,label)}
 <section class="detail-hero"><div><p class="eyebrow">Stake ${esc(categoryTitle)}</p><h1>${esc(title)}</h1><p>${esc(detailCopy(label,0))}</p><div class="hero-actions">${registerLink(code)}<a class="button secondary" href="${hrefFor(code,parentKey)}">${esc(categoryTitle)}</a></div></div>${visual}</section>
 ${decisionCta(code,label)}
 <section class="section compact"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(frame[0])} ${esc(label)}</h2><p>${esc(detailCopy(label,1))}</p></div>${table([ui[20],ui[21]],facts)}</section>
-${sectionHeadings.map((heading,i)=>`<section class="section content-section" id="detail-${i}"><div class="section-head"><p class="eyebrow">${esc(terms[i%terms.length])}</p><h2>${esc(heading)}</h2><p>${esc(detailCopy(heading,i+2))}</p></div><div class="feature-grid">${terms.slice(1,4).map((term,j)=>`<article class="feature-card"><h3>${esc(term)}</h3><p>${esc(code==='ru'?ruDetailParagraph(type,label,entity,i+j+3):sectionCopy(code,term,[term,...terms],i+j+3))}</p><ul>${terms.slice(j+3,j+6).map(item).join('')}</ul></article>`).join('')}</div>${i%2===1?decisionCta(code,label):''}</section>`).join('')}
+${sectionHeadings.map((heading,i)=>`<section class="section content-section" id="detail-${i}"><div class="section-head"><p class="eyebrow">${esc(code==='ru'?label:terms[i%terms.length])}</p><h2>${esc(heading)}</h2><p>${esc(detailCopy(heading,i+2))}</p></div><div class="feature-grid">${terms.slice(1,4).map((term,j)=>`<article class="feature-card"><h3>${esc(code==='ru'?ruCardHeadings[j]:term)}</h3><p>${esc(code==='ru'?ruDetailParagraph(type,label,entity,i+j+3):sectionCopy(code,term,[term,...terms],i+j+3))}</p><ul>${terms.slice(j+3,j+6).map(item).join('')}</ul></article>`).join('')}</div>${i%2===1?decisionCta(code,label):''}</section>`).join('')}
 <section class="section"><div class="section-head"><p class="eyebrow">Stake</p><h2>${esc(ui[17])}: ${esc(categoryTitle)}</h2></div>${related}${decisionCta(code,label)}</section>
 <section class="section"><div class="section-head"><p class="eyebrow">FAQ</p><h2>${esc(ui[15])}: ${esc(label)}</h2></div>${faqs.map((f,i)=>`<details ${i===0?'open':''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>
 <section class="final-cta"><img src="/assets/stake-wordmark.png" alt="Stake" width="240"><h2>${esc(l.banner)}</h2>${registerLink(code,'button light')}</section>

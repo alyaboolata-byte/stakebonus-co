@@ -9,13 +9,15 @@ await walk(dist);
 
 const html=files.filter(f=>f.endsWith('.html'));
 if(html.length!==222) throw new Error(`Expected 222 HTML files, found ${html.length}`);
-const forbidden=['😀','🎰','🚀','независимый гид','обзорный портал','This page answers a distinct search intent'];
+const publicPaths=new Set(files.map(file=>'/'+path.relative(dist,file).split(path.sep).join('/')));
+const forbidden=['😀','🎰','🚀','независимый гид','обзорный портал','This page answers a distinct search intent','undefined'];
+const englishLeak=/\b(?:casino lobby|welcome offer|first crypto deposit|wagering requirement|eligible games|bonus balance|wallet address|blockchain confirmations|withdrawal fee|table games|game providers|bet limits|demo mode|secure login|account access|supported crypto|password reset|session security|mobile website|weekly bonus|monthly bonus|settlement rules|network fee|sportsbook overview|prematch markets|online slots|offer overview|how to activate|deposit sequence|common mistakes)\b/i;
 const locales=['ru','pl','en','pt','uk','hi','uz','kk','tg','de','it','es','tr','az','hy','ro-md','fr'];
 const partnerUrl='https://r1wanhe.com/?p=8lbq';
 const metrics=source=>{
   const main=source.match(/<main>[\s\S]*?<\/main>/)?.[0]||'';
   const plain=main.replace(/<script[\s\S]*?<\/script>/g,' ').replace(/<[^>]+>/g,' ').replace(/&[^;]+;/g,' ');
-  return {words:(plain.match(/[\p{L}\p{N}]+/gu)||[]).length,h2:(main.match(/<h2/g)||[]).length,h3:(main.match(/<h3/g)||[]).length,tables:(main.match(/<table/g)||[]).length,lists:(main.match(/<(?:ul|ol)[ >]/g)||[]).length,faq:(main.match(/<details/g)||[]).length,images:(main.match(/<img/g)||[]).length};
+  return {words:(plain.match(/[\p{L}\p{N}]+/gu)||[]).length,h2:(main.match(/<h2/g)||[]).length,h3:(main.match(/<h3/g)||[]).length,tables:(main.match(/<table/g)||[]).length,lists:(main.match(/<(?:ul|ol)[ >]/g)||[]).length,faq:(main.match(/<details/g)||[]).length,images:(main.match(/<img/g)||[]).length,links:(main.match(/<a\b/g)||[]).length};
 };
 const tokenSet=text=>new Set((text.match(/<main>[\s\S]*?<\/main>/)?.[0]||'').replace(/<[^>]+>/g,' ').toLowerCase().match(/[\p{L}\p{N}]+/gu)||[]);
 const jaccard=(a,b)=>{let overlap=0;for(const token of a)if(b.has(token))overlap++;return overlap/(a.size+b.size-overlap)};
@@ -24,11 +26,19 @@ for(const file of html){
   const source=await fs.readFile(file,'utf8');
   for(const word of forbidden) if(source.includes(word)) throw new Error(`${word} in ${file}`);
   if(/class="(?:index|card-no)"/.test(source)) throw new Error(`Decorative numbering found in ${file}`);
+  if(/<nav class="toc"[\s\S]*?<ol>/.test(source)) throw new Error(`Numbered contents navigation found in ${file}`);
   if(file!==path.join(dist,'index.html')) for(const required of ['rel="canonical"','hreflang="x-default"','application/ld+json','og:image','twitter:card']) if(!source.includes(required)) throw new Error(`${required} missing in ${file}`);
   if(file!==path.join(dist,'index.html')){
     const partnerLinks=(source.match(/https:\/\/r1wanhe\.com\/\?p=8lbq/g)||[]).length;
     if(partnerLinks<4) throw new Error(`${file}: expected at least 4 partner CTA links, found ${partnerLinks}`);
     if(source.includes('data-pending="true"')) throw new Error(`${file}: partner CTA is still marked pending`);
+  }
+  for(const match of source.matchAll(/href="([^"]+)"/g)){
+    const href=match[1];
+    if(!href.startsWith('/')||href.startsWith('//')) continue;
+    const clean=href.split(/[?#]/)[0];
+    const target=clean.endsWith('/')?`${clean}index.html`:clean;
+    if(!publicPaths.has(target)) throw new Error(`${file}: broken internal link ${href}`);
   }
 }
 
@@ -41,6 +51,8 @@ for(const locale of locales) for(const mode of ['hero','mobile','og']){
 }
 const bannerSource=await fs.readFile(path.join(root,'scripts/render-banners.mjs'),'utf8');
 if(!bannerSource.includes('stake-wordmark.png')||!bannerSource.includes('input: logo')) throw new Error('Banner generator must embed the Stake wordmark in every raster output');
+const catalogAssets=files.filter(f=>/assets\/catalog\/.+\.svg$/.test(f));
+if(catalogAssets.length!==102) throw new Error(`Expected 102 original catalog visuals, found ${catalogAssets.length}`);
 
 for(const locale of locales){
   const pages=html.filter(file=>file.includes(`/dist/${locale}/`));
@@ -48,13 +60,14 @@ for(const locale of locales){
   const titles=new Set(),descriptions=new Set(),headings=new Set(),sets=[];
   for(const file of pages){
     const source=await fs.readFile(file,'utf8');
+    if(locale!=='en'&&englishLeak.test(source)) throw new Error(`${file}: untranslated English content fragment`);
     titles.add(source.match(/<title>(.*?)<\/title>/s)?.[1]);
     descriptions.add(source.match(/<meta name="description" content="(.*?)">/s)?.[1]);
     headings.add(source.match(/<h1>(.*?)<\/h1>/s)?.[1]);
     sets.push(tokenSet(source));
     const m=metrics(source),isHome=file===path.join(dist,locale,'index.html');
     if(isHome){
-      if(m.words<3000||m.h2<16||m.h3<30||m.tables<4||m.lists<9||m.faq<12||m.images<8) throw new Error(`${locale} home below editorial floor: ${JSON.stringify(m)}`);
+      if(m.words<3000||m.h2<16||m.h3<30||m.tables<4||m.lists<9||m.faq<12||m.images<100||m.links<100) throw new Error(`${locale} home below editorial floor: ${JSON.stringify(m)}`);
     }else if(m.words<1200||m.h2<10||m.h3<24||m.tables<1||m.lists<8||m.faq<12||m.images<3) throw new Error(`${file} below intent-page floor: ${JSON.stringify(m)}`);
     if((source.match(/hreflang=/g)||[]).length<18) throw new Error(`${file}: incomplete hreflang matrix`);
   }

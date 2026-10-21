@@ -23,6 +23,7 @@ const jaccard=(a,b)=>{let overlap=0;for(const token of a)if(b.has(token))overlap
 for(const file of html){
   const source=await fs.readFile(file,'utf8');
   for(const word of forbidden) if(source.includes(word)) throw new Error(`${word} in ${file}`);
+  if(/class="(?:index|card-no)"/.test(source)) throw new Error(`Decorative numbering found in ${file}`);
   if(file!==path.join(dist,'index.html')) for(const required of ['rel="canonical"','hreflang="x-default"','application/ld+json','og:image','twitter:card']) if(!source.includes(required)) throw new Error(`${required} missing in ${file}`);
   if(file!==path.join(dist,'index.html')){
     const partnerLinks=(source.match(/https:\/\/r1wanhe\.com\/\?p=8lbq/g)||[]).length;

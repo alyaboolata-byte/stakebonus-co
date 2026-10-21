@@ -50,6 +50,13 @@ const common = {
   fr: ['Français', 'Casino', 'Bonus', 'Crypto', 'Jeux', 'VIP', 'Sports', 'Obtenir le bonus', 'Bonus de 500 % sur le premier dépôt crypto', 'Les bonus, paiements crypto, jeux, connexion, application, VIP et paris sportifs de Stake Casino sont présentés sur des pages distinctes.', 'Ce que propose Stake', 'Comment commencer', 'Opérations crypto', 'Jeux et fonctions', 'Questions fréquentes', 'Ouvrir l’offre']
 };
 
+const registerLabels = {
+  ru:'Регистрация', pl:'Zarejestruj się', en:'Register', pt:'Cadastrar-se', uk:'Реєстрація',
+  hi:'रजिस्टर करें', uz:'Ro‘yxatdan o‘tish', kk:'Тіркелу', tg:'Сабти ном', de:'Registrieren',
+  it:'Registrati', es:'Registrarse', tr:'Kayıt ol', az:'Qeydiyyat', hy:'Գրանցվել',
+  'ro-md':'Înregistrează-te', fr:'S’inscrire'
+};
+
 const locales = [
   ['ru','ru-RU'],['pl','pl-PL'],['en','en-US'],['pt','pt-PT'],['uk','uk-UA'],['hi','hi-IN'],['uz','uz-UZ'],['kk','kk-KZ'],['tg','tg-TJ'],['de','de-DE'],['it','it-IT'],['es','es-ES'],['tr','tr-TR'],['az','az-AZ'],['hy','hy-AM'],['ro-md','ro-MD'],['fr','fr-FR']
 ];
@@ -59,8 +66,8 @@ export const languages = Object.fromEntries(locales.map(([code, lang]) => {
   return [code, {
     code, lang, name: c[0], titles: titles[code],
     nav: { casino:c[1], bonus:c[2], crypto:c[3], games:c[4], vip:c[5], sports:c[6] },
-    cta:c[7], banner:c[8], lead:c[9],
-    sections: [c[10],c[11],c[12],c[13],c[14]], offer:c[15]
+    cta:registerLabels[code], banner:c[8], lead:c[9],
+    sections: [c[10],c[11],c[12],c[13],c[14]], offer:registerLabels[code]
   }];
 }));
 

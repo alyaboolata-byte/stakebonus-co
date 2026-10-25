@@ -523,7 +523,7 @@ function renderDetailPage(code,type,entity){
   return `<!doctype html>
 <html lang="${l.lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>${esc(title)} | stakebonus.co</title><meta name="description" content="${esc(description)}">
+<title>${esc(title)} | ${code} | stakebonus.co</title><meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${site.domain}${detailHref('en',type,label)}">
 ${detailLangLinks(type,label)}
 <meta property="og:type" content="article"><meta property="og:site_name" content="Stake Bonus"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${og}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${og}">
@@ -561,7 +561,7 @@ function renderPage(code,key){
   return `<!doctype html>
 <html lang="${l.lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>${esc(title)} | stakebonus.co</title><meta name="description" content="${esc(description)}">
+<title>${esc(title)} | ${code} | stakebonus.co</title><meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${site.domain}/en/">
 ${langLinks(key)}
 <meta property="og:type" content="website"><meta property="og:site_name" content="Stake Bonus"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${og}"><meta property="og:image:type" content="image/webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(l.banner)}">

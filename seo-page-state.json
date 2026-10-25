@@ -1,0 +1,4842 @@
+{
+  "https://stakebonus.co/az/app/": {
+    "hash": "9651779188a6ac99623d953286db3fa42134a3aae5f22b1b86817de7e2173247",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/bonus/": {
+    "hash": "b06700888b1b69e69e39562bd66c2ffa7d9c69368eed111193b60c5cbe17002c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/casino/": {
+    "hash": "955e46e65f30e5e30064a1f360a553b3012376a1e311443e6c265df434a76844",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/crypto/": {
+    "hash": "43b1bb1e2b88d49f642dc039bdab53110dbcf3a7f9299bd36dd03fd91c73eef6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/faq/": {
+    "hash": "5de0f8d00e640738dc41bfd94e4c3c63325c063d5642cbe40e9eace0de6ef6d0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/baccarat/": {
+    "hash": "6069fdf46bad867002913a076a0d2acef3c0d2779ba4887b81b1d415b44dc87f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/big-bass-bonanza/": {
+    "hash": "a8864d3fbd6e6c2d28b77f10d260afd9cb575cb85ed175c5ef840a0e66b005e1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/blackjack-azure/": {
+    "hash": "10c991ad0d6e2e1789119d15a7287de6695f5bdd75e86ae663766b4c39ab0d1f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/blackjack/": {
+    "hash": "44bb8161db2e117091094cac08fce3d746c9a09cd95b58d6160e24455e412ca3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/book-of-dead/": {
+    "hash": "86f9e9b92f94cea085fa2a64a3f7d3c889c4244899450ffa3f6433f8b639c06f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/crash/": {
+    "hash": "694ff5454aa125b9e05723bb3ded392daead0063c8d0007553ee00774d3deac8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/crazy-time/": {
+    "hash": "e15dd4badd59220c3c1d93e81e28c1187749d82485512bb5eee6b97f902ff690",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/dice/": {
+    "hash": "92e78ca1803d0ab962e28c576e023f097c37cb4d9761eb0c9727af2f7f0d71e3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/dragon-tower/": {
+    "hash": "4ed66806fdbaabc4a826c2ab159fe09e672c1b2545c7bbf80f3a700e00a3c8bf",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/gates-of-olympus/": {
+    "hash": "a111481510f898e938afcbcef41870f8e4103dcdbf3192b49843699395ccbb58",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/gonzo-s-quest/": {
+    "hash": "a54c7456dfe0a616e3a0e91500017f78360e22078e95d29b34e387c25b41b50e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/hilo/": {
+    "hash": "78c87714e4eb0adfb98f83cb023584604c3215e1a19f14d743062f50fcd0d1b7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/infinite-blackjack/": {
+    "hash": "5385d1bb178f24f371782d287bb7da96228d21a53597ce260468d33967e0ebb3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/keno/": {
+    "hash": "c451e6b4d2fcc94bb7f48ad2cd36568e4229702315887ba525dbeacff8244eb4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/le-bandit/": {
+    "hash": "e94206d22f12696c6be897c0910de1c0a2726211bffa8b03db6e804d1c185479",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/lightning-roulette/": {
+    "hash": "1dccaf1060756858b5110d6cb5e7dcf09fcfa38b921e29add50287f8eb416959",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/limbo/": {
+    "hash": "eab44a00c5b5e11f459a6e95d8c5650537c5263787a8825457be20bfd62f0af8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/live-baccarat/": {
+    "hash": "06e2ff0f3791062e346fa854bfd1d10f1271c3569873e6a1d207f6f1bcdc34d2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/mega-wheel/": {
+    "hash": "95e7ea5149c7873cc51843c92955e8c665a16f33b2ec76b2e4e9e72404066b19",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/mental/": {
+    "hash": "e40620d2bd131c792590dc82a9a890dd748284731746ebd4778849c5a743b666",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/mines/": {
+    "hash": "960dc3d8c82020d01fbd4684e102e888ec5806a4b5038c44211bd77526169129",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/money-train/": {
+    "hash": "876208496a80070b67c4a7e028108fe2661929f899f59617a96c84e8fe65914f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/monopoly-live/": {
+    "hash": "75d96c9c5fbce276d1b193885be91744a9d56eac7068cd0cc1ec61e1444185f9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/plinko/": {
+    "hash": "1f4dbf208c9bc46057358f3c391e220538e40f24cefbb21910aeb0510c6267b5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/reactoonz/": {
+    "hash": "8769c2a3d7783a8d5649a97a21626087d4ad272f5731c07de39a9e15e61d0b67",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/roulette/": {
+    "hash": "a62879ab65e611abecdc1b4d671f9b3875177edace1b76030c3d2a1400c2f62e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/speed-roulette/": {
+    "hash": "de26baa5b8bd9238b783649c1c28c5992e78456b7fd6b07be353f283c87330c1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/starburst/": {
+    "hash": "b6b65f9a160bcad974ecd99f4438c35272217f78725f25b116db43489c94869e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/sweet-bonanza/": {
+    "hash": "ef0230e01a3394641fd4c7035d1a7d3187164171203afab0111d5a416ae67ff8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/the-dog-house/": {
+    "hash": "d8f959ccf05f4dc6f9b8647f00bf51a0edbe31db9cc1510d02156a145d22fbee",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/wanted-dead-or-a-wild/": {
+    "hash": "a2f64efb80237b8348e90eca1b60a28c0d5cb334bea9612e5523946c63ed0e09",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/games/wheel/": {
+    "hash": "5f126da0a61a2c96945a491d4ce087011b4467f7bf040dcc98de263c1fa8b576",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/": {
+    "hash": "8d734363905521a678ac82412a441071a60253d223129f13f7346daabfd6bb26",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/live-casino/": {
+    "hash": "9893c256574a1bef7ee81be07f2ce248a83ce553d9df00965f752680ede89ebb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/login/": {
+    "hash": "78cc8625b00534b3c9612e7ac6be4a385a58140867fa6beed0f5eb61955e2a89",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/payments/": {
+    "hash": "4d435667090500513b804a6ad9d328f388340f65f2aa2b48147d3bce2a1d3be3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/registration/": {
+    "hash": "22f9b0afc6bc1e3c31756290170debbd040b12715d114b2a9ae16f0e32b64c7e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/baseball/": {
+    "hash": "82de5f97270b0b14b9ed21498517761db60d70cd299043ee30bfee02ef4b9eac",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/basketball/": {
+    "hash": "16f093e39771ebaab123e14c29202e28bf07b1b5c06c493b62b250a2e5256c21",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/boxing/": {
+    "hash": "d6255b15be2b785ee4412dfa1221e04551a6854a2a62dc1059fb75de269c9c3c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/cricket/": {
+    "hash": "20ceff227298b14d8e8e7c9077e6078b2ea98637d937b0cd6c463dc8a80224ad",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/darts/": {
+    "hash": "e5ab4052b8d76b3fdea5aa5568f74255ab32a51b6a0430d58f5774af9689350c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/esports/": {
+    "hash": "59ec26ce010f0cfc66ab7f33afe32f6f735bd5ee65c33abad967b0fd58a6c12f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/football/": {
+    "hash": "b51d646d5f7f8aede3bfd89817d177ad147f9ac34b95bb3fa717a4152fe43086",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/formula-1/": {
+    "hash": "9f4a5f82465e2f1356d65394cf775de471de4c6bdceff64351ba82c8d7f7127b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/futsal/": {
+    "hash": "37a2674d49a30824de6c18dfd50fce5c801371b5c3e6246ab2978752b65462c8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/golf/": {
+    "hash": "637d41d98db2f660b922b28128fd18ab3feee96b41b0f47118c8e0a7a9a4b8fd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/handball/": {
+    "hash": "92bbff79a596e93325023c7eb0886ecb27089e2cbccedce76a2c80366dcf012c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/horse-racing/": {
+    "hash": "ff3263e6b54050d8853eb68a231653f4d6cb1c08cbaa26ee5884551d5de1c936",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/ice-hockey/": {
+    "hash": "220b8988e3d38172cb2a073b188a736464c9d84456455b1edb2e86863864ad7e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/": {
+    "hash": "4d1c3866f5992b994862382e48cbe7722ea14692cfc8acb70dca1ead5adbd091",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/mma/": {
+    "hash": "581f3767613974f3cae938a5f68588a72aee9932e8c7d637ea2fa6e3cc69fb06",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/snooker/": {
+    "hash": "48a119634c7672cd75e4dd0201d85f99c053114c5ff19bffbaf0478d45e99961",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/table-tennis/": {
+    "hash": "a7980a6498713a2b647cee916d557e84bd05c455fa5b29440797752dde171a5b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/tennis/": {
+    "hash": "c359a1990a914243888aea0778949ed17cf2324155d922349468b718745903c7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/sports/volleyball/": {
+    "hash": "0ff36c5eb9cf3224fb82d2768068dec631a11d41ce8c593a8f1a65289c4557ab",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/stake-originals/": {
+    "hash": "51c5e7753efee428928d4e0bce2f4ee440e081a27b50a8b012ccedd6b3492b67",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/vip/bronze/": {
+    "hash": "646bf979e7ff72358418ff09d6f0041da028e21288111a632bc9bcb426742087",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/vip/diamond/": {
+    "hash": "16a7a0ea94fa67073b18973d515f0abc25075208e138113fea3c7bda616e1726",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/vip/gold/": {
+    "hash": "1348daf2dca684db26b2b6f5421e5b630b14efc6949919e829f8d17536a02a05",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/vip/": {
+    "hash": "921b5c2784bebe6065bc32c3cabc320c5ba8ec1060b8b485e6c9f7da5af2cf33",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/vip/platinum-i/": {
+    "hash": "1c9f223f9f5bad671267d423fe325870f757915d182096ea797010deb246f330",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/vip/platinum-ii/": {
+    "hash": "dc6dcf98b17f5e7cb114bc465e0c0dbe8c970942b332cf06d5ebd9597b3a6ad3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/vip/platinum-iii/": {
+    "hash": "4eab1b91763fd588ff66f288bf5ad81b5838cec44f32e43732ccbad450023acd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/vip/platinum-iv-vi/": {
+    "hash": "2310416a74b79cf60fded6a60fa6668840d5a98843cac23198a62ab8f978b872",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/az/vip/silver/": {
+    "hash": "25456b87783b1416e1de0262766c81c26f48e99b2124b9c4b260f6b74d7a42dc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/app/": {
+    "hash": "e494040a6476500608d8c512503484608fc342112e04dd7ecf09ecd3b086b8e3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/bonus/": {
+    "hash": "d0a04080c815d51a138191b4549b2a70619413f84f9da7be7b429f3abf9b78d8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/casino/": {
+    "hash": "3d53d59c6e0abee88081599ec9665fb339101657c1bc32fa4fc58ea02ae7ba10",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/crypto/": {
+    "hash": "21a7ad471646d084ad9164c9b8b6b028fe4fac1207f942b15169e5fa53f03b96",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/faq/": {
+    "hash": "e5a9d896bc18016d67b5b93b57f3d8a81578b9aa96eb2fee8849d9b6dec0b6f4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/baccarat/": {
+    "hash": "350be0cfb8047ced7465b8094f3179b57b4cce733c2270b7cf25a76e2ea557ba",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/big-bass-bonanza/": {
+    "hash": "0bc7ab0b3bc03be824a23e1b62ff81202e0bdfb199b05b86bd9355409db9f236",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/blackjack-azure/": {
+    "hash": "3712b485b2141b71795458aafccb15c7f5cc56aa17da8f97b0139fdf44d49c67",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/blackjack/": {
+    "hash": "9ac86f7e2f6141dc148cfe4d4847ec452feb253c8af789ee891f0a6b897d756b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/book-of-dead/": {
+    "hash": "c479b4b75924538abaf794f0a81b6b87e15db4495ef492cfedcf2cce7a12b57f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/crash/": {
+    "hash": "6c613fc4e1b11ec3accfdbaff7b8a472de4351174f7c064a2f3ab7908dfe68fa",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/crazy-time/": {
+    "hash": "868de71ab70e1c55415270e9fff69fa06bf5ddc797c4e83d4f31f5d7f15caa85",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/dice/": {
+    "hash": "047213ada774137d3a7eedad76417fc4e86ce5389f60e55dd33c74ed45da9292",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/dragon-tower/": {
+    "hash": "5f315350a69beec0dd8a1ed74e0267d87e2e1bc3ee47fcc75ab64bfd35a5fde2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/gates-of-olympus/": {
+    "hash": "ae5c940c3c3c1a36cc29f626e10281631117165964a76f6840c02824fd17647c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/gonzo-s-quest/": {
+    "hash": "c8c790a63b3b1447651665ca4fafa44309fb6a7dfce8d31626dd0b126a67d8fc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/hilo/": {
+    "hash": "dee024688386dc94cbb2ae1b0e854f653e959b966ce05096f9474ae8a934a96e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/infinite-blackjack/": {
+    "hash": "1b286bd13a7cf372beed848407e2dbe446a8fa093ac32135154b29b1b8f64f4b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/keno/": {
+    "hash": "7526cc09bf18f96d8b765dcff04540a2d67a3b4c421ab28a9c37d54b0396e51b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/le-bandit/": {
+    "hash": "d96b01755bdf10757e6d3f2a1445e3dc4b517860db32aca2d175cd6b0857df94",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/lightning-roulette/": {
+    "hash": "4b86a8c750d7ad13c8ffeb3342e793a37cc38a58fe81d51a71536c94bfa7eb67",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/limbo/": {
+    "hash": "a71ed42677218bde07c4b48d76127be7b69231878a71fcf5ab0c1b723c37a8b6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/live-baccarat/": {
+    "hash": "c9db143185e5a935669c623e38529067c990c6f04ea530bb03d7fa648d821612",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/mega-wheel/": {
+    "hash": "bcff549c274deb7dbdbe469829d2520e505f4d3e9d4f390475706666e07d1670",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/mental/": {
+    "hash": "4a1f1657971e675fd1c5f83e5d595b5ce547b6c886001bf139d51074bef87fdd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/mines/": {
+    "hash": "8142d514b5a29e0ad287f3e84ff21d90dcda1995cf0174ccd924638745539ea1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/money-train/": {
+    "hash": "9c0461c0a90ce2ac2fa2fc67e8beb1775131d4ada0be35f99c952cf9b2c8bae1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/monopoly-live/": {
+    "hash": "8005eb338626ecf1f5b6d180811a932bf7ec9be8a4654040ea72de90a62cb296",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/plinko/": {
+    "hash": "65d295216ea18d8babf708ea397efcfe8bd6ecd5219fc20f8b35355c932c42dc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/reactoonz/": {
+    "hash": "c9ab2634d583ebbf67810cc8af397a5ac60b96331462547a68ca07a76f0faba8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/roulette/": {
+    "hash": "4435ee019004bd1676422b713d59de476d8fda5c6e5b6f9054d17f184391dce6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/speed-roulette/": {
+    "hash": "f544768fd6c34fab2a42b87f047539fad7b533a685a4a3aba19e7751fc4155d9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/starburst/": {
+    "hash": "37c193361b2bcefe907bf1748118c291810f0c05f086436e2c2b3ed34f4ecac9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/sweet-bonanza/": {
+    "hash": "484e545a683f9bc613423991e2ec9c5413488d45adfcf1eab38ff0b49bb4903f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/the-dog-house/": {
+    "hash": "4a3605e2efa693b26a93cd157483e48a4dc8cfdd51c39dca14b3797985a5f7ba",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/wanted-dead-or-a-wild/": {
+    "hash": "95c9f6fdde9b0067721612b36e06d5dc466d6bcb9182fce873a4d79b7ed6ea20",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/games/wheel/": {
+    "hash": "522f02edcbdcb008b2d94b5b6d7697208a4f51c587c23eedccc7eaccf500372a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/": {
+    "hash": "cda69c9c14cb8a6ffee7025bbaffbdbfb5e19685d2c60c7c419dce6f8c52dd3b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/live-casino/": {
+    "hash": "babc1720e8b28aff65fdad24b31df8701b857f9dd34cc848dc07d0bd0e9555a4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/login/": {
+    "hash": "2ad6f2b4d75d285bb85bd24bbf4461c569d8f356db227f4f84aa456f5695a4ab",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/payments/": {
+    "hash": "69710cbe18a06bbd05fae66a6cddd34f6e5bb0500ebeafe992848cb0cfedd508",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/registration/": {
+    "hash": "800da2ed4c737ad60630bb16df0674aba614811e3c167b182f1cb7628c7f9a95",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/baseball/": {
+    "hash": "34e6c03308ca62c288ec24594e7557b3f12dc2f89721edf185da9e439e63381e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/basketball/": {
+    "hash": "bf573265b54b2956a09a18489727f182538a2d8eca4aa18706cfd3b66d69eefa",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/boxing/": {
+    "hash": "6bc6e2efb1d2aedc195e4e5a163e25daa2dc141b5e7ed63bb627c3455eb778bd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/cricket/": {
+    "hash": "a79c1b4205696711e4b74819adf31a95c74eaf955873d6ecf1e5a65a75b1fa50",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/darts/": {
+    "hash": "49a4f58f13ecaa4ce5a644fb00f7eff9ad8c6730e4c409c8ee831446516dd8bb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/esports/": {
+    "hash": "7bddb318cae53cd512da00b3bb9bb6c536e6f1173c1b3e6d7557c1d05a388d60",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/football/": {
+    "hash": "a1fbb12a3f1b6c5469d08776c100debe3c624f24e0f237b8604a3b8903662d8b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/formula-1/": {
+    "hash": "a51814d0b46ec49c267e7926c2ebb31b1ddf76d0733a44a1f71205a16a9cef80",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/futsal/": {
+    "hash": "894c108be439caa987c7ddc6bffb622e721390ba3a95a1ff4cf8b804cc0acc4c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/golf/": {
+    "hash": "ecf6d6349823faf74ae305bc671ce6db723bbbff3586b7dfc2d05d5f3f318a0f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/handball/": {
+    "hash": "b3a8d45074aaa4fee8b8036ef071cfc34580b491b64834d94ab854d55322522c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/horse-racing/": {
+    "hash": "b779ae012de596c5602dc6249531254e5236fee97f58b73d3cfe51b4405039e4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/ice-hockey/": {
+    "hash": "e494a64a06e962da2ac1c40708fc5f3a8ea160f3a21a8799854bb1d7a1f0b59a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/": {
+    "hash": "2bf158fdc0972f37cad9e77dc8bc21766191c974f30276650b3d7c5fc76881fb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/mma/": {
+    "hash": "ecacae05223e7d57ec3a000a27a48fbea22348c2cd6cbfa1f7baff7480fd34f7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/snooker/": {
+    "hash": "c63f563cfefe3ba157adabeb7e7aeec1200a77e2375dbddf446cec2944f5e9a5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/table-tennis/": {
+    "hash": "939fcd7708f3984ace9e9c7f738dd1876e32744004218d00bd1b1b696d991def",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/tennis/": {
+    "hash": "2b059a76f9e9a72a7da678488eceb1d05b1d70132ec748f2ff27582ffbf6de41",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/sports/volleyball/": {
+    "hash": "120b957576c6d70f925e39448d5acad25c4e1ce9befce67d4a225af0a7a440bb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/stake-originals/": {
+    "hash": "b0926321a77af19591ad987649422ec37ee8374fc6a6ac84a804d522a48d03e0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/vip/bronze/": {
+    "hash": "48678b2f6682380681143fd1a6d51a4b9842de9e13e64465e6d7f234e1ed5276",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/vip/diamond/": {
+    "hash": "f50ad3254de590b16921da3fac3fe410ee0106d00b50cdf30602287db8859e37",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/vip/gold/": {
+    "hash": "c91613c031327e5a0c9e29591a2d4e7b24e4d3301e1d0679eebf95400480d59c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/vip/": {
+    "hash": "3cdcae5deb821e15ae47773a7550223486873e91769db8256422f7b32b029b6e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/vip/platinum-i/": {
+    "hash": "0ca8f8381b90d59c4d33f29b36bd409c2bd8a3eaa95d889c7e2ed63d0bedf2a7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/vip/platinum-ii/": {
+    "hash": "55dbe68c54829a10ed44fc3c78d16857a73f765652d22f5104d430ccfd5de7ac",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/vip/platinum-iii/": {
+    "hash": "706852d1a6ae3f8c6fb49da17ad4abc76f8e5f5f897ce010e07e5f877e641dab",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/vip/platinum-iv-vi/": {
+    "hash": "2602a6617cf4198d81e4b9d1847f87eef83e3e6fb32652f54b8d1cc54734a720",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/de/vip/silver/": {
+    "hash": "6026433273cd9de2d5b5452189c4c2e6c5530a87cdd6d7a434bff9748ddabed5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en-au/": {
+    "hash": "3d21ea1f826ffc0edd0403f026444d4cb8f9952990fed8a200b472a9593bfe98",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en-ca/": {
+    "hash": "c59817bde86a850570fd8ff038fd86fda24c69fff79cfec30102d3e1e85b22e9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en-us/": {
+    "hash": "fef3202b848af28ea2f80ee9d7ed3638744391239e30a42a04aae170f1f61553",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/app/": {
+    "hash": "22941f2fe1d9215361e078b2fb3dbaa4f3d97af01cb8656a45b6d5b7921a5557",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/bonus/": {
+    "hash": "f646e7bcc84e39e5c06ea0c0782f116563467e74b253854c7bdfed5012a8abbb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/casino/": {
+    "hash": "74e671663418ffd8a7574e6cce3f5059e6634fe355c835c2f2e0c2355a392257",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/crypto/": {
+    "hash": "fdd56169e2dac5a945d0a933a08070df75c9554df326f8f76293c5747af83eb6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/faq/": {
+    "hash": "6201172e754888ce29216c4520416d2f64d2c8bd147b657e090ee2708af9e4c7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/baccarat/": {
+    "hash": "b0dc44ce132ab26169969ad424ed7282e68bcea3d9b7c2eb68b008f513d8a5d6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/big-bass-bonanza/": {
+    "hash": "b253702f160c5586ca543c0e6288b2cda932feba07d8cef55f2655a7a92ae337",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/blackjack-azure/": {
+    "hash": "3a8d0fdca6cf3f8da78c7e0c7b2e01d889ae86982891fd959b09bf4e9dc34155",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/blackjack/": {
+    "hash": "09c8f38d96956c3be0f006d3eef54872f4138ec91a6e174722c2c7ef25dc225a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/book-of-dead/": {
+    "hash": "cc162045f396decf4615927aae7dc5e1ae694b4492862fbd21e3a9d13dab192f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/crash/": {
+    "hash": "842dca3eed1640425501efadc88e2c50be3faabd0999d69a706da8220c9f355c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/crazy-time/": {
+    "hash": "dc69fa64420175302ec949d72f61e5b3ef7e64c670c00f23070497a8f85ce8f1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/dice/": {
+    "hash": "89228eeb4acf8d2c7e3314d7f82bcd9e050dac83be91d0a624d5fba8421ebb83",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/dragon-tower/": {
+    "hash": "fe38f02cca39afab9681a9a5c60c2dabe786231dce7d8b3a7f563e3d1674e234",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/gates-of-olympus/": {
+    "hash": "8ec32d0f2e4a6c96f1b344fe5ce31f1cb6ac55af276f6a2b1d0074d6e82e5bd5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/gonzo-s-quest/": {
+    "hash": "81ce6e27e076cb0700c72284d5c3cdf71e798c489758abdeb219de58f134d4f3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/hilo/": {
+    "hash": "c4a4a953dbf7595689532547fd148c62e42bb01e3c38c29120e8d6805d15af12",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/infinite-blackjack/": {
+    "hash": "defab8c85d58d3a68815564fa8b153e744495eea495ea5145a36a0b1a386d8a5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/keno/": {
+    "hash": "2b3f246c5b5ff6a191d1a5f8f3990a093f063d46f2aec2f8b0aa9770e083b1fc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/le-bandit/": {
+    "hash": "675773c5f0c9c50d1a3fdf85637800186c293d02f87d592d0b2e1feb28a078e4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/lightning-roulette/": {
+    "hash": "3659ca10d6b57edd57b78ab999f4e37e4aa6bddc6f2b64c946f092eddcfda5dd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/limbo/": {
+    "hash": "d7d6b03262024103f4ad7d2d4c72756cf9cb2a17323c4f4fb2377b49b8bfc413",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/live-baccarat/": {
+    "hash": "3a1b6d67315c7a97eec9dfb43c99521e07418312d8e0289ffd9e4d881f33071b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/mega-wheel/": {
+    "hash": "01eefba2449a732fb5bfe6e1bde78706bfa3bf0bcfc6da720064d9664aa65cdd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/mental/": {
+    "hash": "d06b33f3d0dd88bfe9a025329a84d8f8b7e7e76f521ed2c07c48dbcecb26b382",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/mines/": {
+    "hash": "426753abda8bfc37a0eff0323ec8973b370e8680ff1555959ddeec7672af63dd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/money-train/": {
+    "hash": "a3e666a52243d7c4f51a2ed5c5bbca5d3702aab5a50b7b1837d09390098de96d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/monopoly-live/": {
+    "hash": "958eeeb9544bfa8d8373f2fe4d08b71a7d2c021402ef5329cc7dc4f35ad174ef",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/plinko/": {
+    "hash": "5b8f43e9b94afacfea5c6059b3520048b7921030ad05c40b8239849b62e1e9c9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/reactoonz/": {
+    "hash": "c737aaf04e6b3495c1d7587fc2e4d6863f76023c671665df4b75d6cc86afd72f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/roulette/": {
+    "hash": "4414b152cad2a36d2f9f84eccaacdd2ea2fbbe96e38071e50da60e90622887e5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/speed-roulette/": {
+    "hash": "31af9549676c861ddfd3510d8a0515546fd50abcf3988f983b8f8efc1ad2676b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/starburst/": {
+    "hash": "ed0f9a136e81928cc85ee1ff06581523bdb3e1042700c1525d0b38cc8f35ae52",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/sweet-bonanza/": {
+    "hash": "f8519b39cbb45010b7c9518fd373252b4495dd736c86060769d3484e59755de1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/the-dog-house/": {
+    "hash": "7fa7ac97418d73e5a806c0b8f18e2feeb122f68d22f4a7a32c3c223606cae2df",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/wanted-dead-or-a-wild/": {
+    "hash": "3ad14b0884c1932f2efa35bf3bf396c2cdb5402d21d4feb9a6766b9bca010727",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/games/wheel/": {
+    "hash": "0dfa79c392008b1c827eb70be8b652e3de9031e0271dd66c726e1548b4ad01b1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/": {
+    "hash": "3f42e260ebe15dfed47eb583e72428a819b923636984d3be679d287fbaafe71c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/live-casino/": {
+    "hash": "51abdc6e5095ee183c6a3f1b37370a32ea437066380df14cf272ecdc2f43a9ba",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/login/": {
+    "hash": "3be755cbef268ffd6a7395cfae77798632061a045ec268b8db95db29323602e0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/payments/": {
+    "hash": "1d3bdda84a847abde6cf6623ed5a4ac40a6d9f48a18ae93248a5a89a8c534e99",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/registration/": {
+    "hash": "989e1457ad304ca30e58436395a58a3bde475b1be48e829121570eae28a79c78",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/baseball/": {
+    "hash": "0ff5c33fe69996f16b505e54c4d179342e22722031580a2047e962d907a0617d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/basketball/": {
+    "hash": "7d28e6391cfeefc9a3f85a5a6743db429cfdea1c22c59631a74f539074f68a32",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/boxing/": {
+    "hash": "6143cc4472a597aab924d9fe50bcb8e400299729b9bb88ea520e02fb0d009579",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/cricket/": {
+    "hash": "27ab3e418fbb3326d61fd90e100156d7d7b2eee4794ea4ea571e4a7fe00b2bad",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/darts/": {
+    "hash": "1022cf8f23758fe5b359ed40532d8ed9a68702a73d3ee71c6abb3aa682dac7c7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/esports/": {
+    "hash": "25b3da63f219d5547cbd45f6bb598ab4541bd602c4c1275c9b23d67f65fab86d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/football/": {
+    "hash": "842042adb27d45237e01d6bf390202c2e3272dedd29f8f25a3e60fbabc00f403",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/formula-1/": {
+    "hash": "40b822e043886d8379dfbe7ff6a763facb5e099fc37dbcbe965d6f17b711f0ac",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/futsal/": {
+    "hash": "6a6d847ba10aeeb4cae9b2d6ab70930d21626c99a2c10dc9a825cd053ffbaf0e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/golf/": {
+    "hash": "711aec7d2ecac66daa209025d5950c5364b25192091332f2a0d016dc80f37aac",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/handball/": {
+    "hash": "d27fe021c405b72d75838a31d8c4a78fba3c6c206914fd0d554c880c1d6a253d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/horse-racing/": {
+    "hash": "743ad42bad5b2c57ab75e319fbba7bf4cd41d9ba8f130650d6782ee76ce6a47d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/ice-hockey/": {
+    "hash": "22781158aa80d4a432b77cc6c3963a5256ab5be4e76ab189d02a4d625bb542c8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/": {
+    "hash": "c237a2a09db246c658a709328a617cbfa6d7f9e87071ba3fe8ed52c8c0b5cea8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/mma/": {
+    "hash": "971f3bfad1b2c5106e23de95f05e025d03a310adf2eb21ceb65248ad1a153821",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/snooker/": {
+    "hash": "9bba9de23264070e90f132dc570163c5a0f3e5b90d350aa24972b5cd6b293f6a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/table-tennis/": {
+    "hash": "ca677255eb8be68a7dbf524a58f01582e23c079ae94499cc0bea0030a9e29b1b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/tennis/": {
+    "hash": "9876e4927ed7e07791564ebe4912a07fbf9c821a28935d3c087e444e218c0d79",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/sports/volleyball/": {
+    "hash": "374750793e1b2f2bf8bd378b5f7cc744a680f1574091df35cc18178515a9cd3e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/stake-originals/": {
+    "hash": "918dc2e24588f4c2fe4883afad3a18ec65a9ee4b8c196b0a813bf6d88c90bf1a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/vip/bronze/": {
+    "hash": "7161d5a7f5bb8c2fa86f5b86c38ad9fc4a6f03320219b84c519d1cedb67eb0a7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/vip/diamond/": {
+    "hash": "8b0e46af83be7114a6f1562c51718d0a8760a9a3f3d27f4a3047aab8206b2812",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/vip/gold/": {
+    "hash": "952d0309e374a221003d5c6ab766e3312e17c65071aa4b3178f08e60322535f9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/vip/": {
+    "hash": "0d191bc571a1465b3cb059af6208f013cd6cc3de056ded454ffe233c525c134a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/vip/platinum-i/": {
+    "hash": "7ec436bff70e1a21c5bffddecb3d82aaf7c0e9b3954abc985a14ca32e8344d26",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/vip/platinum-ii/": {
+    "hash": "5e40f5007e561cc655c7edf33bc7e106300c50760144268b6653b77b7342dcbf",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/vip/platinum-iii/": {
+    "hash": "d892975723e793b4ff2787701431646db68b1c1a4235ab892d53c70c0ed1d1f4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/vip/platinum-iv-vi/": {
+    "hash": "438a3e4d2c6462d88c4910aca28290a1074fafea49441155dea78c7e8f169ce1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/en/vip/silver/": {
+    "hash": "838f91e54a196799f06927ca4fa64d1ec47735b4e6279b85e826b23adac9af13",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/app/": {
+    "hash": "dc83ee3117cecd51584b12efd49d6621ec2d5d3cbf731442bd0953cfe7a5b3e4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/bonus/": {
+    "hash": "c64a1c974b4d46c1c7769f2fc6d3fe26aad8d69aea13ad053a3132515e376016",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/casino/": {
+    "hash": "84bee79d3cffed2a37c952651ac453c1cb41582937c9aea43ce7474d98381212",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/crypto/": {
+    "hash": "fca4b7ae32c6132c7ba1b02f26fd5438e2d1141c0b10b622643a2f7b77719ce8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/faq/": {
+    "hash": "1009c6491babd61e5576da02a691e6f5ad51be6557223355b1dfda7153977745",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/baccarat/": {
+    "hash": "49bcf1be6b72989b8af5f5b584fff2c52a471323f22e9317a8eaf5bbbe7021df",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/big-bass-bonanza/": {
+    "hash": "e6d40cc3450522f8803e68b04e03f4490f32539eec5245871332f2c4b0a99c9f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/blackjack-azure/": {
+    "hash": "a4642718092dd37278fdbfc7b5b50e7d2065f58be21e6d0d63e78eaf8aead692",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/blackjack/": {
+    "hash": "8331c1411a0c20f51720cd245b4f849f402d82b3481b28fc586653b7d594ac00",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/book-of-dead/": {
+    "hash": "6ae443df10065bf4d943cad7b93799d52a24cdb34c44858d4277f278f5edd638",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/crash/": {
+    "hash": "ad9387010565a5f3ece54a518412c8c47740723079cd165fa1f348b64ee57ee8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/crazy-time/": {
+    "hash": "637751e958d2aa83612605283b1b54d97cfa573eaea79da59da4a09f67272439",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/dice/": {
+    "hash": "0e881f57ce8ea62a1b5475c01c8d45950a40e38088ac01bac0d559df11153ff8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/dragon-tower/": {
+    "hash": "215147cfcb08bfe24ddad50926fa67cdca0f3033d9712f962d7c7fe05d7a3d51",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/gates-of-olympus/": {
+    "hash": "da7066f82097c4fb01c9679c0662325eb0de431071186523ec0b728d78a0663b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/gonzo-s-quest/": {
+    "hash": "6fbf05dd2c18778483c75de86d9a9e49e1d31914e76a35292584d26ba8de4b77",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/hilo/": {
+    "hash": "1c7b17336bf11841c2273ce933585c20771336bcbc3bc4df47d8d3d63766d31c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/infinite-blackjack/": {
+    "hash": "23dab19d40dbd239b846d6a8e2bef96f90fdef966b5a31410233ce125e7504bd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/keno/": {
+    "hash": "e92149a1ab083065663f7da80019135a5065c41afb1f9e584d6960b9a80742a2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/le-bandit/": {
+    "hash": "7f384f50bf057afdcc73c5e214d3bfa3a3b8d99827cb7b0d8402f1dcc1184a15",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/lightning-roulette/": {
+    "hash": "d335123f3848987455f08feae3683009294f891185528da0ca43d801f976d2d0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/limbo/": {
+    "hash": "c1d7427e4377891e044cd16324429896ca77490dab0f12cbc741763f5fc63e65",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/live-baccarat/": {
+    "hash": "783de04a96378d275294e04afd4c57c6ebb94859591e8e4ef8635c1dfe5bd70a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/mega-wheel/": {
+    "hash": "f2db22630818cd4a4bab158d16adb302f54a9ddbebb379d6838d04b8221003a3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/mental/": {
+    "hash": "33042145b6ac1bfd1d8bfccab4d7b14fb5c7371fd63869fc2ea8a63e059bcb88",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/mines/": {
+    "hash": "3c8a5d26013d4833aca1320c20e94cb79924de2f30e863140e03c1ad991e81d2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/money-train/": {
+    "hash": "3dbc0b12f238e7fa9e6e28f6b074443b30241ac2419db9fc2da50372a6bffda1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/monopoly-live/": {
+    "hash": "cc34755bed53b4e9ad8424a15b9738400bffad8c13db4640ff07cc49bc0761d2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/plinko/": {
+    "hash": "1322a9b4c6981f5b062a84aaac0b4551bb61a14cdbb422dedb8580dc9be8d5b5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/reactoonz/": {
+    "hash": "a75aef4e068ae8041ca4cb68032f148a516ee70dc70f18f1ee8948d687582fe3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/roulette/": {
+    "hash": "d2a0fedeec5342e377a0055588ff3185dea256a107e7ad7709288aa25760ff1a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/speed-roulette/": {
+    "hash": "c2308a306c7abd323d8bc9ab598e980a102264e6fa5f6eeb9a42bc28a7dc5e26",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/starburst/": {
+    "hash": "fd0935072c212ff0923b6039537656d2baa1da8e56bdd00cf132ab9d5587e629",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/sweet-bonanza/": {
+    "hash": "d304ec39e5a5f409fc41046de52bfb54dcfd161c27d4dbd6e7baf73645a43d11",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/the-dog-house/": {
+    "hash": "1a541ff57ab99c4aab88a82c2f6e58f4b754a206068b3eae7018a0ee592fe4a1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/wanted-dead-or-a-wild/": {
+    "hash": "87dc5c348186571d9277edceebe332c52d03ac0e1c259fef372b24976b6e7e00",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/games/wheel/": {
+    "hash": "ff8d11f7eeedf5c7781c3cc27235730daf604078c17745d6a60d7fa16e185f7d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/": {
+    "hash": "0faf0e04da698f37f5e76b9b753b33295453d06c8f1f6c9c49e919db5d604805",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/live-casino/": {
+    "hash": "9287c24c411474e5a89e67ee34796a8fc7b6bcff8a0f52dbf6c7cfabed4d953c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/login/": {
+    "hash": "23514c7d5080158aa68f282becc8743ac78ad6d742da77454e0f655518aeb4e7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/payments/": {
+    "hash": "26dc545a01f7b2b0fbc9712cd73b93e66377f65e9afcea48e63c295f3a11274d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/registration/": {
+    "hash": "151a915d920247a660659e92fe27fbc2b8815dd44280345bc254d47cc04a3c12",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/baseball/": {
+    "hash": "cac7636c2c849238bfb1831d53122e84f4989e27374b03ede65b71e4f2da3a9a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/basketball/": {
+    "hash": "0c7affff58faea5757b67a7cbca72bab78504fa058cdcf088eda72b616172a9e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/boxing/": {
+    "hash": "3da774f584e11c478ea802582827becd25e391cac8cd9538b8e2b714f0712cfe",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/cricket/": {
+    "hash": "d162994341bfe5430415eeaa85dd1982c7c7515478f6da6766c6d6f5928058c7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/darts/": {
+    "hash": "b65493dfb322574af0ed78257f13b77e0c155a3eb642f3b8b18c5d5d22fafd12",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/esports/": {
+    "hash": "f93c2cf163a822261cd632228df5e7cbb1bdbbf0dc55d15b3575b8e652b43c82",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/football/": {
+    "hash": "5022c288050cf51fb19a9e3365692474e91ae71f7a61fd895cc8dfefa2c6fee5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/formula-1/": {
+    "hash": "4365eb927364b825f5a585ebc419e18ca94077a167d9d75a2b5d23f124dc2f65",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/futsal/": {
+    "hash": "c099e3387667508bb78da6cb59d1c97f122bc30646c1eb3d8411cc4e1289df8f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/golf/": {
+    "hash": "78f03513fff6eb55d33b45b4d4ad9f7b35df4568b425bbafe3fcc211af14e71d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/handball/": {
+    "hash": "201d46a4f92c69a81dc9e673f32cb12471c73f8cf93f820a7b7049b349e976b4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/horse-racing/": {
+    "hash": "f510efaa0edc1ba9edc71fae2cd3e2f552adb6877e94363fcec77dc817cdebc8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/ice-hockey/": {
+    "hash": "6cc777412e7115ad52a562c4216e5ded6afc165731822264517ee5f7c321a9a5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/": {
+    "hash": "ad18d5101698d0b55a2f16545d78dcd806976d5ed6dfe8913bbbbfdd2c57ff93",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/mma/": {
+    "hash": "63be5554c9c69cd7f44ba0dc796de8811e91a7ad763b52757dbf97fc9a81f6d0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/snooker/": {
+    "hash": "7220b48bb0cd99f085479e88c7ae679a355dc36f08c03aa16d59857155f376ad",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/table-tennis/": {
+    "hash": "a5fbe626b48f8253b70e43c75d20fe006047d9ade6003af2449732638e77a17f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/tennis/": {
+    "hash": "d1adadf0f0f8b0308def1369c3bd97a39267fe08919311893db98b2fabc02949",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/sports/volleyball/": {
+    "hash": "c1715604e5f2a3966ea61a5ed5bd8b92bf4b4fe1da71a9eb0b367df48717444c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/stake-originals/": {
+    "hash": "c2225670954b8aeed8c350cdfcc619060e1ff42fe37fe8d1b7299c77d6325c42",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/vip/bronze/": {
+    "hash": "fb0c29c23e6d97b0d501d6d60cc7e69f37aa7412c55afdafc2095d642aafeb2d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/vip/diamond/": {
+    "hash": "748922ed342c304f2b0127e47e09bf13e3c3becc175af30ff6265c4f6d59d108",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/vip/gold/": {
+    "hash": "876c79603c0dd23405c52b84a3e5339f8cf761f6b467d67601c6889d76083d04",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/vip/": {
+    "hash": "d5607b1957bf88c7034cfc130280ff165c5f0afcf71adcd116c4873cf5bef05f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/vip/platinum-i/": {
+    "hash": "1eddd3abd6d5c35a28e7e08e0b24ea558f67938e5753241e30a54386eecd6d0b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/vip/platinum-ii/": {
+    "hash": "cfb7ef4481bef23ce132f4cd671fff899cf70b079606edd4024dd0a4dd3f86ae",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/vip/platinum-iii/": {
+    "hash": "46d5ca4811c843489615d74071bbb8bf654051d670bb56931372152462db6e50",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/vip/platinum-iv-vi/": {
+    "hash": "cd6f9e256f3cd1276859d1bd82dc84ec650d3caa473ae2058def54441945551c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/es/vip/silver/": {
+    "hash": "25fccb7e531dd47385f68c891a9bef827e4987ac49cf1de136ccae35a06dcdf1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/app/": {
+    "hash": "b2584433ea07fa60391b79f2b6549b1809fa193045a01a8a921bb15b85db5024",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/bonus/": {
+    "hash": "8f7ad40e056248cea9cbef5ccb5ae691d3331c7b8d428fd76fb53b1408d87be9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/casino/": {
+    "hash": "eab59721ac7eb8cf48e8651a78b715cf828b8705928b3267f16d8b22bd96009f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/crypto/": {
+    "hash": "f75c7bdd9784c3a9c4b98f6f0b88c3c7edbedcdce354471fe98c2f6ac031268f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/faq/": {
+    "hash": "6cf8ed4a937b8ad65142ca774b786f0595c87bfe0f9ff307fc5071328f6a83c4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/baccarat/": {
+    "hash": "218978031596c32ff2debed7ea07834f9152624ca1e28bc7b07faabc6593a089",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/big-bass-bonanza/": {
+    "hash": "f44db3944c72828a42a88545e3ea69cd843f8f14cb48168faabbc7b72ff20a32",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/blackjack-azure/": {
+    "hash": "075386e59f52518575ae728875ae1967092f821973a67c9f046e92d203d4d277",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/blackjack/": {
+    "hash": "317bb413de063b0f640cad1c5c0249580e359a34262982c33fcf31fe1f80588d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/book-of-dead/": {
+    "hash": "a66a1ee745502e042376c92898572cf57bc73d49d61412eebfb13286f964f974",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/crash/": {
+    "hash": "898d9faacb546681ca77e74ead3a1383115b966b8fce5313b895651426236fe3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/crazy-time/": {
+    "hash": "fe869809c9a0e21b951370c8ee641b6a925a44f943af63f9dc282415b9008302",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/dice/": {
+    "hash": "296e0121b06319ea2e52de4429d408c8ea55ac8e13f84b75f807ef0cbe6dbceb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/dragon-tower/": {
+    "hash": "433149c769db207bc01d73fb0f26b7ad91df7e3d58779f62ee8420e7711dc935",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/gates-of-olympus/": {
+    "hash": "0c34b7471c1cf02a9f8ae23206d22921fc435a14471fbfe8504ce32370881188",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/gonzo-s-quest/": {
+    "hash": "0b16233049ad14bee268fe51f3eb1e87469146907c89c93d658e91882215271f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/hilo/": {
+    "hash": "ed00382703e10d5dcc52133914afe327eeace8cb6ce4bd48ddab96edf16e2205",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/infinite-blackjack/": {
+    "hash": "af75602d1bfd5cb951748616f22fab081a37aece4f8a9c49e229ae906671c399",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/keno/": {
+    "hash": "b236a81dbc2021a4a7b04a6232d3741d4783fd5c4bc8eeb5d381d8c13ca62ef6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/le-bandit/": {
+    "hash": "33c45201badd221a7ea2c46356a36e7331144f37d81e8ed4745d1a9028550564",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/lightning-roulette/": {
+    "hash": "5d2e22df5445e43595a47da868e2e30437c3093aaf93a76e60e0596afb1d4b89",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/limbo/": {
+    "hash": "540d274c685cd1b63739ab29c0631286a7efe387df32939f527de610924e27d8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/live-baccarat/": {
+    "hash": "8a2ce06870f6a9b8153764fb4c6d8f491a1480f85dc07c605adfd58acf3cbd80",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/mega-wheel/": {
+    "hash": "36e1de2cfb635b1b675cd8c6069f4bce543d66ee3b6f6e1b4e2deea9627f00fd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/mental/": {
+    "hash": "faac93fb99b4739c145fcbdd376f6ba39bc29788b4ccaba7c7d0cd6740bcf62b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/mines/": {
+    "hash": "116a7553d21104608b26b7022b175b1c1afd39d46a9d6807c2d74e5b2330e451",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/money-train/": {
+    "hash": "5a013bc498870bdbe8b53e0b918ef03de85af1e83ce73bc9aa22de25445ae487",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/monopoly-live/": {
+    "hash": "13036e231a60e2e7830b99638dccb09a083bfe313de85ec7a0579515f6d5f843",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/plinko/": {
+    "hash": "555b3bd42d133f68c80a924d23ed12eb468ff9b88cfe48a8613105e133e4890e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/reactoonz/": {
+    "hash": "280a0ca8a55ff0c17b5e980b75d7064e1683e8a377df7e5a9d92c3fc7a70f891",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/roulette/": {
+    "hash": "1199095219bff3ad9115fc596e5db2f65aae76bf8da606bf1f058e7352becb9d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/speed-roulette/": {
+    "hash": "0c8436942f61d54398f05462692f39e6666e5a8168bc38adb63abf8c9f18a207",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/starburst/": {
+    "hash": "133a8fe0b94d1766532dba86a0f612ccfcf29fb6a6ab4b7c92684de0b6c0f837",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/sweet-bonanza/": {
+    "hash": "4bb3ecec4ff49c2db7551d7b6e758e42bf514dd3ce578fec821bbae571bd502a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/the-dog-house/": {
+    "hash": "b265404a01049afa2b82347009a282169849a756d92c1f2961379c471fd78321",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/wanted-dead-or-a-wild/": {
+    "hash": "7a5e76c947a1d719b5f6c6d68364789dd143b224d60e7d8368078ad39e9208de",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/games/wheel/": {
+    "hash": "68b4fedf55548f6e8581de65c1fc10b383e49283887f0190c78d7fc8501618c3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/": {
+    "hash": "8d89bee84fb4885b68ab9d1b8462dbb06bfebd69651c9815d0632b540177386f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/live-casino/": {
+    "hash": "bd58598176dd69fc339ab979142a9f0cb2224b360bb769145fc6763cda134349",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/login/": {
+    "hash": "6bed91ead6ff7049d6224f6b6bfdbce37a351fb0074d1037c0c4629a45a4e5ea",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/payments/": {
+    "hash": "971644d6ec9467d1b43f1fd58c6ffa58fae0ac90d6e3859e6f89f089a6036ee5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/registration/": {
+    "hash": "d8539dc19e289f3a6c99ae8850941910ba653bb4850bf9c5f89f9e41ce6151b0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/baseball/": {
+    "hash": "fe31cfa4963aa5e91043a90499053f8b0ad063ffebbd5446168a6c4ea011f0f0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/basketball/": {
+    "hash": "ad12b2bddb68e7a0672bdd7c3da84c50ae78faf406f9318f57b46fc55ae46ea4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/boxing/": {
+    "hash": "ae6696a455c90462a2fd18b78343fad7f1075e26e45e1a3789e4ad5dd7b86d89",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/cricket/": {
+    "hash": "6ad4bc0766950d05273226075290a634e2c33feafcbe21fdec138b38d3dcd495",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/darts/": {
+    "hash": "bc0b39a8d46d8655abf64149e91152d64206b639312af7b5794cc3d64c74617e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/esports/": {
+    "hash": "71d4a0e622127bd2f8f8106586657f94b9bfb3404a8cd9021c9ef070c545d569",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/football/": {
+    "hash": "195513a02d950a43f7196328fcb66ecda304fd2bd0bcc56a0803eef9cca18e70",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/formula-1/": {
+    "hash": "b83e3a8c561b15ab581f88ad71e982067ce5e858304fd457bb827b7f9c6eb8ec",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/futsal/": {
+    "hash": "d26b0158dce104b6d9eb48adf8ef6172327ca0f795335cba79ed644f79abed6f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/golf/": {
+    "hash": "4ed2904204075c7115dc338a322acbf5c055ca2d09ac2279ffc06516d4490d50",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/handball/": {
+    "hash": "2be9bfaf36b2c13270045cf8e70ae4a33b4ca4149c19b1e22223ae62978f6850",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/horse-racing/": {
+    "hash": "ba1352780bf8ef41320861e8a3e12e3a46fb246f0782d52e880ca6611c22e6fc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/ice-hockey/": {
+    "hash": "89252fc0bc0ecd96355c51ef54ae0bb829ddee521fa01f93e2aa346090a69d25",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/": {
+    "hash": "756953380077b668a50c17ad88b53506fe0a1d7cdd1bf00f9bb74ff2b139992a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/mma/": {
+    "hash": "9aa957792a8baa673e99e939cd8a8edb9aeb5691bb12eb7d45132b3188b25766",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/snooker/": {
+    "hash": "ebc92918c31c8efdd0e4845fbdcd64574057a73b7b1fc71036797e447ccaba9b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/table-tennis/": {
+    "hash": "1a796de6cdadf5a1e299f39b4322aec2995d98aff00c67936835db2915547d80",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/tennis/": {
+    "hash": "2d75f783d8b68300f4a3ecc6fcaab17244256514c8fb87d4ba421313c546392c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/sports/volleyball/": {
+    "hash": "0f3f2bc526529c72268f9467d835bb2cb4b67be55aae93eed3be1ea80815816c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/stake-originals/": {
+    "hash": "4fe7882f47691924d25942b7688301b056efd674d7a08cff7aef9675ec1c3681",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/vip/bronze/": {
+    "hash": "ddfbfb475618c2b9861d33aa635eabf9c46146073946c5832d53d5116875cacc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/vip/diamond/": {
+    "hash": "873256dd608885303f447dc6e0b3d392d7d60270cff62bc3f032464ce3442838",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/vip/gold/": {
+    "hash": "c0606ead83ec7be56b43136461e083a7ddac6fd64885df7249aa745d42532a5b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/vip/": {
+    "hash": "73eabf1477353a05d636334ee27f78b2f891e3ec6eb3c57185a23146deb6b4b2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/vip/platinum-i/": {
+    "hash": "1d4618e12fea851a4309e2ecf4b65733fa81245c1aadfcb74eacf72611785e42",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/vip/platinum-ii/": {
+    "hash": "18cfe7626e0e189c6f813662c89733e26a28614942e24565fa394dc429403513",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/vip/platinum-iii/": {
+    "hash": "29aa5640e27012c8991af5b8954ee01f895ff8b13340749f85c32565fe18f764",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/vip/platinum-iv-vi/": {
+    "hash": "c97c54cc24d31edee143726b97a2c392e642d460cda9e3cfda9a2df6ee567104",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/fr/vip/silver/": {
+    "hash": "eaaa5c8e64450a96bbaa1ea2804bf2faed41a1646712f5a5cd258d722306c88a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/app/": {
+    "hash": "d33f6a52cfd29ce263865bb034a550b68ff15e215b43519e69b4c32aa8aac9c5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/bonus/": {
+    "hash": "49446dca0d7a7ed409103d17dd1ce7b72d7f0702803b28f3861c9b7a35f73ac9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/casino/": {
+    "hash": "e43431674de965db8b58a7f80d7f53e330300f3f7778b118ce0bc24d10ec3d8d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/crypto/": {
+    "hash": "358ea6ca966b9660224130eb257bcafe3ee0ea13fadf67ded99af702d49a9aac",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/faq/": {
+    "hash": "87b259965f8788181d7f2e06601c640f28f4d2beef632fe0f4163a4b660e4302",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/baccarat/": {
+    "hash": "f7372dab86527ca40e2656f62a899575754d6516b1334814a5d152940a6a11cd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/big-bass-bonanza/": {
+    "hash": "17d433733fe11ca67f2ec837f546f68eb4d953e0094f33875765983fad528145",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/blackjack-azure/": {
+    "hash": "e3a4e7d6b8e86e6882163f458a2392f29f2dfc47b6f3207b6e2ba61cb33de7b4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/blackjack/": {
+    "hash": "3c9994cadfa182f9d5316b6ee79f87b095aa3b8f039afa80131466c0c4f9966f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/book-of-dead/": {
+    "hash": "5eb383ca9ced2995723df0ba20e41ed04377eb22a104aaddc3c1cffcf9996f40",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/crash/": {
+    "hash": "80bea61dfeca4f5f289c6ff22d02bda614b760a7462493bbd2707fea4f342891",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/crazy-time/": {
+    "hash": "56f6977c13a315f603a6b9676c23322406cfcd9415a54c6f804f607b8b0f4437",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/dice/": {
+    "hash": "6fbf84f5fe0a456cc008f20fc98a313e2f30746156a9b576ee738e62c9d34152",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/dragon-tower/": {
+    "hash": "97007dc1a4afd91a1964ce0a4e54f5430a8532c80b0533bbae1d6483fb89e849",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/gates-of-olympus/": {
+    "hash": "1472e2716f828ef58366d1cf179f3698048ee0980b8a3d3e7b0b1588e7693898",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/gonzo-s-quest/": {
+    "hash": "b2003e8c72343ae9ee4544670051c9ff7fd9686d96c8eb5bdd3f0cea2ff1e1e8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/hilo/": {
+    "hash": "86f0d04b2f4588aa9bfbb106839a2af91b94cd31fd992797591701c32664d6f1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/infinite-blackjack/": {
+    "hash": "eb4adf49b6d8264e41b6ee7f1b24ecde02a7774d8ad0a68e373296abf197d1f4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/keno/": {
+    "hash": "cac8544b87d9a98353c064a199850c514c3c57e099ad2a8ff5fcbca49b0bac82",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/le-bandit/": {
+    "hash": "5c541cc914dff2cf1034e1c0cf0e981866ef2b7f36f9b00905514955430bada1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/lightning-roulette/": {
+    "hash": "60f2700b372d861736a61061af882596948453e0b058b1f710e82aa4097f1036",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/limbo/": {
+    "hash": "1679b5d372b17677892a6b1de1fdba16f8fadce567bd125860b501a591fa0178",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/live-baccarat/": {
+    "hash": "6977292b2c268fc01de044f348af4b4c4b9cdbc46427c3707389aa0d14b273dc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/mega-wheel/": {
+    "hash": "87064c06178fe8f57aafa9876e46dd4d0ab2648cda0e766bcc4cb5928a8f45b1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/mental/": {
+    "hash": "c3cf3c7a7eea51e6b88138e94ef2e840d05360d95f03d24a202bf58b5ac7f60b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/mines/": {
+    "hash": "f1b44b1b3b33992e6a291caf9e06cc388414ce936bc67ab1cba50d6294b3639b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/money-train/": {
+    "hash": "e51297f4f94ed520922143f21d21a0d3d1ad1eba4ce0d8ebe276bd3a22ae49ee",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/monopoly-live/": {
+    "hash": "c33312369dc3e7f470f2ac3d7f4dee69e8a6d29e6ebc9b6a19a662df0bb5d741",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/plinko/": {
+    "hash": "4c3517b8d95277eea3176a0c15a966ad28f3ce4ff6afecd92d957859b78ff973",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/reactoonz/": {
+    "hash": "ef4e00c1bd49ad14ead59f27c3feff3247b673ef554425d22dbcddad013c7289",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/roulette/": {
+    "hash": "4b71b2d9883b7798339efe790a20e1b588b25c8b25446aa1372c1b553838188f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/speed-roulette/": {
+    "hash": "f58e5df327b818becf0c7130350b9cb7218a297cd6c876e68574c1f2e66a08b6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/starburst/": {
+    "hash": "615b77b0a5a0fe8290b67931ae5f9c3f5dae2981788ac4b7d181b17bdfb44ee6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/sweet-bonanza/": {
+    "hash": "540360be86b8de0ebb759e06da0fa228dea3379d618211a4a7eacaa48f788903",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/the-dog-house/": {
+    "hash": "aa25e28815117bc91ace5c83f2b09af2e26f21193320ba95d34bb797f3c28d80",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/wanted-dead-or-a-wild/": {
+    "hash": "7d29a795444d0ceec240724defc18b5af10753f4cb6e98bb686547121ab6dda4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/games/wheel/": {
+    "hash": "44f423b3da200d49fcbe022338f6d441dedc6b730231b65b758f6785338aa932",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/": {
+    "hash": "2e59575151824dd09b3aba89de4341226d0bc030f51c0c70a54248872dd4e614",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/live-casino/": {
+    "hash": "8f5a8771eaa70f4d5ffd8612907b4cab440352b709757ae6b85f09cdc0fdc43f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/login/": {
+    "hash": "dc2ec1d116b48c7734af85a82351424fd769429d6ef61de654314b055866bea8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/payments/": {
+    "hash": "36fd64036b0816451305c2045b40c886ea7f03294e10abe442712bdcb6e42d40",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/registration/": {
+    "hash": "50c2a317a4d5ad56af2e11dc9e5da61ab05cea7a5e3f7dd70b4abf5f065c8450",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/baseball/": {
+    "hash": "cc6630d28d5f4a0ecd640fb1f055621ff067dbc316a35961f1d03c7d6d4b51fc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/basketball/": {
+    "hash": "4778098304f74bb1c3e1cbcbbe7449bb539ea21334d109bf7dcfa4333bb22d5c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/boxing/": {
+    "hash": "c072f353e766fd55da482b5fdf3f807f0cc155b48f26d5b89dcd36f5bcd70126",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/cricket/": {
+    "hash": "fbb5d2493b1f2afd6283bfdcf5e77be44b886ee56835cbee6692d10397917869",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/darts/": {
+    "hash": "d8425bea48d867f3a64275af0dfd19964edb7f0c879efd7128904e719dbbc073",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/esports/": {
+    "hash": "410a5f2c446a9139f71598c1dee15fade26c710753b9fd2fd3e0fd809429f0db",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/football/": {
+    "hash": "2e29c7c9de2e4c18ced5cb5a1ea2eae3a27ced0056872e96392e97487c8785d4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/formula-1/": {
+    "hash": "ebe2c39372a5b4a08dcf9730b8e2b35475bf57229f451bbb5ced3d2c86411214",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/futsal/": {
+    "hash": "64c1c9232de67852ba3390c498b22acbc518a81912561f8d42781edf3e73c510",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/golf/": {
+    "hash": "d7eba932ee8ebdca1db7d4d41fe2871d2d0f8038eeeb124a66f2432dd63bb91e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/handball/": {
+    "hash": "4a336abdff9c30668e6fd20cfe62c8e116136c9d3a86286cfe4ab39521001cc9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/horse-racing/": {
+    "hash": "28fe5583a9b3d2d14015152296e733e78e36ac407e964026768d120950b9c67b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/ice-hockey/": {
+    "hash": "aea1973a0116f34079de8706451a5ff199aff1eaccab9c6d467e842a2f641a78",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/": {
+    "hash": "c83fe9635807e9476f9f64aecbf5d782f8225254979b5153656418ccf32fb880",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/mma/": {
+    "hash": "b5f39bc9df955808e6b37892225bff6566f7e00f688aa3b10ab041cf1a33f8d4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/snooker/": {
+    "hash": "20c8134bad7b2da42834e897116a410380f3bb756a3f84c1a6734bb5a519cc44",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/table-tennis/": {
+    "hash": "420aadda07f2ecbb3428244c26ceeb0259e65d991e30e13ce0c458078f2a7aab",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/tennis/": {
+    "hash": "be9c73a1574ec907c3b3c74762d8f99961baf5a883c93e13643a297cff06ef9a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/sports/volleyball/": {
+    "hash": "d5d7d7159089266a1f9f7d64f05ce3a507963b0b106034eb4bc546382ae55405",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/stake-originals/": {
+    "hash": "705368d7e4b324e6728ac9e5e083c0229c4d4c8796964e367715c8056551705b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/vip/bronze/": {
+    "hash": "a2a15082f8dd8f5e708dd499cfeb49be15a8e9ddde2e1498db2cf1ea2856bb0c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/vip/diamond/": {
+    "hash": "f12fabec83ff3c126df7a2ae58552db4a8fd200541a84f488926b7efc78d0748",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/vip/gold/": {
+    "hash": "094288fd84bfa7b95f921ad9314a09ce12ae122a40c1f0dc6ad33848efd41971",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/vip/": {
+    "hash": "4f40fd75a624def4acf0fe2d66f6fd36be3cf70c4f3a1d2948840fdc2f738f16",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/vip/platinum-i/": {
+    "hash": "916ff8d0744fc69b1a9186a772f6e48a0660b2145cefc17f38af20570ff4647f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/vip/platinum-ii/": {
+    "hash": "b52820097ecec09a3a7dd807509d9362f72bbb6624c30bab41c81e9f050b279e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/vip/platinum-iii/": {
+    "hash": "1816fdf8a8c8478f58093fada0fd17534d7f8aeaf530972d7ed162d356b637a7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/vip/platinum-iv-vi/": {
+    "hash": "00d301264d6e3ed234d670e32c465952e1a5c4d0e96ef57f8a7e1ebfe0512f47",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hi/vip/silver/": {
+    "hash": "1927b479d94c466bf0a6034351f60d231235b112b7504f1f88b09db3c5f6a45e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/app/": {
+    "hash": "5cf7283a19fd07e44eddc1052e345bca04ee3461276dff5485a2169c9fa08313",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/bonus/": {
+    "hash": "e25b4ae871a82fa61e3f92ce1dc481ae6d817e5a7617021b0abb03093ebb1b2a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/casino/": {
+    "hash": "27bc6612315d0ceffea5e68e0b42f777f5c9b6b28fcd0207c1ad76624c541325",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/crypto/": {
+    "hash": "eaa720b3e556dda74a5c0bd20180121985e69ac5c9e5d77dc5e72eb6e0ea46cf",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/faq/": {
+    "hash": "568930ea151d0e3dc5356ac9b8ed83e2e1852c3d7bdec0e10059b80598dd0a6f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/baccarat/": {
+    "hash": "380189ce80cbff1dc5b091451250af54be064a5a5b5b3bb86158ff2631a78111",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/big-bass-bonanza/": {
+    "hash": "d5423aaf5ab85d2ac8f96023598ff57e48ce0bcc07c3da67507dc1d5986fef2f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/blackjack-azure/": {
+    "hash": "2fe4d993030c81db14c7e98c8383fb5f422cb367f80bd99859756375b4cb2cd4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/blackjack/": {
+    "hash": "f067871bbcd04ab3a6440ee6f5710b3a36c5c4082470791cd208afba61afadae",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/book-of-dead/": {
+    "hash": "6f3d4391841b53be44e72ce65db1697f2208b21f1b0d3344e60ea7cd3afc226e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/crash/": {
+    "hash": "29fec605e69ea7599d3911a6345f126dca89dde34fe7f6cbe003b004e04bfc8d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/crazy-time/": {
+    "hash": "b9999697c5d2537d8a3b0a4b47a9695e41c5ee8876c8c701afa8b996b2cc9abc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/dice/": {
+    "hash": "48f95fa8441945d5a16a508bdf61b92ebf19ff08092641fab2b58545742b3170",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/dragon-tower/": {
+    "hash": "26e840197a2b4cb622b15a47803a5c7db0dded4cb3cf6cdd995fd216f9c4f408",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/gates-of-olympus/": {
+    "hash": "b9614fd4ce2b961e0136282136ffd5f4598aa19a0f2bffe5a316d6e52a3c41d6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/gonzo-s-quest/": {
+    "hash": "8fe5a6c61c4a550a5131eba320a6f6452fa3a6a2933be3a2daedb8d9da650050",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/hilo/": {
+    "hash": "b96815b61e75262dd0da3361977cae36ae6b3c06b11a47da0cfc7c2a7ec850b6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/infinite-blackjack/": {
+    "hash": "e46a89844282f82e28329fc3bcf9aeb2d4a18adde4d71fc2b9aec1a5c68b68c7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/keno/": {
+    "hash": "1091b48846928a5274bf87be572b5017b03b725f2d8cbe5ebb6ace024a28094b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/le-bandit/": {
+    "hash": "dcc88fe49da7c58c5b02c3da747f68eddafa831336894eadcc520e32e9aaf105",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/lightning-roulette/": {
+    "hash": "4dae71f3fb63306ec001959c20d3f77d0fd9d35a412a3b565a39321628527538",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/limbo/": {
+    "hash": "9465e6f9d0fa26d3d2af4a40767bd5cfb433733ed12c98767e20be5d9f7ac0be",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/live-baccarat/": {
+    "hash": "1d1d2a550e65840d444c624cd83d3cb05bdbc8ea0147a7a376ab40e14dc21e57",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/mega-wheel/": {
+    "hash": "e19d6cdd376daa29cf3f19ced82cab0628660c23aaff5aef346e697245a7b427",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/mental/": {
+    "hash": "2cc1bc205ea31ba82edc08cf976b95215373b2a7e086674dd302fe7b570ee83f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/mines/": {
+    "hash": "3260e2c469ac8ed8ccc16dd7ed6cda04e1245ee33b2d682c762963d6ef11a4e1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/money-train/": {
+    "hash": "877ec2cf72cd13ad4e3135a980671d8bcb9db3277141f6f3b7ab79a4921089ec",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/monopoly-live/": {
+    "hash": "53dd88347cc4d3c6c9b111f83d1539fa355be17ca50f744e9f965b86e68c2660",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/plinko/": {
+    "hash": "f6cddf717e66168a40246a6fd0f1fd1cfff9da1a0a36e646d9eba9d51939b72e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/reactoonz/": {
+    "hash": "e6114425c593ea69cc2467ec610ecd9b8ddeab9ba401ef3ac49297929bd944f8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/roulette/": {
+    "hash": "95f0c454b605ad6d8186c9959f23af1c57b0ecdce6a789889ce260faedbbd3e0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/speed-roulette/": {
+    "hash": "61e026922658d1d88114472aa6fe0661f7addae5ad6c61b576671fb65eb5d57c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/starburst/": {
+    "hash": "61caca7594cbccf17d44c76c6c2bd3b653bb40c48e888ef3669d5d943583ea6f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/sweet-bonanza/": {
+    "hash": "3a2dfc7815571b72648b18f785fea0fb4899f12bf70938076b54bea5345cce17",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/the-dog-house/": {
+    "hash": "b9f27bdd82fb044f13ddf004d649039c43cd80005cf2d95806d743d386ad92ff",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/wanted-dead-or-a-wild/": {
+    "hash": "440f4e4211b9e07f73b5db14340144868d34701ed387b90b0cd45738dae9a273",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/games/wheel/": {
+    "hash": "77fa4cc7b7395a10caae622e631e4a70779c95ced4e0bcce5bbd2551c13d4c50",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/": {
+    "hash": "4225431f2c4b27aefd74ab8193eea8c652645232c5c15d3ddf9f4158b225cd4b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/live-casino/": {
+    "hash": "5e85b2ce5063f4152e1e43d71e89749d41aeb200be1f47731cce6a32b53a802f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/login/": {
+    "hash": "3d85c7271cfb65adcf1dea6f23c766346ee72fa3b41c0bb09dec438c39d86579",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/payments/": {
+    "hash": "363f5d059225cc92f234dd191da7dd4269eae137012c527edffeedbb6965f0bf",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/registration/": {
+    "hash": "a0abc0f0902c16aca0511dfafce31df9c5189c8063855a32831d2064d1a6249a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/baseball/": {
+    "hash": "c72f839cb85218fffbaad72fc04f44187c29bc60fe15edbbecb83ac0fa9ce0bb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/basketball/": {
+    "hash": "764cb65bdded0725ca02fad3a6c8f6d1d96bb8ec38f816b406390833eb955096",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/boxing/": {
+    "hash": "6795d5b2707a78539efc1e233d97db1844f5c81c4054f0f7618800ea4c478784",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/cricket/": {
+    "hash": "230911a64172ef36013f44150999a9d3ec6deaba400c0052f85d568c3f8f6730",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/darts/": {
+    "hash": "7446b3ef37162840edf6672f2fc5425be4fb03d64a597aa3d223f77edf89adda",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/esports/": {
+    "hash": "64b054a4efbdc099294c05e630a25f28bb550db7d08aa84b44d70d847c59efbe",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/football/": {
+    "hash": "75efc2b0002b2d376064b240f0f022cf4a4452e377f5e686eb971b5e457df134",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/formula-1/": {
+    "hash": "4581af8dd17b948f91d10ddc0e96f68ee11fc08b5772011ae886fb83b8c064b7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/futsal/": {
+    "hash": "e49d92a43ec1555713d554840514eada09007dc7bb885876476aa101441f458e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/golf/": {
+    "hash": "84ab8d5f845230bfa1211a5f9e7e2398a649fa128741687af25ea16b461fbafb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/handball/": {
+    "hash": "dcf0051d055cc79cf6f4fc0243f0ac3e34b1f50e54eb4ac0fddb043b4cab289d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/horse-racing/": {
+    "hash": "3c906dfc14c4d9fe989d0d5cd74980bac44e5d52df4e0084565b4f10c04c23e7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/ice-hockey/": {
+    "hash": "4cc5784b014d296deae689d97f50fc6ef5cfab270fb61963cb3604f65fc629ec",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/": {
+    "hash": "38aca606e76fdcea0428284cf0a06911d8a1583028981ca6df49dd338041b732",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/mma/": {
+    "hash": "61fdf06dd14f94f0155877d97ad7b62a66c3e743956de967bd3d75f878177d53",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/snooker/": {
+    "hash": "c7910cedf91af760d6865393857d2266c7fad855089e8c6455d8630eafce65b9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/table-tennis/": {
+    "hash": "11c7c0b52ad047168445e78450f5defe86062b96d411f25438f3adad3e49c54d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/tennis/": {
+    "hash": "74486a165cab45562319551bd17293996beef969d9ff110cea064078e7e4002e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/sports/volleyball/": {
+    "hash": "defd0b891f5c9dcd267405e387cb3ff9441f5f1b2245675e86e3430a250f09ef",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/stake-originals/": {
+    "hash": "c4a6fb06d6b327f8648e71e08394f2700ddb926595833013c5e08b81101d5bab",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/vip/bronze/": {
+    "hash": "5eb777290d7a5c10d19cc66f2ae519b093c0daeab4b7160ab7619e03e67c86a1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/vip/diamond/": {
+    "hash": "9617714dd7708c60b1c88f81a1f3bb8453ac86ee55425a57e942dfddfed24d1d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/vip/gold/": {
+    "hash": "8f3b3c647e7a315917c4186c2b20e7b7c69f7706aae4708404a7b6a9d6c77d9f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/vip/": {
+    "hash": "f8a2641c2e432cf1700e98c794b909228b49c493676f316b6a2e1fbb5d9b9180",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/vip/platinum-i/": {
+    "hash": "6d7c059ee0db1e8a4c994ae23c36d707a475f869bd95b5ffaa752a6fc6240fd0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/vip/platinum-ii/": {
+    "hash": "44d537d0f164357394ccfacb6d21b78250c4af2cc8c2edfb2e52d1a348e62e22",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/vip/platinum-iii/": {
+    "hash": "2ca3420411c9b298c755850ffb9b53fae29599dfac998dd5bc761ef700c4f627",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/vip/platinum-iv-vi/": {
+    "hash": "f174e68097c0c527c25bbdffc2216a8d73df458396c4f5210181af3dc82525a2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/hy/vip/silver/": {
+    "hash": "c9b1c2d56a1831ba71927fd71a8fe5a61dbad9873f9ee6a88f7e35163c2781db",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/app/": {
+    "hash": "777e93d489704b765dca4bbfb73b164b8d1121ab84cb5ee5ed3f3cb1ec870023",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/bonus/": {
+    "hash": "17bfb04dbc4b834cf67c4826b80a5ba7691d5cea13f13b4a28f9e8e2934ce3b6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/casino/": {
+    "hash": "c4df80bcd784742ea98a7c3ddfc2a35a22137cd438e42d0819034a713d143c92",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/crypto/": {
+    "hash": "311e20a5e38f310a2d2f043fd5acb10703bc75aced57ace5e8b6cdd6aa12371c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/faq/": {
+    "hash": "f093a693391687f5f40d66f77aef50bc15f5d4d36c8d2a7b17a1d114d4e0bf36",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/baccarat/": {
+    "hash": "0e58925601d5aeae14863f80b002a73925b0b65ae84d8e090ba445ec94e37607",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/big-bass-bonanza/": {
+    "hash": "c0203e0d5c665c45991dfb7e7fd82272ae281f42ac141be7fbb0e3aad1681913",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/blackjack-azure/": {
+    "hash": "36fd48b229925f8a6a6327ca80ed967367bae438213fc6bb431b7bc736ff3617",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/blackjack/": {
+    "hash": "afa422f3773eae932981f4cd4f6ca1ae4d6bfd8747c4f8da41550175736f71f0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/book-of-dead/": {
+    "hash": "57535a8e3a0bb8bafe78afe1d0c96ac550a943d93676a56308a77d0b70d5b55d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/crash/": {
+    "hash": "2d6bdbc6539740b9cccb483360f959f46440baaa196cc604b1501bf6e19d014c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/crazy-time/": {
+    "hash": "dc71bded80f8a9d7e6f70ad9c0a54a8555b889b17ad7033f2cae520410c8e455",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/dice/": {
+    "hash": "324ed693a0e26ec50a6b2cbd77a7cb70dd74f8e1013c0bb43a37b14f12cb7581",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/dragon-tower/": {
+    "hash": "7c1151a8eed94df4919d1f3180fc2eabaa5912f9f31432ed661993cbdf5a3d55",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/gates-of-olympus/": {
+    "hash": "c7a56eb9f9a41ffc807672fa8976126c22d2287f1e038628cd3f18188d8cc4ba",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/gonzo-s-quest/": {
+    "hash": "0a6439918b06a25b2a9d0f962b3c940b67d39c90276b48cad3958e42867c8863",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/hilo/": {
+    "hash": "c931fda755601a3655ed85ae5027d503e906b1795af114cb5c695a4dea5e0743",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/infinite-blackjack/": {
+    "hash": "81d306eeeb3281ee6d7cd9293ed1a75108e4e7ba602295f6b8a4f80edfdddf71",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/keno/": {
+    "hash": "7ea44488838d3fe670f48df493cc5d66b516056de6de2a97ce600bb8eec833ff",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/le-bandit/": {
+    "hash": "34182f46965d44177eeaa0fb99011364c8778d6f974b08bfdada15333e6b28d2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/lightning-roulette/": {
+    "hash": "35851c6a303645e88ce5f11e2d398f5e816d461072ed20e5ac32b8440fc4d92a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/limbo/": {
+    "hash": "e41b40ae44bdd4565e49260cf008ec3d508cc038bd2bb03352b4d61e31f65312",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/live-baccarat/": {
+    "hash": "4377e0e4c821ada4daa169ab24dbb3962ab694c19b665190a662061fbdaa1328",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/mega-wheel/": {
+    "hash": "c832a6c6db954437b5d079e57e6efb5a139a2ab8aa3276e3f934402b464793f2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/mental/": {
+    "hash": "4d542df4667843783690392f5f7a8ef3f6a3aea0a77aed23abef10ca55c88a84",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/mines/": {
+    "hash": "695df8d2c1a02b58430b127b4251af6d24eea74dfcb6791af187cf4e25ca1e4d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/money-train/": {
+    "hash": "dfbb9b2c903bf2302c647162ecabf4290b2592c7180c8a774c288eeed74d8c1b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/monopoly-live/": {
+    "hash": "f469da6db645f7ab8d96f6a3c6ef7597eb95a7bdf32d0efb64916291fb2e7095",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/plinko/": {
+    "hash": "681da8d365dc99d811ed142ab78f37d1e06abc12d991e63698590d242a67aebe",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/reactoonz/": {
+    "hash": "64435ab346fbfb52927fa1f6b30be5413e05b45418911966762e41e4e4232270",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/roulette/": {
+    "hash": "3d92f464a2c91d03ae19302cb56b14fa195f5817ceff0c9f44876cadb56c686b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/speed-roulette/": {
+    "hash": "c60f6845013a3369b720f9d421209b0f0b4b8c00927c1a339bdd7fe98a92b38f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/starburst/": {
+    "hash": "b8c59e8e0ee23d820b494abd00ec646249392f912b869cd1c22eadc3acdea3fa",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/sweet-bonanza/": {
+    "hash": "86bd3204bd7f51cef676fda0d5e2d4dcc00a0fcff7e521c5e11cdbae38b8c4a5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/the-dog-house/": {
+    "hash": "5b26e459140b8bacd7e8eecb5e9f26e41287b8038f5287025389509d7abfc8e5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/wanted-dead-or-a-wild/": {
+    "hash": "896aa4a8d451424125bbb064bb05decca19540ebed6b0efb4cc982dc8dca0bd5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/games/wheel/": {
+    "hash": "31320eb1756570078a9f86cce862e6b6eb15d8436144775e6bbe759ce4ee3d56",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/": {
+    "hash": "25dd9d8843f794c39eb4120c857dcc46014434f3ac2c94ca10761f8ede46a596",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/live-casino/": {
+    "hash": "700ad196877a31714ef544a8130aa26ad3c1d890706b8907ca0d953a2093a4fb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/login/": {
+    "hash": "860caa4927fff5987127a035f82fe8b0134935dd4df3a102540d760cea3410ec",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/payments/": {
+    "hash": "56e9b58cb94aaa67f1904d51914fddefd8d916e637485c644f7d27fe593068c5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/registration/": {
+    "hash": "0f7a2ae8238b43f56c1462a669b48991fc0b42c7fd301575d87fd1f14eaa5e31",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/baseball/": {
+    "hash": "7bfd3d707f1e14b7c7ce6254ebb75273f31eed9b255cc52fca0429efe0e7a800",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/basketball/": {
+    "hash": "24dec60b52a1942bbee1a18434d5ea61b5807cfeab988b0b5e52c928e1290f55",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/boxing/": {
+    "hash": "040ec77e397451c75e6f5e14d54dd0f1219335acb41729c3360f902abc54f9cb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/cricket/": {
+    "hash": "caf3251b7be953ab7d38d7c70158e68d948a0dcbaf893a45cff05c1ae3111bbe",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/darts/": {
+    "hash": "daa285d6bf26cacd1d1f7a88e6e321c8923341b034f9c3fd1cf390e3567123e0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/esports/": {
+    "hash": "7fbe637153517be3aa546545523862216ca38af0914d71662e243742abb9bd71",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/football/": {
+    "hash": "42231d4faea89da76fadd6e7c8931b8e528ec2409adca4799c6628c74a41a13f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/formula-1/": {
+    "hash": "d491ce0e4e32d7866f715b3e82133837cc0667673da8fe737f0d8f130b43d5b1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/futsal/": {
+    "hash": "5de35ad24554debcd234573975ea266a98689ddd41fb66840bf52470e65f8dca",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/golf/": {
+    "hash": "e3cab19483cf514ac8bfbcb8449748568dae05695ad6496f885be94cb9635016",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/handball/": {
+    "hash": "d3e14f2e9bd0291a27ea0b130c78d808bc6878cc63ede14bae3a3694d0676dfb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/horse-racing/": {
+    "hash": "eed215fdd36250ae24ccd720752c770c190310e30f8a80879e082770bfe85a65",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/ice-hockey/": {
+    "hash": "396581e3d13236b844072d9a199fe0b2c2af3d8f6f1992d599d9fe65e46b8466",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/": {
+    "hash": "9fce6e454bc50ec6f2b2aae8727fa4ed84b80be3badea7227b949aeaa3ff0f8b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/mma/": {
+    "hash": "dfc9222fee753a00284ae1c6c80a0b502fc408f49f7acb1e85d98deab1c9fa02",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/snooker/": {
+    "hash": "553d89b514f58e55c670b7910ac135cfe06397d67b5d3b55cf1e62dcbf50e3cb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/table-tennis/": {
+    "hash": "668835200711cd28d97b3e36f91f904ee4bd8f7e334729e76d65642884a4b1ae",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/tennis/": {
+    "hash": "d9a58acc178923e708654d25f70822a2402c36d9433fac006f7ace82157e9a7f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/sports/volleyball/": {
+    "hash": "abc9890a2ad6e60f34d33b3be644a85b74ea9b25d9da3dff9dae954dff2b3797",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/stake-originals/": {
+    "hash": "21e8cabd21bb452b7f2d63615d6f3a9824a8c3f99ce8b45cbfae4e39304a3c89",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/vip/bronze/": {
+    "hash": "4cc4e06fd8defd8d5e3474c4f961b17e60563f59543d98b590e0056848b1e185",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/vip/diamond/": {
+    "hash": "1f3f611527ca3b374a70705483943f62dec7b7a82a889e28aa4b7ff125f4897d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/vip/gold/": {
+    "hash": "ce186cd4642cf509dfc39428467e6b1e93db64a70b2c959c3673011131ace29b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/vip/": {
+    "hash": "b1ad2ea56c0e8a6eb3b1c910ab384a087bb269494f827f0c2af17fb086b2f359",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/vip/platinum-i/": {
+    "hash": "b95f298c02cb2cc5700a6896aa936685a6b5b17b77db83747a879d198ad7dd5f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/vip/platinum-ii/": {
+    "hash": "b32e6d9d4142abef21922e0a7e9c2eb3ce953408455be079195f06c9cac350c7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/vip/platinum-iii/": {
+    "hash": "2e1a6d8b86a6d222fe18508f9b92d021990d23449e7923a5f23fc02d970cf546",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/vip/platinum-iv-vi/": {
+    "hash": "6b763f15c9442e7f3f431904ccfb3a5a546b4f09dd717705c4bf72dcb296377c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/it/vip/silver/": {
+    "hash": "a6f964b48b3700d9b7731ba53c7d4912b9f31da89367b76d2fab2050d50eb608",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/app/": {
+    "hash": "ad1c8fad1a83d1c42d1c6ea3fe860b4287d7228302323c9554da1f1178ed0306",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/bonus/": {
+    "hash": "24ff526b403bc047bbd347df21c69235fcbb59cc1e0f01cf0220e80e2aecc5b8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/casino/": {
+    "hash": "e4eb6b9f474c7d9838f62bd77e6f5320d85d56c7755fc352c7b2aaf5fc5d0417",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/crypto/": {
+    "hash": "5688090db8683ecea731196b3f3f0b88bc3d8cb8268d2127f0b988aba4cdb0b5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/faq/": {
+    "hash": "74603c9e7aac2b6e3c0a17dae7dfac62dafcc14c3896e73246f9f5e3608707fa",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/baccarat/": {
+    "hash": "d39a46179e0923b0339a8d8727799ddabccb344196cf343005fc693fe365bb60",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/big-bass-bonanza/": {
+    "hash": "f950512fe40ad748207f8d76e7779726cad61572b660debfbe1e61915d6c1985",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/blackjack-azure/": {
+    "hash": "fb125bafcbeb37a68ae72e21c22bb2460556c923615c3602b4c6aeb958dc4f6c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/blackjack/": {
+    "hash": "94951b1ec7dec6b589160c6cdf2d2adacc26e9f26c5e30cd4a072ea047ae4054",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/book-of-dead/": {
+    "hash": "167c48b05562cee548847b4e4e865b033eb895fed71774f4cc3c027caddd5f5e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/crash/": {
+    "hash": "81e29d6722cfbefeffa25ae94d02969e43c36f5a974bff6a9b5dfee78a42cab6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/crazy-time/": {
+    "hash": "f7d98c485cd180a4c980f5e048c429c39deceffc2daff176fc111282ba0e76c0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/dice/": {
+    "hash": "7b36f0cd54e1aab34db56e722474de18c4a7c08df1cb12580dbf1964410a339c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/dragon-tower/": {
+    "hash": "ec3a6653d8ac696a77f076aed2cf209b19911900fdf745a19e3a6a08a4055d39",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/gates-of-olympus/": {
+    "hash": "562224f272eba708e5f20ede8c6f07998ba00e7419f8f7e2f43c5bb1819495c1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/gonzo-s-quest/": {
+    "hash": "e832a5c8ac65134d9bb1476985121e5ea50cf3e6b228e1069f06256b2758c850",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/hilo/": {
+    "hash": "0a773841cf6a109b94278cdeb325f644add55918d8530e89e688c40a78daba9e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/infinite-blackjack/": {
+    "hash": "c82c8220d24d9e40d449669fe7cfe56b50459f6fadc26442ead9fe5d7f601c49",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/keno/": {
+    "hash": "ae173688d4eccd54e12ea64a035d925585a2c110faae2b229be75a976b1f82a5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/le-bandit/": {
+    "hash": "1e35f1652f5c1e540a63c8f1779057daff1073869e2a978966fd808c15600c0f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/lightning-roulette/": {
+    "hash": "1096a48dd7c4faeedd9fdb41efc993fff5e17546cc8bed4ef368eb58e112a1ab",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/limbo/": {
+    "hash": "856f2d446877269352b18837a9782c755ebb5b330cbfe2fd27d4105f5d68b5c8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/live-baccarat/": {
+    "hash": "a76188739a078a405b6b870b39e0f4c48767cba4101a3df527dd5b37c85fc9c7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/mega-wheel/": {
+    "hash": "f9d493d01990d02beca3f18bb851ac26265772f803f09fcbcf3e120020f22319",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/mental/": {
+    "hash": "eda87bc0bf3d40f8bc05ea124102c949038a232c53342fcf6fb1c42e8fe27739",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/mines/": {
+    "hash": "3d3f9a95e412a93a26129f34513d2e62870ff758a7294caf51083daf62f11f9c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/money-train/": {
+    "hash": "2d510f967d9b8a8b54fe232ccef34e7f256b24da2232f1e0e3a84796c3a2cde3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/monopoly-live/": {
+    "hash": "44d593392e83d0b77549e3ab23cd98464c6112cc0aca500b70c01e45ad1c0506",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/plinko/": {
+    "hash": "5c0ef79c6d739a713cb0d1805d80502c22ceb34aa7c0a5eadc6f6e9cae1e1a6c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/reactoonz/": {
+    "hash": "286ac16b1f7f5a5eca5962fd06e26a3803806bd67d29822ed6152d942b568944",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/roulette/": {
+    "hash": "f444326988cac14cd6609e2a419daec5bd24ae4d969d07c5dd8462da21077d83",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/speed-roulette/": {
+    "hash": "d826f084b262442bd41d13ef84907076ee0c8369402d220461c331fa23ed7867",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/starburst/": {
+    "hash": "a631a4b3916585238b93a4aa9b45a1c0c0dacfad7b8710b6c9ea2bb5197cf2ec",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/sweet-bonanza/": {
+    "hash": "9774d3bb525e44211b0baee81753b88b14da8a5ae2f497d1a40463a388615600",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/the-dog-house/": {
+    "hash": "b46a52f418c9cea03d31bc4f71920ef331695ffa2e2c2c4328d599be72db569b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/wanted-dead-or-a-wild/": {
+    "hash": "d284372f99a2f48b73a802b8f8db72b8648ced231da70b4268e4e19c429b1628",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/games/wheel/": {
+    "hash": "2a24a3c41b98f77bd31d84f267b360bfc5852c2642bc4c39c0beb58aa796b2cd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/": {
+    "hash": "fa210ae50e44ebcfd11a3031f4a3bdaff89ab8d66989024e8078a7a9f5ee7774",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/live-casino/": {
+    "hash": "2c57a615c78466b05317b9ae94a2d60432b0cc493ed7453c1532aa0fc8cf6e80",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/login/": {
+    "hash": "67207fb792b43914561517579b06b5cb759841cc4f1ef83121694d6e447c10d5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/payments/": {
+    "hash": "fca13d4dae1433c3405c8bc1c404768483cb8f70e5965bf9b9d72c7365ec1e57",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/registration/": {
+    "hash": "499bfed76c0deb8599584c413371e12d0c8d1c1e49acdd9a131f0da62a9c837b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/baseball/": {
+    "hash": "a88fe53cfca7d557b6e280e1d38dbbb4305f613e021237cc2da5cc60911e8bfb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/basketball/": {
+    "hash": "2528a739ee9678aded82f19fe17ba345623c4c19a82959ea9fa62431b6bcfa65",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/boxing/": {
+    "hash": "297a1d7f3b9b9c8074005af1d7cec7fc70d78bfa4bb96a6991a04da3cb3c4dd4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/cricket/": {
+    "hash": "8a6594dbca92eb5bbb1f68d6af14b121af1c778f5acc6e7c93d23624865a1d7d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/darts/": {
+    "hash": "20d8ab5ead53baa1a2ccccaa66df6022ef55108d2ae3b4439d9346e4de43226a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/esports/": {
+    "hash": "b7d319b92c7915a185152cb442856337b235e2c78a170b444e5e61a4070c1de7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/football/": {
+    "hash": "54821950d7a06c685f77c15f17b01f9f37ac01ce407025ce864ffbebe0c9f6a2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/formula-1/": {
+    "hash": "2b38f52ae47671e41a6f9678c2551c96398d5d75f93d2b6747bcca1c6966a0b4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/futsal/": {
+    "hash": "78aa594daf3d29862ff4d7882cd21e6c4f2c33c4e7c83167be382c50e9968b00",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/golf/": {
+    "hash": "0ff63123639e74d683055905cb41c195e62bfffd4ca7a70cd019f2a7309d89a2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/handball/": {
+    "hash": "37bbb0d22542cdd2e7b7f7fd607ea765950a047f535f6d78128c81588a809f72",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/horse-racing/": {
+    "hash": "b74401edff93af6356118b470485bd983b6ccb48277c2d7a33797a8b5dcc2560",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/ice-hockey/": {
+    "hash": "0313b5c4ff59f625091d2b91340e5b66c7d45ec664f033d5c3311da2a884e4b2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/": {
+    "hash": "97537313093141c892f91edaede930a54f990c1f40b8acfc97be81166630d550",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/mma/": {
+    "hash": "6215000f1887354a4a95f6db001b4b5f70c1c5fa7b1a9306d3c43ce8eb036320",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/snooker/": {
+    "hash": "92545b0a59f4a115f6b0e35e65dd9fc5c4a5e04b2cdb127ae6aa3d030622e5bf",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/table-tennis/": {
+    "hash": "b34c2028e013b93822784f2d70c84ccc91c4f1c56e5abf45f4b5a900036c57c6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/tennis/": {
+    "hash": "fe3accdb21689593cadde01b799cc9d149078cf9a207a23e0a75445aebb680fc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/sports/volleyball/": {
+    "hash": "79c26691b1aa1c56b6760238bea27d2a97f79da96380f728849d06520c558f02",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/stake-originals/": {
+    "hash": "1cfd4d5b49c4e024c3b4985819236244f0556d6bb4d7331a9cc432fd8854dd41",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/vip/bronze/": {
+    "hash": "e5e989e21e52f7f2ca7b69fbc186955a3a2b32fb37f250c4545cb2d821c3300f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/vip/diamond/": {
+    "hash": "1c1df0821dcd1db7f2ab61e227181fbf5b7d9f7e875e70e0b68a2e76a2e4f5c8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/vip/gold/": {
+    "hash": "b26a0ebf30246e8200771077da8719659f51cfcb3553f8ba4355fa6973c2a87b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/vip/": {
+    "hash": "670ebc6977763c388a5aac77fd782a3c43b8e2c398273ff624903e1169db130c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/vip/platinum-i/": {
+    "hash": "6f1f6ebce98c796726211eca9f42b9c882e74f3768252a5a939f4ad6afa5d762",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/vip/platinum-ii/": {
+    "hash": "6d8ec1f137879fd6cf6a9246b3ab902a77d76bb9d61192009ca7c0645e477168",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/vip/platinum-iii/": {
+    "hash": "8f24041ea6be3397eafc3899708ef98db02154bac45f0a89a3331a32e7b704a9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/vip/platinum-iv-vi/": {
+    "hash": "887045455afbf17a43ff8733dfd4598db871025d84b35d84feb22522beee3a70",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/kk/vip/silver/": {
+    "hash": "7fc2e36e5c4a95fb39b7913b1142d4c023d8036f650757ecda0a141c352fa27a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/app/": {
+    "hash": "d04dcf6346cf3e2af0703a9ce9c648e23a5a4372c5766ebd370cc501a2adeee3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/bonus/": {
+    "hash": "547f05f5064ff72608b42f102585babad8e2a6f56db36029e64220d6d080ee79",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/casino/": {
+    "hash": "45f5d1f177448acd217a988f6fb4dd164a71b15ea7ddd4691097fa41ef53a3ae",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/crypto/": {
+    "hash": "ad852e4c33ef02f6932c8105935774ec894ce9927f976c1d7be0a13d4a6dc384",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/faq/": {
+    "hash": "05ad0a442cf3873d46f27eb5bff37d298311bd657d0947d1d054a399c467f2c1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/baccarat/": {
+    "hash": "f3e31b07b94fa4aa1997a4cff381a8ab294df4726364fd5164467004adcdc8ac",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/big-bass-bonanza/": {
+    "hash": "3b9e2ef3d7d40f47e811d376fda1bc794215b98bad887dc9f5d45ea696dede91",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/blackjack-azure/": {
+    "hash": "4e2027fe1238239a3acbb4c32459d45533e81bce8f8054f48927a4305c9f0f43",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/blackjack/": {
+    "hash": "5fb2790482061d35a7a539014603be566091e0b321407f6ae3b93c4850a2e08a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/book-of-dead/": {
+    "hash": "3f64ae85c28ade11bc3efc4919b20cac705309fa0abf2753673ebb423efa5fc1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/crash/": {
+    "hash": "4e004ca4f9e4659a411a41e9727040d89ea9950b7eff0beb38886a705b677798",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/crazy-time/": {
+    "hash": "ade40d64a832f1854b64f268d45b40a7c2266a572d9946f5c54da7f1b1eaee0d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/dice/": {
+    "hash": "0521c7091e44849a85e83b880305fa51a8f1b6d4de660c5d2f1dbe17359991ab",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/dragon-tower/": {
+    "hash": "0fa9f8a2ee55e05d4960bf8926548d368e1903d6968b3a5534909233becac855",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/gates-of-olympus/": {
+    "hash": "0aaea8e5084371a9161560baac15cefcbb56df354323e9656e7a0eaf8a71a39e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/gonzo-s-quest/": {
+    "hash": "5885737bf34d8d372b1b2b6d0efff4e7751438f5510b4f8f8dfc2f26ea76debd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/hilo/": {
+    "hash": "41831edb903c05067c8f33d7c1257cf74916252589409de1ebbcc0cee2b1e158",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/infinite-blackjack/": {
+    "hash": "6642b1fb50c9ce79dea3c62554aadd74f3b3dfedbf24eba690cc66d47d53b0e3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/keno/": {
+    "hash": "ea40939c871add75032738a8e39e9b3c8e72266e081a5d76b5ccc029e37215fb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/le-bandit/": {
+    "hash": "c84cf63a096bdf31cb7eee6ff5cbdaf176d0d74994a2f9701842e1ff1cc8926b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/lightning-roulette/": {
+    "hash": "c9b590ad6811071f91bfbc75b259ce78d1a1d1d281b05a400ccb8ed000631510",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/limbo/": {
+    "hash": "ac75086567d98fabe6e2c8ff44ecb046c8d77948e039e625b3b1152e48f9d6b1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/live-baccarat/": {
+    "hash": "282d8eaba572c2ef38fd1be8b13373bb32650c70ddaa99f816800e29421aba79",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/mega-wheel/": {
+    "hash": "ab2c78bd742a43838b987f111e48a102a25d760d6fa213106164463d9b8eae9e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/mental/": {
+    "hash": "61457b67cca40282dabb24e992161096f88d0bb4c3bb29c7114924cfc7f838b2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/mines/": {
+    "hash": "0f153aa42628012199ac2aaaf7de952430cb0b9df91e1d918022b81b6fc69d72",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/money-train/": {
+    "hash": "c4dac358487f5063ce182f58be8c3ae7d307e09d778621fc023b01febb2d4a1c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/monopoly-live/": {
+    "hash": "8eda69a2f0bd0ab401bb2ae159e44d2128efb643caf9de6d4b63de13eb6c1566",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/plinko/": {
+    "hash": "4ce4b9b544a6b3d175366a632ca1b6ea7860ea5914099909f05ecbb4c6302cc9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/reactoonz/": {
+    "hash": "a51568375a97b2753a707e0bfa3f6935efbf615ec3ef63c561f705224487fd57",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/roulette/": {
+    "hash": "bb15b6ecbb37451c968eb41aa0810857feab652c0457666eb497fbbe5c78de27",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/speed-roulette/": {
+    "hash": "f835f4f0216ea19932c124d5b68dbaa12acd48019a1326d3283ff935446b3fbc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/starburst/": {
+    "hash": "62e667d7498f42af7c0bda9dd43da20025380f127e173dedf44b6414bea7af6a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/sweet-bonanza/": {
+    "hash": "dbc96ca94f7b470e99e90d8b11b1efc9190aff8cf4a8d97293632c7fbf9c1d2d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/the-dog-house/": {
+    "hash": "eec06084a0d609821b1408f2c134316f8d4ed38788a641bd3a17b73ada8aadb6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/wanted-dead-or-a-wild/": {
+    "hash": "220fcb92526949d2baa3b332efee4a8821be1153258f6bc0f4eac88a666d6e03",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/games/wheel/": {
+    "hash": "09d5c2350ab0a019f186376559d06070cb6f4ecc5ac6038af2381d98e1052586",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/": {
+    "hash": "c5ee9d88f225a11b17810bda605cd4cddbf51253e3ed57051a1f4cce13243a33",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/live-casino/": {
+    "hash": "7115c18609441e0f50ab9e60ca904c6ce887674fadd742b8d47c74a4fe31c097",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/login/": {
+    "hash": "eea167d49862619dae3486c1ba8e78033db615f889d24b67c2ced4511074aa09",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/payments/": {
+    "hash": "c02270b3a293d00fd438e15a3cff627782994fba09f78b05f4bfab458d7d3f23",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/registration/": {
+    "hash": "092a3eee3a1eb31f2f1b7dc2146a9f5b9ac8959bbf074328b83d7211b34f0cbc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/baseball/": {
+    "hash": "0f74217981a1c0bb02b1b29666cb6889dd3ce07c73b5b6d74577d10ce091667f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/basketball/": {
+    "hash": "2f5fb9f936e0d368e68f9feeba9eb22f666586a1022f4277f738e3e7fc4405ab",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/boxing/": {
+    "hash": "393d0ca0b96fbece1264f918fbce4639798715c030babf69c11af651c01c7496",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/cricket/": {
+    "hash": "9a6446eab599c61dd87319656a273ca3381d6975c205e405138f0feeb4c2a466",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/darts/": {
+    "hash": "6c626af777464ffddf8aa068c0b2bfbafec45833b32c775f579822a0e88a17fb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/esports/": {
+    "hash": "7e7dc7394c0ceda12675fc2271691632f147b5bbb15c18afe7d6480cc7de6cad",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/football/": {
+    "hash": "9dc4ad21b0597ebc8fedcb48eb8d46369182fc4ec434d270cb7346824d82dfad",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/formula-1/": {
+    "hash": "a857f7bb9bf081500febace614883d6fb1526ef34c62fef4c82eac66e55a27d4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/futsal/": {
+    "hash": "bc6b0ce34fda2389343afdbfad2e93cdd9325f6fb69a848c376c1554d4765f60",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/golf/": {
+    "hash": "51827c047ae59bdb28a9e64d56752a6c4abc6b5ece15fd959c9be529b0f71456",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/handball/": {
+    "hash": "31a0817a7e1f0d968ffe2a87faa30b5094ab5edd21b323ab786df1988d02e2c3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/horse-racing/": {
+    "hash": "44b29b91f380c4847d7c907e555db5649e626bc5970704c53e98c97daeeb44a3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/ice-hockey/": {
+    "hash": "6f68fca0132adb9f51c0c88c5b92db222b354e19ff47e5d93b797e384b58f474",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/": {
+    "hash": "909accc5f2391a9b6755c4f9cbda09e09a6ec979c27f1b370f1bc01811e23ef6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/mma/": {
+    "hash": "b3d7cb8ca8675542a7779504fb9e64f890e29f5b91e4aa516ded9334e60db499",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/snooker/": {
+    "hash": "a884d38032363d29ba208c3cabb1734542df849c5a09b6dc2edd1dac5f78de10",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/table-tennis/": {
+    "hash": "3324df195748d746e6fd4a028b287ae62a4783f9dd851043e707010f4b36ded1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/tennis/": {
+    "hash": "1dfc56a026699c8f3df9b3b188cbf9117b042681f9a219d2cc1612dd6f9800a1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/sports/volleyball/": {
+    "hash": "9d242cee8bd535b462ff5634e1f5b44ab98167da6fb63c7c84124685328520da",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/stake-originals/": {
+    "hash": "69a0ffa3aa62a8cae7ee529dcc26209768b95b2c00e476cadd345f1198f78336",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/vip/bronze/": {
+    "hash": "51bfc8a23c689db7a86c371eaca8c75bcae894e404f0c9566f2c6fd9b7ac4d5f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/vip/diamond/": {
+    "hash": "41593c9e386cf0da7a18c8f0845a3ed04ab0c6579b4afe146a219e634e1bdd3c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/vip/gold/": {
+    "hash": "91fd748e125bf590011b92a5ee8bb2985123858108ee02d344d9df19a5ac6097",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/vip/": {
+    "hash": "c15711a73d22a7ed7a76a4b69dd9bbef393e7a86ba26f860ecd9ed2343688ee7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/vip/platinum-i/": {
+    "hash": "78697243438f375d46b8020f605896bdd2b2c26fb1470f108929ca7e7ae0d28e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/vip/platinum-ii/": {
+    "hash": "ff1063b3991385c8ac34026a98e75acd510ea5a5c52b4e143b8edc30790ce0a8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/vip/platinum-iii/": {
+    "hash": "4bbd8d14de1a7a76d26b9547a0cc7a29e8e71a8ad3cb31f9384df50c23f1383d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/vip/platinum-iv-vi/": {
+    "hash": "0f2f9993e91b763020a60644fa19c48dbeba9f3f68e9d5cbc0dd1de12c6875f2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pl/vip/silver/": {
+    "hash": "e8b2b6955960154ea0b92e2e7003f1f18547dd5b04d3ab28f9794ec8e4d93328",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/app/": {
+    "hash": "6c6e881e00f179929d47d48c89cff0526fd6254af8169ccebc6ff86cbd2d224a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/bonus/": {
+    "hash": "e8fae333b6cc55c850251a1f53b394ed5247c8d99dba010bc2d117bc68fd280a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/casino/": {
+    "hash": "ee48ac7586f12cd1c18260d579fdc9ed2372bcc8add58ccba7ccf575c5b776e1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/crypto/": {
+    "hash": "3246edc55b969866f35ab0da7fa5908896e8ed6b4c961b6abed19ff8a8e8ffbd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/faq/": {
+    "hash": "96287dbc871c01b9bb71c7c159ce6e447282f6dcb4dc215acba9b02012536276",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/baccarat/": {
+    "hash": "f47f5fc362bd8f18489a399dc4982e106626a4132d5da0d8a208ace39cb07e3d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/big-bass-bonanza/": {
+    "hash": "f3271639dcc40b224ba4374f81bec6b970e8eacb33f145766e8b98d2c092b82f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/blackjack-azure/": {
+    "hash": "dbdcaf25c52cc54c49b2e073b10cee29fa9c96130c8fc57e9e34675a8672cb9e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/blackjack/": {
+    "hash": "05f0a0e29f18cfc4cf652f84eaf7c2c01faab8f6caf577b237cba4ac1f0efc58",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/book-of-dead/": {
+    "hash": "6d0a92d8dac609b9de01f7d16119348e529b8abbfd7285e0a38fe464722d2c64",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/crash/": {
+    "hash": "ce1fa5aab167f7f15d9c70ca52cbb68af5ba6fa6e89f6623443c33604fed7608",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/crazy-time/": {
+    "hash": "426bc22e9eaab19235b7cb66463d8b102d0f198cc17aeea520ee1cccc4d779e4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/dice/": {
+    "hash": "9f86e874f9dedfbf45d6583790bc7524799dfa395646d06bfce251f7ec9336e6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/dragon-tower/": {
+    "hash": "80dae6a58f4346f39b8618b8d4b5917df9cf963c7d2e0c368bbbf43745fcae90",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/gates-of-olympus/": {
+    "hash": "99933ba93fbe49c2cc95386f5698fcb456f6b8f79f9bafd6db8aad6f2ae16909",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/gonzo-s-quest/": {
+    "hash": "f962a2fff7bbaffc30693bda89ddc2ff19894f9a22372d51199b220f2f8f8e21",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/hilo/": {
+    "hash": "dcc67323c490f49317e029ace8d2fc0c66ef0c1924cc85e54d4d24d907363b27",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/infinite-blackjack/": {
+    "hash": "33bcfb64c979a85e306a5255f6f31861e7ce547976cfc86a10a316708fed5803",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/keno/": {
+    "hash": "c5b6de1564bf3dc3949d0e2fce91317f07f534edf5dc26668f1db5cea1fa1d1d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/le-bandit/": {
+    "hash": "81794bfbb2dcbe507bdba557e74f40bf5e11a290623b8e1b42ba2b0c6f75d848",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/lightning-roulette/": {
+    "hash": "39bf5db388a4ad667e1f5e0fb102f289cc740a57183b3f30d894bb64fc058899",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/limbo/": {
+    "hash": "ebc41df96404c9af4e77fabde20716fe0df8f0efdc0434d5542677cc32cb63bd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/live-baccarat/": {
+    "hash": "ce8e81a2df11d742a8ec9c4a60d708331b96c59e95ffd74a2c689a4a869cdaf2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/mega-wheel/": {
+    "hash": "d2e12ba26fa88484d90db88e4bbc912664e63b2f06a2eee2642578b222b4ed37",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/mental/": {
+    "hash": "e9a054656435bb3ad54fa7a92ed4fab8aefb909aca2b793bcee088e737ef97c2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/mines/": {
+    "hash": "5e2fd436d4201ef96407615e3a41214e38793a977585de0428e330e4c2f2e957",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/money-train/": {
+    "hash": "3a559cb6eda454f27e7ddba0687eff9216f008392a606418582c4d1b414d397c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/monopoly-live/": {
+    "hash": "066cb49eb5dcd3a96c878dfb058f411bd762c9887048febd224aa5edd4a14c38",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/plinko/": {
+    "hash": "a7fab36f037b8c5f9365ff23e834352eeb52152273f619a2134c25255ee2f676",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/reactoonz/": {
+    "hash": "568316c787318e148b97a7b8de73d52ceb1ba969cfd6bca91994c92e267e3387",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/roulette/": {
+    "hash": "49f8ca169c7b4437289b87a5508df89b0e8eee4755ec9cb4d34f5990cd8fb10f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/speed-roulette/": {
+    "hash": "0c886570223a30ea558f4588ae0bb4138c4f75fc82b0eff76b63edd758ac2591",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/starburst/": {
+    "hash": "7ed904dd5a22fcb6d6b2649278da6ed2caff05f3f8c8d5d205385ea9cf2f7a57",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/sweet-bonanza/": {
+    "hash": "52b5da65d095c7f05f286adcc8710b1d998501e35d9bd1bbb963d4cf3617d958",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/the-dog-house/": {
+    "hash": "73c49c03a710010ccc6f5c0f643cc0bed5a73b831cfa4be255dc05faf96e825f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/wanted-dead-or-a-wild/": {
+    "hash": "87a14d99589a5c76e05e918eec096aaf0515bdb3da96bad43568af6f9ec6cd6a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/games/wheel/": {
+    "hash": "f54278f4a4107abc83347842abac54d43fca82609ee995997382c7aa5af945cf",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/": {
+    "hash": "d2c71431167eba73ab961f39652827ef50f0fa81884aa2667df1201b9a82e426",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/live-casino/": {
+    "hash": "166342e4ec8936f8af87ed8aa2fbda3915fb559750b8eff3a63d75f1a0dbfde2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/login/": {
+    "hash": "24a806e5f43127576d1ae7f911ade28725d1cd7fd0a1809710d58fe49f507402",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/payments/": {
+    "hash": "1079f076d88708546096d147588596a35f51188c2e8bfd58a1f6a708d4ac5a8d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/registration/": {
+    "hash": "d7301519db29fc54fc8aef27ba856bee41cdd95097116981a9075df9aa0f331d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/baseball/": {
+    "hash": "21f8f975a5b3869924f10beb17e027f6beeece6a034e2b5c0804416eb3015ebc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/basketball/": {
+    "hash": "7f31984d3964850dfb1451174254787381ce24722c6a54c836243e3f4d7d1667",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/boxing/": {
+    "hash": "7fe6c89ce1dd0fabfe58d3471e51b99f06b3fad2ab8fdf69b800603b89a9f17e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/cricket/": {
+    "hash": "4915a54488825b0669041b01aca43936ea4a8676e21b355a58927dbda15984a1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/darts/": {
+    "hash": "8cedb41764d32ac42a85ec69c0a0ebe8516bb7209fd2e6a4f6a37aeeb4053881",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/esports/": {
+    "hash": "8b36d5bfd332c5b031dc57e2d34df7256f92ed682cb1e1dbb9c00aaf10a4ecd5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/football/": {
+    "hash": "2c907e4c6737b1dd3b24bf9dbefe9efcd3ab5b61f252756010b6c07c96691870",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/formula-1/": {
+    "hash": "c4a2efb433093f59be4c9a5e706978510f3531b8efd30aa9064d53eddfabbaf9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/futsal/": {
+    "hash": "db53f0a008ad7fdc4ea605262b189eb6e54632bb30524aa111fd26add62e5241",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/golf/": {
+    "hash": "9ca32ae7d2d31029068ab77eee150f6431b0799c2fdf00c24357da6613f4f0df",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/handball/": {
+    "hash": "2a70a4a86ffb51530669373576797cbe9cd73016c32d0748e760d0b479432d49",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/horse-racing/": {
+    "hash": "d9acb407df804d7978ccb128f62c8181356be5091b3926afafa4d2922f293685",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/ice-hockey/": {
+    "hash": "e3f19649dbd4c6274a0771691c49af602745b8740767815b4fa73e767757224d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/": {
+    "hash": "453f69b90513dd38adfbcbeeb9e61460f963006f051b871fcd62a2cc0352ec9c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/mma/": {
+    "hash": "adfe28457da906a92842b9ebb2830756904dbaebbf872127f1303f33c7aafa55",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/snooker/": {
+    "hash": "0a603534032babcda4f2aae711d244a12c9c3440211868456b7e7b8332dcb032",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/table-tennis/": {
+    "hash": "15023004fa95ab676c1d2b788112f755ea40882df44e45d80049942c9326bcd2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/tennis/": {
+    "hash": "b0427bfb608432e274f7cc11e301b241db2d3f756663f8d50f71590ff0d6382f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/sports/volleyball/": {
+    "hash": "f02ab05e6542c441f98d2f7eebbdff8f79eb244c5c2ed2010f865c21158b2f16",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/stake-originals/": {
+    "hash": "c2e0b84b286fbe288445c5e44d46e4edcdc4c6ffe1154bd97b1529c5197caa32",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/vip/bronze/": {
+    "hash": "19535eccf59d08be08bf7938b49ed1a39feb1e93241133854e9918096c80fb52",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/vip/diamond/": {
+    "hash": "a4ab4cc8bcc6c442db9ab77d3014d868e62b72f818f1d588caa22e6de3fd65ad",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/vip/gold/": {
+    "hash": "10a9d0ccd5a69c82ef1d1e5a7026a25491a0528ea3817471eb515ff9608aee15",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/vip/": {
+    "hash": "4b9dc814a00e60fd34e96b63744d257f9c10bb84df4c82e5476e5f61f00ad481",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/vip/platinum-i/": {
+    "hash": "73932f5c1bd71f7b004632743c92009077c5c7941443c34f943670f12b194ee9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/vip/platinum-ii/": {
+    "hash": "bd566f1afbc8fb2d4a16abdbc4ae426cad82105e8fd3ab6d90a4d7389d357ce4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/vip/platinum-iii/": {
+    "hash": "af195d83f9f8f8936a6b29b142d01db4a3a9ef67d2a971048d8cdecf66af7da3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/vip/platinum-iv-vi/": {
+    "hash": "2554eeb1c69368d622966d2fcea25ef2458bd4dd1386d54250e6c2a4d8b3d0de",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/pt/vip/silver/": {
+    "hash": "4e9d31c0f287afd2e75f23e1a40636886ce4e2d58a5023838acd3ea2a3e5c89b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/app/": {
+    "hash": "d1163bb942ce17faf06d8616a7cebc2b69f6bb7f4546dd55bea8f015befae5be",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/bonus/": {
+    "hash": "76878497e62cd370db8d0927583623bd9752029c315115a003494d0ff382478d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/casino/": {
+    "hash": "82a773f896d3c0417a5ac0e737dc16282f221a5613ae54184f65edb535ef4505",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/crypto/": {
+    "hash": "b9ef15577a3103cb1eb3149e77f82b71a8bebaf9c7eaed80c1097e12eeb4c783",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/faq/": {
+    "hash": "7094a9618743d823a9e7eb7f38d62e8c3f5954b1031d4fc086942531890af2c5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/baccarat/": {
+    "hash": "bf3dc8945a903155604fc18d3dacef26683050a173333bf2fca2981429e22a7e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/big-bass-bonanza/": {
+    "hash": "c58744f015e544636370ac83fb18c3a92cdaefe2b98e168a626b489d1d49dbac",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/blackjack-azure/": {
+    "hash": "e8141ad115f4c56e6621d7ae595d96a8d3e65589126626af95bddc8555fa0e1f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/blackjack/": {
+    "hash": "026b534078518b0d450513f76b0be2567d3b22c51b823ff31b237f6ed2bd884b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/book-of-dead/": {
+    "hash": "6511aa4ba7a411b60c305a0c6812a9341fefbc75f6308ed26fefa6c2d2b0f50f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/crash/": {
+    "hash": "461c80c618700482b4d2c7281d98004cb39bb7cbe94078fc140724f00186f414",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/crazy-time/": {
+    "hash": "fd7d06c2c5d453ddf3490ced2b80774e335aa0da55c4224d3d6dbc70c859f4d7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/dice/": {
+    "hash": "1c347df6b3c814cc8cb7411fc2d38acde22afe0008849214bd6d64cf3912cea0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/dragon-tower/": {
+    "hash": "47dd27759b9c42ec09ef26b74c058d006b002c7562619ef6ebede7346b8adb4b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/gates-of-olympus/": {
+    "hash": "b3febe7bb2a471fd831ad19d3f3c8fca9e099a6f312946504bab83d81e276e42",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/gonzo-s-quest/": {
+    "hash": "a162567e37109f310ac747255021f79d09d86acde6be3322935c541a657f621e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/hilo/": {
+    "hash": "dbed1ab7940fcf7ff145619419cd79dec6e946b3b4922c17cb91a531c65dc624",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/infinite-blackjack/": {
+    "hash": "933d9b5cbfd6f333dbd87dd814cb62ad94eb2c50dfcc0ec5279c928c3baf7113",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/keno/": {
+    "hash": "f6633a931e79a19383e626ae38283c771892549db854aee8bcebb08b1bb16f8e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/le-bandit/": {
+    "hash": "4a696a2c7d3dab88229598e1c00135ac945bcb5afd7b44a11582e165d3f9421a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/lightning-roulette/": {
+    "hash": "359c947492f7b2532c25ed569a4d9b2296814525599edb9ec4d63deb4f2e8f6a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/limbo/": {
+    "hash": "13ac871b505a2a2bb0e0ebda1f07197f56142bd09df78e0b7dcd2322e70ad34a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/live-baccarat/": {
+    "hash": "7be523fd3148a398f86390b66e9eb8517ee60fea88edaf09e74bdd6480af4a2e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/mega-wheel/": {
+    "hash": "d631133ceaa1ddf441b68b0b2e87c8a235fca856f62279b165bce4624d75713b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/mental/": {
+    "hash": "d9f72b347486db2bc41128cc2b24e0952104912e67a2c642241660f14a69804a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/mines/": {
+    "hash": "a8bce375f47a8cd50a93be8a95d7a1420da6eb1b3eb5694b7b4f57ee55f59eb2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/money-train/": {
+    "hash": "200f057aa34c61d36d994d923d8dd74990ebf2227ed7d387fa230a71af26b170",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/monopoly-live/": {
+    "hash": "989b2e7dd06d197a50c08e7c5c5e14d053a5fadcdee7339cf33e1b712b375165",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/plinko/": {
+    "hash": "ecf58fe1083b2e2db63425101922a833ff26fba9fae9541a9b470e53c80403d0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/reactoonz/": {
+    "hash": "b322d6a2cd069ea31f823c7bb9793aab969a48b2d08b70e5d7685cd0bbe7f609",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/roulette/": {
+    "hash": "1496c3ab5b561dfcb8f034a3da533dff1a40d8f3ff45e854d4cacf54c1f52868",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/speed-roulette/": {
+    "hash": "bb4de9168545e93817d441d87478830a7bf8c11e1e55aea26121fbe1b21aab61",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/starburst/": {
+    "hash": "524ff9d996aab245f02ef28b3c447e97e4f6158fac695761c1b04966b7335bec",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/sweet-bonanza/": {
+    "hash": "ffe6ce5fb066e986d50a60e6984ca245114e7ae85df8e7b13ed126ef5557faea",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/the-dog-house/": {
+    "hash": "99ef61abcee195681e399c20c66a1a6721afa33407d81f9a8bdd542ddef7a4f0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/wanted-dead-or-a-wild/": {
+    "hash": "47a37af72ced6d30b9829adeb69d96a85e78d84ed1482eab2550940a5c9afc19",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/games/wheel/": {
+    "hash": "0bfeae0b626f5937bc1bd83331f2038b89321fa15eb507a880d8c33a3eb709d9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/": {
+    "hash": "4603b6f2c5afa67b151359b24c3470dd6635d2c006a97135e8748e60814b79d2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/live-casino/": {
+    "hash": "6a072aded327d4cd9e973fd858e656567f371a898d0cc0828a34fd7365ad90c9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/login/": {
+    "hash": "e36798f03cd5d01fb2270bb5f7d1f8754b6b04ded46869c0feefcb8193e862c2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/payments/": {
+    "hash": "85e9533932a881454da931143a6d21a20ec9e8fed7ccb55d926d328bed949e8a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/registration/": {
+    "hash": "6a677f2f71debfef7aaaadf10aa81224f0ccba250743967af273d71f3a2d3d77",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/baseball/": {
+    "hash": "69f4adf3828ebf46de0c8e0061e42a38cfd42f6105add32fddd728621c4a8fa6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/basketball/": {
+    "hash": "7181b5808790dc5ba12a7f04ca0c92b41aab47c88619f7445484fa3cbc361f2b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/boxing/": {
+    "hash": "33636e88594f9e3292bd23d8e6288fcb6417d20f9b007ef075dc427d7745ad9f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/cricket/": {
+    "hash": "1e72e947793f548af72394da4e49668eee0b3ca94ddbfb76151fc62433961548",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/darts/": {
+    "hash": "adeee0b686235fa34b3d34471ab3d4470f6c21d801f42103843408fafd470747",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/esports/": {
+    "hash": "c4c0d29e7fe4b03176601ee2639d06a32b0714383ae5257ecd6f7180e58c944c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/football/": {
+    "hash": "ec29178d964a3123e9f4a5e2896a3e7f08bb63ad7b0f927e44bac6179d5a2c01",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/formula-1/": {
+    "hash": "30a70f1261c435d02bed6fb3e90afd2af9b135818d8b985d5b35a7745d9b7685",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/futsal/": {
+    "hash": "481c612dfb37b86f1c4f4eb76242973899c3c6df7e7eeceb0a3988b6eb38e9da",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/golf/": {
+    "hash": "5843ad6ed6a30ad0f8a0ce6e7d63a5fd6a688d54deaab5cf051e3e666ed4bae7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/handball/": {
+    "hash": "b857049b1a7c5cc55f009a7aa2e1bd3c4ade5a5e2700834b95f2883debcdd16e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/horse-racing/": {
+    "hash": "fee79666b32a69d187233ba2ede5aa29c67cba748b90506743c3ea91ce89ac69",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/ice-hockey/": {
+    "hash": "caf038d02566c7a44760b01009f22ec6836913972db88556db49cd0ec531f997",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/": {
+    "hash": "77c749952f4743ecd86dc25557cbf87dcc50c4f34bbbe3b250dfb687ff419277",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/mma/": {
+    "hash": "7dba9777a715b2c5ff94472b3d4dbd125d22dcf2ff23703e66325c1186a82459",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/snooker/": {
+    "hash": "5e71fc147fec3e6fb2424c0772f449104ba2fdd352157a0e3024e8acfe1b8850",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/table-tennis/": {
+    "hash": "d159df64db3a38c457f0b3b860db73cf16c2b753e090392685c5fc16ef2b5f50",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/tennis/": {
+    "hash": "dbfdb81a9872b77fb0ebbd446c87eb01b5cc92bc2c8e69c99d60d82133f07b9c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/sports/volleyball/": {
+    "hash": "9211a7965224488a38cea2614592ecd53e09630e2bb1b0a309f454d1fe5e4aca",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/stake-originals/": {
+    "hash": "f0f0e7ea55e5d7576dbb28b5abb6808e02eb45bfaf3b791f4581ed0fb5a727c0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/vip/bronze/": {
+    "hash": "8125b62cc2325987ba42e87bcc710da50c485f6588fdc09b37d2124b0e366325",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/vip/diamond/": {
+    "hash": "19ff7746ee8658f3f8c1b3c51e4a0c635c0712a7105a46c1a83ca0f5f3e922b1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/vip/gold/": {
+    "hash": "6e42ea0cde48f663069b12261d6f64e3ef148020c0712e692ed0509ff328e808",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/vip/": {
+    "hash": "95f75fd6c2db4589979f2529f51d103daf6f50d404038bed8a8c5d9a22f4b6af",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/vip/platinum-i/": {
+    "hash": "b22dee6dbe383060ebeb1a9d2fe744cf7aeb23673e1e55abf811cd37e80f2da9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/vip/platinum-ii/": {
+    "hash": "3d06760329211e5a19d445638e0fabf1d967c217f418dbb0b0d8116b46115916",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/vip/platinum-iii/": {
+    "hash": "e9ff9ac86bec40e492e555de058be8dc3a3302b204f505de8da7adb4b11ee1a3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/vip/platinum-iv-vi/": {
+    "hash": "0de443138e3524ca1ced65b39dbd73ea36ca1976b8e027b701dd8af9e0cd7679",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ro-md/vip/silver/": {
+    "hash": "de2aca0ae95fa451379aaf50e7aa72c7e815de578ab5771060e7707ff36c6efc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/app/": {
+    "hash": "7cc0f6bea6a99bef0147dfce9df50376a785c16a17e5cf8a91e85b5226aaf578",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/bonus/": {
+    "hash": "50e1a32aae7522375f95f1f4259644b9a41113181e6f680c2e735bf5fde6d651",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/casino/": {
+    "hash": "87966c3039b97525eb96b77f3aae883977eeae7166fe3d2aa405c064d90cf5df",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/crypto/": {
+    "hash": "06f3ab6291236799dbbb0b9d1dfa2148a922ca934807d27846d59ac3f1708f53",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/faq/": {
+    "hash": "e3577a049d3ccd8520de9fc548652c7f8f0794207eda029e0a4a808092c0db7f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/baccarat/": {
+    "hash": "7e42c42a3577cd5930fde9df0b166892c3e7984194d8fad75aefcfbb7ffd7d39",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/big-bass-bonanza/": {
+    "hash": "f93148fff235083799df98f8e50eb2aa81fcf49286489ab2778e243747d67919",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/blackjack-azure/": {
+    "hash": "8abe83d18022fbe4aaf68f709a2d2ef4345b206734ceb42548a56f482846a619",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/blackjack/": {
+    "hash": "5f7a2a940e06590f3dd2f324c09c6689f50d1af130b137b1116137791f331950",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/book-of-dead/": {
+    "hash": "97f21d619d76c43a87fd95b58a1e51bac81f36832bd2a8d7cf6a7addb56e7f07",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/crash/": {
+    "hash": "f2deccd2243f104bc66cff309db420be6ba63f52e25826443341bb5b72d93033",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/crazy-time/": {
+    "hash": "7a10577db8eff519fe39d3f607a9bb09f04bdfca3d8bbafe61301fbf3b4e8c5c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/dice/": {
+    "hash": "e404fe99cdb30c7e0981967fbe3eca53ec7000f9fd126331cc337921cada3319",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/dragon-tower/": {
+    "hash": "c37327dab04e7f62e0f05d77a8b24de362fb74e40d6611809a859beac137405f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/gates-of-olympus/": {
+    "hash": "b40413de71f0034a48b8c7feea9cc6057ea564e05283ea24ddaef190de5a9921",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/gonzo-s-quest/": {
+    "hash": "7d12b4573d887e9eaaddf2da256e4a084b01a88e51e0d4be458c83dd58c59a1d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/hilo/": {
+    "hash": "6989d24d041e44597cee406a272082bbde4dd620424fe356721f24421a11691a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/infinite-blackjack/": {
+    "hash": "89d9dc83f39c068d1b3363486e450e9e62a3ef5d80de6ccfc4b1b19286304803",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/keno/": {
+    "hash": "31594b711c4a1bf0414c65b95272de292c7a28b30f72ce606c135d3915195cfd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/le-bandit/": {
+    "hash": "951031ad76a8fddb51aa73166b399f5e69bae245ad93a89376680c5870aa3e2b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/lightning-roulette/": {
+    "hash": "6c8d7f95826e24be709d43dd11d264199a8d5cf4bb03d5326f7c5c76b92f7179",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/limbo/": {
+    "hash": "3b014eb518bba4c8dae24d7ccfbf9c23c87ad35fe16cc91a611e79537dd22fb1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/live-baccarat/": {
+    "hash": "f765c59c4e97ac66b0240257422e09b46302f8c4a860ba0272a46a1f92111bf0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/mega-wheel/": {
+    "hash": "4a45f3ccc53b906732ccd85620755a6995afd650db1f94d4c7d8658d709092ee",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/mental/": {
+    "hash": "fd6ad549a101e018f920d2b10a6eaec5855a8bd46aa9050d50ddde8a4ed7a3e6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/mines/": {
+    "hash": "fca77780706a513bb271221a2c0aa661127e3cef1e37e025583eeaed09d26054",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/money-train/": {
+    "hash": "952d69387bca4979a8942b502da731e08d6bfe4f167c80b324960053d28febcf",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/monopoly-live/": {
+    "hash": "1fe728293af4556381e64683d96217d9b85799f7f9b778b822209667981e6394",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/plinko/": {
+    "hash": "f8b57fdac8e425e7ece453a7736d0cf140fc6c94385a14003133639b935b68c4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/reactoonz/": {
+    "hash": "8077bcdddca35d218eea389f2e827ee4926f10ec3ad12a25089120a62cf66d77",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/roulette/": {
+    "hash": "98c19449154ebd55ed669defedd9017a85fa7efb6cfd59be7432d1d3af9f8cc9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/speed-roulette/": {
+    "hash": "284ac06fb95a21ee77e5f5f1a24abbd0ce4693ee6655a7a33d4e6519fb956f29",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/starburst/": {
+    "hash": "6dd2a8330a8d774e5efc57857048e306d4320b1c0941e24826f763c439354981",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/sweet-bonanza/": {
+    "hash": "b1a4b78b5dc4a8e9804d47cf3b88c2d2678ac6a4616216203a1abf2b18a03c24",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/the-dog-house/": {
+    "hash": "e124174e35f351719a423dcc4700722c1c722535662aafe45c009647f73240c1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/wanted-dead-or-a-wild/": {
+    "hash": "bda33abfda71506159c2b77bd102ae90d1dba3fcafc831d827fe87f0bc246802",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/games/wheel/": {
+    "hash": "373ed0aecfdad599f2f7d774303673d4e40b65da82abe9c4db08afc5024587e8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/": {
+    "hash": "b25aeeb5c3d72804e66af03e64990c91a6a097fa5f2cbb0c799eba9ef9a42bb2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/live-casino/": {
+    "hash": "18e89333ff9b405d24b3bd0586d41c8eaeb9736c20f1c7ab4a08f72b67c6ba1a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/login/": {
+    "hash": "7c23d141ce5f31c9ad4d182740abcae1d4d19f114f39d518563fb23260e2215a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/payments/": {
+    "hash": "370e6a472ce68a4673ff19fc8d1be09a6bec906113ef3fd991cea2f3ca458f84",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/registration/": {
+    "hash": "8cd906d473f63e8c237827c71005cbd7f259918299c99a8665cb5c86a49fac1c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/baseball/": {
+    "hash": "2ab182414b19fc1cfbc49f2a24f5ba99614febf14bfc478b4189074d34d50e9c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/basketball/": {
+    "hash": "d98e00b778b5ba32197baccbaa903a4af53dd8eba80b637097f95d97e8639731",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/boxing/": {
+    "hash": "fc045f83fe322c8f849c756696dc255eaba8f74a51fd7d0e6520d85684ddcf06",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/cricket/": {
+    "hash": "c9926910d9db6a8d06ff785fdd344e16a82b69752720efd687749f02992558c7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/darts/": {
+    "hash": "64543ee0d84a456bd37e510f96ac448c08e4babfdaf943af705ad66a2b726127",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/esports/": {
+    "hash": "63525cea6d3e06c7740e2d65766854351517ea2c2551a6526fd39464c8656c69",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/football/": {
+    "hash": "58402f73c19a712edf0db15bb4361247ac7af859668d6f80a9be8cbd284ed6c7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/formula-1/": {
+    "hash": "5f6406317ea2dc3415a3ffe6b3c89c03e1ce00d94a5ba21dc82451f36afa5c7d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/futsal/": {
+    "hash": "272ec2d1f5f3537699e27e1382030c9a54beb97f050ed3c3963d13b11036ed92",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/golf/": {
+    "hash": "d2f83057c7b2bd419ee52f4a3abc8a45993b6757ea6a33cb248288070fb34ca1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/handball/": {
+    "hash": "0242c7e3077496094bac27abf51d48adeb397a21712d927741170660d0c8236a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/horse-racing/": {
+    "hash": "9457694693ae7c10f2114c54a8f89e315a4e596753acda624b209a1c443969ad",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/ice-hockey/": {
+    "hash": "93d4a3c701c274399d6975ab4affcff71762e92d3516e70ba665e3d3b2415755",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/": {
+    "hash": "554f235583c36e719fa0611bc6a7b7979b7d01a41e017654e581647a4b63e9bb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/mma/": {
+    "hash": "4242fc3d41ecaf84171814ae7f6abea173c9b25f24aa77a260356320249d4cb1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/snooker/": {
+    "hash": "73e5438cc4814d67d430bfddb20993506bd6820d5e616cf95f89362eb83e69ac",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/table-tennis/": {
+    "hash": "0f7a695be2648b2fa1025eacad37896c1a79cc24cd3b7fd6ad1035eca9c85eca",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/tennis/": {
+    "hash": "65d885d993918a4621c5fcfd63279ceaab5052defc984016be583a81e6784f7e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/sports/volleyball/": {
+    "hash": "980a38329ae2d86d62f43ac103422df63ed4bce57cf9b931c04790d5da465c8d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/stake-originals/": {
+    "hash": "e4efd0a9fb480b1e5d4408a116ed571ec1d0f0eeeb0dccaead43815744905a81",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/vip/bronze/": {
+    "hash": "67976de7b0e1183ddde943843bf2c03ccbe1d721ec9a9a87b6fe12f54a6aaf01",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/vip/diamond/": {
+    "hash": "813c953ded77bea2156dff890903ec834a8deb35f09a64881e07f4c7fbf1dccf",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/vip/gold/": {
+    "hash": "d43fd1357ba6949ea43f4037f2c24aa8edbd8cbb62f63c047431f17a23639c02",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/vip/": {
+    "hash": "e775ad1f99337021fb61a9805899c5ecb0366e3cf6165f306585afd83b82cdb3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/vip/platinum-i/": {
+    "hash": "f1df73b2a6934942597553afa52495d0b37cff5008f05d43c4200e5804aad172",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/vip/platinum-ii/": {
+    "hash": "00394b3628f29a22b17dc542c093174a021c3f141221fb777fdfbe5395e806f8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/vip/platinum-iii/": {
+    "hash": "2432cd88aca0c38f1ccb15c8a189a9fe192897754df399e8f8ce230cccc53921",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/vip/platinum-iv-vi/": {
+    "hash": "6159722bb3de03bd1f1faec4eaf601e2936b02c39144a1f7a28c23d9b0b76597",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/ru/vip/silver/": {
+    "hash": "ce37020a163abac48ffabea1654bd8a121166fb182d580876efa7990958393cd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/app/": {
+    "hash": "3efb9474ec932e35497d5eee79c222a42281b0faf23dffd804b2f87b8b796516",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/bonus/": {
+    "hash": "0730e15c79c6de6fc3a47e66932e3080032d6270066da064ed82eaf04d723e9d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/casino/": {
+    "hash": "19d384d75e4db741ad41a49a83bfe2ab2d7bc2068406b9adda7bbda3239d7823",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/crypto/": {
+    "hash": "9d7251a5f9f547a886e7ee533171fc462630082dc4014f3081d6b578e33da1ad",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/faq/": {
+    "hash": "36c68691594f471b890851a373089a1531afe235871b3c953b11771dea05242c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/baccarat/": {
+    "hash": "b13fd25a15e2ec7af43561dadd90774f23ca5ae99fe6b6530b5354a41bafc902",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/big-bass-bonanza/": {
+    "hash": "421d2ccf8811acedff3906c3352ef04a8323834bf9489b63254b735da44b4502",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/blackjack-azure/": {
+    "hash": "f874d08de7325325024b17d2ce56d517d6049ffe3ad3b5bac9cab940e6177e0f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/blackjack/": {
+    "hash": "9a06be847d9cad75a0bb17ebb49654a67358672376c2376126ba6be028f704a5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/book-of-dead/": {
+    "hash": "af183508de46cb360396a7d6aad7ca43ab5eb48982a7a17aaa60a6d14ad4ab24",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/crash/": {
+    "hash": "da17ea8f6a58d4f38251e005b8547e3ee5dbc07609cbcb1d40b7f52050ab43ee",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/crazy-time/": {
+    "hash": "f735ab668aaaa712285bf2d1abeee9f2929fe55bff6a384aa9f192f4eb7454a0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/dice/": {
+    "hash": "18ed833d65d54ceb8307e53b28ddeb052872f4c80265c03ccf17fb00b31ee5b5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/dragon-tower/": {
+    "hash": "53c3b8feb584f803cfb77c5546b15b4d01ccc830f8f8104670864cccec10e45c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/gates-of-olympus/": {
+    "hash": "a5430473b2d1bfb40be3fad178fc76c2c7256440da213c4e64fc5d1a61412e26",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/gonzo-s-quest/": {
+    "hash": "42c22c6a0484db9bf85e3aa5abe15852bef40dc631494664ac0a43f6b4c381c4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/hilo/": {
+    "hash": "6c297cbf95d11b9af6708165943daf09a2836008ce968d2dbcdecb38ab09ff52",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/infinite-blackjack/": {
+    "hash": "d07ea9afb3bb98a5811c08d485eb2f2b1d9af264aef1073d6c2c08b77673714b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/keno/": {
+    "hash": "e194e7187bdf5354067b3e456d3d76138c99a8884c32b452fd63e44db18166e7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/le-bandit/": {
+    "hash": "86a075fd4900b99db1516681a261b6a7147b78aed5b611d3790ec9e75a702317",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/lightning-roulette/": {
+    "hash": "e376ee85ec1ec50fb27674eae566691a1d2ea14dd2824743b641c9d4c7daab1d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/limbo/": {
+    "hash": "6553ea1a8bafe16eb98077a0aa78e2251bb31dcced9daf49f8cf07a9389a2180",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/live-baccarat/": {
+    "hash": "761303f1316d3985ea94be92d491095cda0cf84a1501ace326313573de80faac",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/mega-wheel/": {
+    "hash": "895bd41c5a3b6db61c51bd96a6c16662122931fc3d0cd982eaff9f650155b06d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/mental/": {
+    "hash": "727d0e7d25d6bb9840ae2340d91d02f1e6faaa005154eca60743e3cbea76e3e9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/mines/": {
+    "hash": "f0d2643a7cd8aab9b9e060ce9faab699024607bc2460d7ce07ebbefc7bc8015e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/money-train/": {
+    "hash": "4f754720e0fd034cb373b36f626d9fcef7b6e7a8e0f738936c9f44efb3190900",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/monopoly-live/": {
+    "hash": "38ef6f39b08f504c636efadbdc93ac661bb29f278afea873eb98a79881c48873",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/plinko/": {
+    "hash": "c9ecb47ea61dbfcac3f3954053128f0e8f6546c7e8a1145db269a5dd79cdfe54",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/reactoonz/": {
+    "hash": "c01d3dfb3150c7501695281c2f58fd75348e05e0b331b6b57980149389827e1f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/roulette/": {
+    "hash": "f3cc2dd6ea51841ab67d7bcb1befd3f84c88ffdc7f0d52aca8478d32a8458e34",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/speed-roulette/": {
+    "hash": "1d8c42e727e9370b633df69d32d266441b19f83db2f0594d868b4c5c73da3872",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/starburst/": {
+    "hash": "d5d5959f1c498ff4319589341d4c57ad8552024ab3ffd8c540c5deb8df037ebd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/sweet-bonanza/": {
+    "hash": "90c8323086d3c57c4d4fedd3f010feb11739c35faa87a7e94818229b143af294",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/the-dog-house/": {
+    "hash": "0420ddffa442bbf2bc94cb741331e2044e89020bd2532091761483f15df367e9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/wanted-dead-or-a-wild/": {
+    "hash": "559c3441ed6bdf2cc98de504bbdbb7482edabb61f132f490f699c080211e1a4b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/games/wheel/": {
+    "hash": "84c40bcab5185cd5a78e1dd3288e9b20078a3087c56451d1a4a47a50b2366190",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/": {
+    "hash": "47b8f1bcdf3f4ca7507a423ea27dea6c5463ddf7244141a2bf938a4a45aa84fa",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/live-casino/": {
+    "hash": "1c5576346a80bf7826178c8831ba24b92f9ccfbe1a26dd02adb9486e1136d295",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/login/": {
+    "hash": "0c1911980380d83cf96356e571aaee136036c2277d6876b9ee20124cb37790f1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/payments/": {
+    "hash": "967116713b8b7f3fff6b03018c4e058d15b14bb714208abdfc19ef4b97d9eefe",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/registration/": {
+    "hash": "20a26d2b5df2506846d6225d9a0864f6f5afe45ebee3b5a1a659dd35bbd6ba5e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/baseball/": {
+    "hash": "4a388cc753c877b149ed5c383799c5b6d37993c2d7fbf720e6a24c1f6a4dd120",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/basketball/": {
+    "hash": "c539a5db701e2aedc46c53d1765501f87661dd7c9a37f67c2b4273e159ff8587",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/boxing/": {
+    "hash": "9d82ee68365a0695689498d9de67b213e1a3209e4c662b8b751fbff074934d8a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/cricket/": {
+    "hash": "87d754a3039224cbf2f9adeb2328220af309ca534304f9c83b54d8d6ce7f7a3f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/darts/": {
+    "hash": "a6a009d920e80e1709529f100d9079c8e9012c8d712acd06ce2edd878f7b769b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/esports/": {
+    "hash": "cf311b6d41270416a967cae0a2ad6065d8f6d4e83958b59eba78437a7e504bbc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/football/": {
+    "hash": "94dce527219495a057a956b5d3ff6491263f10b760e18ae35d791dd212b5b50a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/formula-1/": {
+    "hash": "0e89fd94ec0a4cde8dc0288ed0e7b65347d9c90e8702d60757b6ec2b6d5e666c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/futsal/": {
+    "hash": "0d376765dc51549d1e4f4a7e2dbe418a75882bda8e746c36c0a3c7bf64a4e904",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/golf/": {
+    "hash": "5494961d5038ec54958b543e7ae3abe5203c6963cdc33ae88606f9b102a8df46",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/handball/": {
+    "hash": "e0fd053b871b2041a60db965117bc9bf7b10950c0a0181ade0edf25ffd8f544e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/horse-racing/": {
+    "hash": "a118684648337cb3143106400edfb59e97f1e7ff58778c18f196f138c69f97e9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/ice-hockey/": {
+    "hash": "feddb7889d5ddd08638142f82dae578bec91d17d29fbf9b4f42d78b0a62ae04b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/": {
+    "hash": "524a7bcc7a5f0983d131e295fdfa4d853aac2fe0085fe30de95f975883fc5221",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/mma/": {
+    "hash": "3eca95d81b9b87cf2a383f176f4e30c9109f0dd3cbecd97b4b549a17b55976d5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/snooker/": {
+    "hash": "fc2edd67721572dbe4bc3021bb9d2506efe092257afc625456aa91cc2613630a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/table-tennis/": {
+    "hash": "2171d043c4bf17dbb9df163bf9d51ee6bb627f8b5813fbc0030d84540bb191de",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/tennis/": {
+    "hash": "17d0a2acdf5b755ea24efa52e386d86969288f4d7380eacb130790514c41df3a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/sports/volleyball/": {
+    "hash": "5424602a2a083a0b4ac82d5867c1d6c66c66d8188a608c01c40d68117c2a825d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/stake-originals/": {
+    "hash": "102628689b8c4baae6821a4c9396a6f027ac7aa4202db25a7c52a7cf84aae864",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/vip/bronze/": {
+    "hash": "7d060cd5ed6aba280c60099c06d0f733ee93f74d8d10d71dfa3fa976761e2b0c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/vip/diamond/": {
+    "hash": "0c337b59e283e3016090f45ad26217c4c77b4417d2491c895764e6be51fd0304",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/vip/gold/": {
+    "hash": "8e48300ebe323d7ce287a8563f6323deb85ad1ae36a7b34c6c771160956ea15f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/vip/": {
+    "hash": "5d2917de0e842b48c350cbbe080541dadaf0f6204420e1778702d6422f66837c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/vip/platinum-i/": {
+    "hash": "848c89548a6e13a19f41c2db45597afb64f91a0e07c11a014403396ac7d01291",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/vip/platinum-ii/": {
+    "hash": "ca5f4c1649a56e8be441584fc91ef5cbc580099fa46f603025141181b74507e4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/vip/platinum-iii/": {
+    "hash": "56ceac1fe87d1458f610df93e8226e641dd65abb8a9b9ca376c9651dddbb953e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/vip/platinum-iv-vi/": {
+    "hash": "1a6f0e1e7ab10f83e15399cb1310014264d1f6a27f5b48b4f546176e4b16cc8d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tg/vip/silver/": {
+    "hash": "30768a4019c77b83358fbb831bfb5877a1a970f166e88fdce36e565ea6e50ce5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/app/": {
+    "hash": "ea856877e57f115c9e82696dcf3303970980bd263152a14b6a6bf46ea562f99b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/bonus/": {
+    "hash": "a846de30bb8955c1274f7c620d87453c402529c3a75950e4d4681641eb987563",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/casino/": {
+    "hash": "b2556d7e18a01695c89dfa142d992991abf5a08e75bac3cd8482f6a86f0607b4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/crypto/": {
+    "hash": "aca53a3e09e83bf13704a70064468b7573e1752f2e4a37df0efd3978a367392d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/faq/": {
+    "hash": "d784a07073a621f0f15566bb604bf2445fbed78cdab0ab298503a5f33dcf07a4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/baccarat/": {
+    "hash": "cb0be77e6527299eebb2d6d9fce18e2d3012b0929303a6ff68832a8e75513b49",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/big-bass-bonanza/": {
+    "hash": "31702e83e62a87a55627154ff2e69f9b39a38613bbdbe59dc9a0abe67adffab5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/blackjack-azure/": {
+    "hash": "c02b6520f43c69b04cdc120c889ca93abc9808a7586a13e77ef3773beb8a30b4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/blackjack/": {
+    "hash": "dec5f07d8b3e4057780cf05feff8dc43669bcffe4a5b33e5ace64100dc8f4270",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/book-of-dead/": {
+    "hash": "410abd3b65a98c08f0639f9311dd74caa6a170813184eacd1cedcd57192a6ed7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/crash/": {
+    "hash": "8189e7db1c4ac78643615055642dafdb8bb75eac336498cc5880fbdff3830f70",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/crazy-time/": {
+    "hash": "59e5fceec3d872c78eff229b287cf5d5fb4079fa1fc0035ac13342e5346a39d7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/dice/": {
+    "hash": "eaf00ae207bfcf8131c41e04907972580d575f6bf59e86b4dd5dbbed73e7f27f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/dragon-tower/": {
+    "hash": "f751ab40a7a63e00678bd8aac8f332cae66eae1ffcde390461e9f513f8f92cfc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/gates-of-olympus/": {
+    "hash": "4c886b24f16e3c3abc0d33fe9b5621294f6f08d4859796366b324525480b98da",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/gonzo-s-quest/": {
+    "hash": "60ec84638580ce4e76102cede3475936e57cce2ea38c8f0c9294a9a9e4f777ab",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/hilo/": {
+    "hash": "0cd7faec974a7b685d25628a4dbe09f187c3858e48058c4fd4b8ceceb10089fb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/infinite-blackjack/": {
+    "hash": "be454cfff39d205ae2b2999edb8bea9e68df9e06fef79030a6d4cd098162227c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/keno/": {
+    "hash": "64561ca07d3c1bd083b4796b60fe6b41e8316811bbd0dd693a695d06703c7655",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/le-bandit/": {
+    "hash": "189fa1d45391f8cfadafc8d87ba909809dc6851d91f2a786fddd04dd54fffa8b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/lightning-roulette/": {
+    "hash": "312b0fd0f5d7e15a388547c34188a4ebd155159c8b9e17f320980115f9b6f128",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/limbo/": {
+    "hash": "914693992a7ad620162bf6a68d9129b79aa03ff4a82d0ff9b5e6ed2f231dceeb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/live-baccarat/": {
+    "hash": "5b0c78c362082beaf229733e03d22f5c2ec63578247af6d6844d6c848a32806f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/mega-wheel/": {
+    "hash": "6c7326ffacf630fae25b0ffbcd615188676aebf5f0f61fcd089cacf30ba7cc8d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/mental/": {
+    "hash": "06fbfa4d962d664fd9b3c702021f369cd1530456b65727b5d28798b711aedd32",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/mines/": {
+    "hash": "643557d0839fef3ae8c11e86f7a17d4615cc6642c06e7e887a2351341d4cd833",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/money-train/": {
+    "hash": "5ab24bbd6855289cac036e713c4d5df781d18e86dd6b132dc2f079e7a065321c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/monopoly-live/": {
+    "hash": "1cf2a82df5ec0a625ee4d64f28fec19ac1b2112ca1d5cd0bf6d8207fcaf170df",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/plinko/": {
+    "hash": "a1a2ac6a11cf4c75dca4af0a346d1fe80c713c0d0bed364d6580dc1abf1508c4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/reactoonz/": {
+    "hash": "48612dd55b7b856c465fc195a8e30c8877dcb5c155690f8813ab88655003646d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/roulette/": {
+    "hash": "c294c2bce13453569e9b397a7095f4c4baba3f15f6762d23b9e12c3e631e52df",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/speed-roulette/": {
+    "hash": "08be55f5f12467cafbd2aa64b6c66e041f56f31a1ddc872ed4863a639fa3f75d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/starburst/": {
+    "hash": "358695908729b99a59fe5c9f1b113b8dc79102ab6019e060b56ed4c7b4389de8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/sweet-bonanza/": {
+    "hash": "cf15e7ba767727825cecd0e75551c7fb00809fdeac08986e5d00f8281e3e8be6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/the-dog-house/": {
+    "hash": "e79fc26e8c98341ba86f286a078d6a6c02feb795afc8f73dd74e9a613a3f8878",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/wanted-dead-or-a-wild/": {
+    "hash": "b4acb18247c7ad97cd58ede0d8999258e7a2b1f74637babaccd31e4c11b1907b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/games/wheel/": {
+    "hash": "435271b7ca928d7ada56b86b660bafda9ce1160807f89c90ded63bb671357e4f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/": {
+    "hash": "61d247eb5a718e2a3a1dc999b844380e83b08bf76cf71fbb679b4cac4c544030",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/live-casino/": {
+    "hash": "b0545d9f5cfd70af13934e231becddb0d93292f5ed823b5fc15ecff0b8ac1b66",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/login/": {
+    "hash": "fa3aa5235f709b67fb004cb723f335710489eea6bba62c157744f3917e2313d4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/payments/": {
+    "hash": "11fff5f5d8a6a43e22e3e7ad64053f77a5e23c168d796d63f4ccc8d18ee86dcd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/registration/": {
+    "hash": "3ccb4f9cec3c25063e076a17d336024e75d2f882f7a848c0f2b285f13612d09a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/baseball/": {
+    "hash": "e36f59634f5d7107c3cd4ba371f96c52a0c55103205db158cc481971cec9f7da",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/basketball/": {
+    "hash": "0009fa59ae8f8154ebc967ec9e407abc57d52ea58e593aa3ef6dd1b2afd6be1b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/boxing/": {
+    "hash": "9233705d449691ad31f64622f7278582789939c7603346b913d496ed22baee03",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/cricket/": {
+    "hash": "ecac2bb0405a153aa9961bcb75b2fd437d2e9e129ef7da2a88be3282a9cd6ec0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/darts/": {
+    "hash": "3cca5628ab8e3f90f8facb966fe626a423ff14af81e96b7f1fdd6a945f78f447",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/esports/": {
+    "hash": "f037ab627669608c9a36a1371a3c2cc1654aa357fd521a1eb2bdb99cab2c4aa2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/football/": {
+    "hash": "c9b17b22e8da830c20ec78450ccc5807ba5a9a05d61bfbc92d93655e33b2375b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/formula-1/": {
+    "hash": "875af448a6c8cf756fc3965b522a12c819cdf0499ad7f4c3ca559637a01a14c5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/futsal/": {
+    "hash": "42b5d14b1d4647dc1044d457eaa63d3c84760f4ec23cda2e942416340f860f2f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/golf/": {
+    "hash": "4b6fdfd739cd969b8f8b0f988adf86190f962b5dd93138d3cf91829e6ba8e084",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/handball/": {
+    "hash": "bce34d2a60a1be45b5f8dad4f4998271763007431818abc74fecc86186635541",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/horse-racing/": {
+    "hash": "d035bf96c32fb5476cc1cf724917f68365e9f3d5c4070a4073e7435090905443",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/ice-hockey/": {
+    "hash": "4bf1fcd9c1458ac59c77b701d72a3e6942fa411ddddb12e3f40b8a03db68c3fc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/": {
+    "hash": "94386ffc50c645a98a9b17e9b8bc0c5fc971a8831af4b0aa9be3069685251759",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/mma/": {
+    "hash": "3ddb9a3de856c1750a3d614fe47e58d40b8449893bbf79572318a2aabd57a511",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/snooker/": {
+    "hash": "677487890b0b6108b538d92c67aebe03dafbcd0137dc2c0a948c14381b84c1b3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/table-tennis/": {
+    "hash": "bc3989242093838b77ff30ce7fd0e4bf461994d9a21dec21d62c397ef5c8a73c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/tennis/": {
+    "hash": "f03f533bddb1103fca81a4e17da46840ab566f511d8f1c35062060d3bed9433e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/sports/volleyball/": {
+    "hash": "37dedef46b116ea26e68443376529d98ab6e7a1d8eada50a3da7ba8f0899ed94",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/stake-originals/": {
+    "hash": "6cf77a2d42e26c8dd4f64450e3705df3fb705e9f9de95ea1ca097f0323221962",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/vip/bronze/": {
+    "hash": "6b9529ac94fa644a5605e3be2dc6ecd108d6686075a445ae34f71e5f48388e19",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/vip/diamond/": {
+    "hash": "7de5ffd34c0e6f3b522be7ca3fa6a9e34d6e575195fcb128999edc8aba5f6d56",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/vip/gold/": {
+    "hash": "1df2aba2b67e9db24cebf189a337eddacd59665c52f78d07ff19f168e4c81cb0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/vip/": {
+    "hash": "1f57c949a22ba883c9dd4107f903270c7cc9a1ade5fb881b3048311687ab08ff",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/vip/platinum-i/": {
+    "hash": "6bd07896e364c1d96c0f91ce44ba7f504324db9892b1a9ac111400dfaf0508e5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/vip/platinum-ii/": {
+    "hash": "eeea9093a6b9c290968db96ff88a7cf0eaefc809329aae2ad70ae0e255c0ece7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/vip/platinum-iii/": {
+    "hash": "4031f0391f1b3509e7c589d714153469f7ded3fda19f7d9950e259fe8805f1ec",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/vip/platinum-iv-vi/": {
+    "hash": "a4eaa09b212c614b16b1b45261c834899d5f6d96b15d04fef2abac49dcf84f54",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/tr/vip/silver/": {
+    "hash": "668c0f9ee4c0a4bf876e5db4f7428d9e822b68207c42eca23d67f77ead5a35e5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/app/": {
+    "hash": "8f3a03082868362ce4630c0188ba5d9d550efc30c4deaea8ea84ac41c94818db",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/bonus/": {
+    "hash": "2b2c180d6809bc1328d0c1cd8f667c4e772dd8fb3d1e0f2d48cfe0b3bcc3acdc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/casino/": {
+    "hash": "66717d6423f27d615cad5d0675b66d8653d72454c3007822bd65db88d617b928",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/crypto/": {
+    "hash": "1061f36a4812fb65edef6e04b76988b047773cb21766fcb2657e0a7dbf6da5f2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/faq/": {
+    "hash": "1b808476f78ba849b19d54a65735f5b71867d68c7f29e85941d243f35591767a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/baccarat/": {
+    "hash": "ceb1fa707cbbdb262f2bc4594e1e9703b5c678ee242d7d634dbcb1740bff032b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/big-bass-bonanza/": {
+    "hash": "1a106238cccd2cb7d21f8447399bc1fac2b99338eb50d75581ee9804a2e997cc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/blackjack-azure/": {
+    "hash": "eb8777f5fdb4568eaafe84a77e6c0d7dcb7d3ea0a178dafeaa6e90757a66a3fc",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/blackjack/": {
+    "hash": "3dab3e3af5396ef201f9850dd1405a703f513705aedf1778e789fe70bd03935b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/book-of-dead/": {
+    "hash": "2656ea29fc9abb1469d459a399b2ecc88d5d0676dc27139787c1d73f0af29e67",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/crash/": {
+    "hash": "1daf3e1e1371cf699dd0433966d5cfd34b6b29dbb7cf88ad4a8cea3cb08fd80d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/crazy-time/": {
+    "hash": "16200dc5089cfb52837fb9d7b7d9b19b0da8dda713fe8201fce8c1be653f31c2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/dice/": {
+    "hash": "edf41b3f9f286051ee5335a4ee46d0bafbf3a40fd77388a21aba6e27b8b3c132",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/dragon-tower/": {
+    "hash": "dcc23bdf019fa0b96ffdf54f913f630df0bd4fed50c230e13b6c97e65999f875",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/gates-of-olympus/": {
+    "hash": "fbc05e791ddbb6d226985d710db37c9c2f0b233cc018613bfd118775157fe8d8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/gonzo-s-quest/": {
+    "hash": "750da41bd477b29d2e5eb46c15f9f32816be6a679108c9847f9dc76db3c1663b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/hilo/": {
+    "hash": "041f76dc4b4eca7882552feed8d4cd57c70a1d1b84afcaff18661b3c76dffd42",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/infinite-blackjack/": {
+    "hash": "ab4a9f95e41a384732ec142b7cda0f89ac3e90ef4091d179942f20fe692e851a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/keno/": {
+    "hash": "ac0cf9a2d86722ee458ad5fd6ecdf96871c8cedbca5703ef7d4a954d0798f719",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/le-bandit/": {
+    "hash": "54144801869095b76785e4eb4ba4aedd65a7c1f0b3b344880797383870207112",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/lightning-roulette/": {
+    "hash": "9d020eec52b8d1be637c6347dc9758b8d426aa9251e2291a706f37c7e3c03b38",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/limbo/": {
+    "hash": "4a46b91b66cb7619a845a6baadc4c65658f58be4a524d6c47bd7730db7dfba1a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/live-baccarat/": {
+    "hash": "5001313b078b7cd20b461f54dc20f88ab3984314fa2d920625040db388d653ab",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/mega-wheel/": {
+    "hash": "93207c51f378f6941785093d7c3b54537637d205c923dd48697aeee0441bc747",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/mental/": {
+    "hash": "56d52078132d64fc1971e869bf8ee40c101ac3e8df9cd8e42acf637e645bfb74",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/mines/": {
+    "hash": "c16858f1823756d86aeffb7426625cb98bd8967a0335ef90a99624a0c9da9071",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/money-train/": {
+    "hash": "c094d34c03bcb41b70036793711daa83a54d45dc03a6eae3cb90e430481b2116",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/monopoly-live/": {
+    "hash": "80bbddff1cc54ba330b6ee0c659e939614199669b563f24073c7d1ee79712859",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/plinko/": {
+    "hash": "3a793bb86a180bb91a28c06eb2bb81e683094129bdb7afedd6aca7569e929e82",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/reactoonz/": {
+    "hash": "f40e622b71e49157ff1a333289d0b6f466c3681a4d8172b1840c97c04f3b3df0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/roulette/": {
+    "hash": "62b0cd60fbbbbeaae219fe4bfcab385a85f9675d9cae7410bb398a2b86178fa4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/speed-roulette/": {
+    "hash": "5d085d7b2596a1fc59560a02764cf0a3bf4b29f9c1ba78fd74567a88d6f9528d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/starburst/": {
+    "hash": "e5fd5bd0e15f95bc1e3ccec8ad1c4d7c982e8b336c5dfc45087725ea07b6f230",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/sweet-bonanza/": {
+    "hash": "12230eae00fc456da37f0d65ee25e2db03174d6b903c80f903f96ca2f00a2590",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/the-dog-house/": {
+    "hash": "52aaa5b3db450df3d587aaa72923e17312d638f7c43ac9b1f7ed8f0014bc85e7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/wanted-dead-or-a-wild/": {
+    "hash": "e3e2328b9b4abde5eb82e9c4324da863a307d3bb7a4754417ed281c94fbd1814",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/games/wheel/": {
+    "hash": "77d66cc3b512512c4c5b42667d7d173c0afe8b59543f93371f52f2091747d989",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/": {
+    "hash": "ce8aea1ea79551fb8cb3ecbce3fedb0a6b9ff63c24a32bd961336ef7c061b647",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/live-casino/": {
+    "hash": "5aa014704aa55de3f754ed365e27417cb8b343b14235befe8172bcdad81fcf1a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/login/": {
+    "hash": "d0c2765c1ca607445110c6faf748da993f7a3e53acb980e60c0fe12c7fe472a1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/payments/": {
+    "hash": "95cad202babdf6eb9ce70c0b777fe146e742d1a63079144fa8bcefd679f8cc16",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/registration/": {
+    "hash": "98f9f880710a1a67fd9d2da58b66ab8ed7714541d8bc1588ed13e7cd6bdd8093",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/baseball/": {
+    "hash": "934c351e6d6a825d44bc98ae9a13b81bdd5e20926cf0ae867553bab9fcc7bb76",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/basketball/": {
+    "hash": "8f6f233c4f66617b591c9b21008cdcf1fa4051cd2fa3283a484ad5e59d64396c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/boxing/": {
+    "hash": "fb42cd75bbe2929ec9ebcaa6d6864ded43e80bf68f054ee4697dfe6a06da9113",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/cricket/": {
+    "hash": "dd8e027afeab84e4bda73a84de66186d5ea8552edbca32cc96468fbf379bfbd6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/darts/": {
+    "hash": "eaf3f9e88b43360dd88c0ed8a0730660a54807a6e6c0b161d25a7bcf36d6664d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/esports/": {
+    "hash": "b4d72099a19cb7f468d6d4195afa0906a4b814816a004cda6c49137a6bb8751e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/football/": {
+    "hash": "dfd59df5eb49fd936485dc66a8c1dd24fcfda01852a5d78921ca2835f854d5e2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/formula-1/": {
+    "hash": "9e65bd38124f9d51e59d925d97e1e3debb398210b1eb050acdb64c90e8da828b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/futsal/": {
+    "hash": "5e53996e742c27106c79640086628bfc09e2f0591808a4f684f1faf50c61767c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/golf/": {
+    "hash": "9e32909ebc3e55137d5108c63f600fe26ebc123568faccb305d6d9c4e59e8e8f",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/handball/": {
+    "hash": "181a9bb1454ff0e2879d432590e42390db7c9bf38964a7713ff27e77473be04c",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/horse-racing/": {
+    "hash": "9c79f96cf7bc666f7c45bea80ccf7bbce576b42f93f37dc176038ec91698dbd6",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/ice-hockey/": {
+    "hash": "e96a4aea3fe2cc2f85072b883215bf7748021a38403ebb9d2afc5a2597e2ba27",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/": {
+    "hash": "4492161a2a889193fed61762e2b2ec93aa768e175ecbdb2aaa70a176e979eae1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/mma/": {
+    "hash": "19cf55bce65c59df8293b5ce95e3a422d6e0cfcd996edd3c19cca7e779de0444",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/snooker/": {
+    "hash": "fd821f4f654b14a4e2a6d4443912f2e34905603625e4af94af23c842c8f7126b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/table-tennis/": {
+    "hash": "91b32d3123b2a9262f9cc17f90e8b4dceb17ddd251e891efe85312db13e071fb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/tennis/": {
+    "hash": "3cfd0ae1c5aedb678bed3f88d3f23333fb9bb42aaccf3da003393017357d542e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/sports/volleyball/": {
+    "hash": "197d9eae364d76d358be5803225f7f104f32eed59648ea0521e14664e037c270",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/stake-originals/": {
+    "hash": "885e8a728f23d153f4144b727302e109f580f0d25e28ead33336a9128147d584",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/vip/bronze/": {
+    "hash": "352ceedb7e9adac09a9dcb3cf1b9b9502492ffe97c6c3161233221bbac4c04ba",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/vip/diamond/": {
+    "hash": "f016479f63b6103087650b514822fb03b8cc4f3726dda389c45e9716bd981275",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/vip/gold/": {
+    "hash": "54c8c247d6473d31ec8f45f5a0d496860e286a3a2302ef2a67d9df5048f14ed4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/vip/": {
+    "hash": "646d68491a20af815b25867e7222ef7f1acdfdbcfab07a77d34dcc657ccef644",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/vip/platinum-i/": {
+    "hash": "01fd35e6e16523073d18a2f1612e301dcbe80a7a6b19d8aab8129428945dd507",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/vip/platinum-ii/": {
+    "hash": "f21204853662db97c5c3c1983852ddac796f1d0a5a6244bd197c0f6e7959a457",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/vip/platinum-iii/": {
+    "hash": "7a06ff9bb270dbe969b97adaf889f46165dffed1ea5e9fca437909b16f2308eb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/vip/platinum-iv-vi/": {
+    "hash": "0aafcfbbbc457da8b079c374ff2b458a7a9ed1206c6a94609ad43f253189739b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uk/vip/silver/": {
+    "hash": "bc4651e2aaa00404172afb188b395a06d5ab3101137d35ebae0f667f66c6f645",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/app/": {
+    "hash": "447da906103af9880c62fbec4ea3a357cfb742b1a01a392b1d60de669a36fbf7",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/bonus/": {
+    "hash": "beea6fb1be7032058b2f3956d1740b3dda7c2b1ccb0af698d333fc45bba4cce3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/casino/": {
+    "hash": "7f930675e9da1c27435271421df37aa81fc0047a600b5922d45a3dd75758eed5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/crypto/": {
+    "hash": "d9bb2e946410baf2c07614e2d9d67a36e6ecdd12065985bdae00fadfb0993cae",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/faq/": {
+    "hash": "e1805a572052221faeef8f770132b779705a77b9ede07fa2ca7d12bb2a6acc96",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/baccarat/": {
+    "hash": "9944f09c03e3eff4deda009eace915fe03ec2d812d243fc81990f7ca1e589f30",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/big-bass-bonanza/": {
+    "hash": "69f5ec3360d26b99f0e1d41d0e680f7459545677bcbd1a5c4b7c3e798fbce3e8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/blackjack-azure/": {
+    "hash": "4d0f9661f294faf0528765e9d5e040214457fa9b08945902f7b1f109a33ffb64",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/blackjack/": {
+    "hash": "0dc4de883694435b0be5a81a9eaddf1fdb583095f618471d1e129208b7dc9224",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/book-of-dead/": {
+    "hash": "27d9c25d221e788b0ca6500e318e6bbc68c8beaf1cd13d374f7b14c8352da6f0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/crash/": {
+    "hash": "f0803fbe1fd0458343b04c440bb083ef88f451d62ca5d5d1d1c7dc6f7f3a8d34",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/crazy-time/": {
+    "hash": "712dfdf0d0beaec2be7d33983324ce9f616f9356d7a6b5af7382ea1a6514a01e",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/dice/": {
+    "hash": "51a54d71e425a344e52533cbfe5064e6f09ef724b2c254c3b93c96e4b28f57e8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/dragon-tower/": {
+    "hash": "f40f3c902d324d266c772a2ba86badb5fd254cd3a7fe0a1779c45750546b8a20",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/gates-of-olympus/": {
+    "hash": "a7e40ea8e4ef2b0fcbd25079eeb1db7530e9967789c58b35c638158a196142eb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/gonzo-s-quest/": {
+    "hash": "22635bab43ead920ea9d8215d44df40b2714ce28458df34813f152f56e75d5b4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/hilo/": {
+    "hash": "dd16c41f6186b659632ca746cf84b8522332817d13467b402cc3298bdacbac69",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/infinite-blackjack/": {
+    "hash": "5eaf26a1ea346c88f9bbcf66e9505090f4b153fdf41ba09a557a06acb88ec2e5",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/keno/": {
+    "hash": "7fc7463a90ea98d4956137bcd18afd219e7cfef20217818ee757df8d7188e773",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/le-bandit/": {
+    "hash": "f027bda63018ebace3928d75c72950bf83804047eef98d7947ac728edffee337",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/lightning-roulette/": {
+    "hash": "2314546c849f06fa8ae64fd3d6a5fba15e591ace0e7c5927bc4def3a5e8348a2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/limbo/": {
+    "hash": "b51e63727cc47f8c339ae3a0c09dc47756531d103507f278c9e604d3d0032dbf",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/live-baccarat/": {
+    "hash": "c6ce871cc1ffb017aad5e0d1e43a97f085b5ac8e9254392ed3d2e31b92239435",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/mega-wheel/": {
+    "hash": "2c0268973a8ce2286dd068b7fb4b842fca63bc5b980af0037cc633cae4e09c08",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/mental/": {
+    "hash": "c422ee1e3aa4d41ab0a5f06dbe761798a2e54ce58238cabbb0803953625a4a65",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/mines/": {
+    "hash": "c5135a30de7e4580c9e88860639fcfe6616af6f0c70722fab9a00d61020b8ac2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/money-train/": {
+    "hash": "409854026c79156ca9ca92c2504592fd1f793868878ea627a2435f94e746bb4b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/monopoly-live/": {
+    "hash": "d0076dd796a36fd1b64145160e596200455f4fa32b4f6e514b7b20a36b5b86a2",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/plinko/": {
+    "hash": "48b2bec89b34fd715ad218d11facfe707f85fd043c20c11f2ab5e55e380a1fd1",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/reactoonz/": {
+    "hash": "663525e8503f267fdf82520249ee33154ee127001f3c1884646e0d3a96be7b89",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/roulette/": {
+    "hash": "33def335b07c528328901629699209d324597df223daa3220bc088ed69be52f3",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/speed-roulette/": {
+    "hash": "37f50fe77d5e39e5e4004a0d6744e1d3ccb2b263b146d07a6070460b70aa6b04",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/starburst/": {
+    "hash": "140ed7a6094d8a9b25d7c66026204c7ced82995b0c5c4ce80974eeaee7ad7e27",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/sweet-bonanza/": {
+    "hash": "a085f7abc558f45ad6b7b0d8f6c3f633036d835276cbe355a3bfe49fe83a258a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/the-dog-house/": {
+    "hash": "9a4cba2dc0a1475add856f843bb717a51a35276dd1003365a583896ae4203eec",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/wanted-dead-or-a-wild/": {
+    "hash": "574e8498783236c1d9c10d59919b5145522efbf3764dba064858c4241bdd2f21",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/games/wheel/": {
+    "hash": "87b8b1ac72dd5766b95057597f9aed35ff1f43e1e372a3d38260602aede74da0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/": {
+    "hash": "3eeec171cc120f3cb21ec520466f36cadfbebfb762f0f9f2986be49210658eb9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/live-casino/": {
+    "hash": "4170ec5faf35f8a5e3326e7b7184820ea4db5ccff5f93d127ddc5825b3dd767b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/login/": {
+    "hash": "95e1f406f27484e8dc974bb9addc4ad6ba6b4250e20eaac23deaf223c008d39d",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/payments/": {
+    "hash": "8d024624073433a4aab8b256919713213ad7ff79a835ecab8ff9afb39f0ce661",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/registration/": {
+    "hash": "5a0ebfda68816d55a6509bb78980d1947b90334f7426240740ac2deab05aeb3a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/baseball/": {
+    "hash": "24ecde3f2ab1244c8e0b17cc8aa1ce391f5a445ad796ffe8701af803940c53fe",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/basketball/": {
+    "hash": "08cbb16e8596578179e915ef016613c7f1ad04d4c9987b0f4f42817cf0893170",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/boxing/": {
+    "hash": "ac3666b0a1da5c54683c43e983bd2d01c73fc6f33dff576157d3605ba7461d9a",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/cricket/": {
+    "hash": "89dc26ecdb5e0c716f3fb7f64534fb7dec3921d04fea10a669254f65bd9a0234",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/darts/": {
+    "hash": "3b3007540306de3328faa41f233d5580a09901fe9948cc68f1967944cc19631b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/esports/": {
+    "hash": "1cb293d4247c00dcc87bacd377a593774119558b014722bee28c2c4bee9e4920",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/football/": {
+    "hash": "ad0ed8997acdd2c33bc09f23270814417a157c1010f4212fe907aadb5375a3b8",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/formula-1/": {
+    "hash": "c19b35607274c61fbca3bba8bdf4845c42ed2a1200b6b21bfec9709f973057b0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/futsal/": {
+    "hash": "917f8e81001ece31fd403c7787888e9347d337950c96204f6b827ab89dff1e91",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/golf/": {
+    "hash": "88dd4ab40d104dee1506167281774440f7571d91bbc364d537394afa2a5a3e4b",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/handball/": {
+    "hash": "abd921b8e8e967d2b69309b54c3d5fd67a8291814a0bec086b14cb7efdc42799",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/horse-racing/": {
+    "hash": "e080acc1f28b14380a7bbb9d6d59a2fa2b6d8810f714fea0f18186beab9ccaeb",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/ice-hockey/": {
+    "hash": "5b5bf79bd446bace319be653a66cf21216705803535dc44db58066a29384e9ff",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/": {
+    "hash": "8c0569ac1cd18ace30531f4acf356ed0c0c51657752c07d84d80321cd1faacfd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/mma/": {
+    "hash": "a9790d31a2996c35ce3ce2c0d527bfddb38039934a144ec063a811798bf7f2ed",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/snooker/": {
+    "hash": "f65340ce471014d795173c8dfd476e438b799d506e1880c84d11998406063165",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/table-tennis/": {
+    "hash": "f7d1d40e2d87c0c0ca2c62deafd8e9d23d745ef2ccd953e2282b5352f13ebff9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/tennis/": {
+    "hash": "a9586938654409d95ebe42349cddca234b8a225168a4a052372fb6216fb0d9fa",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/sports/volleyball/": {
+    "hash": "e8db88d2f94665833f331b373c7b665187f67c8dca0181c3881ff509b18257d4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/stake-originals/": {
+    "hash": "cd2739aa6b5e1135f11dcc258dd5c1256ceb3e1927bec7adf751214ffcdb4db9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/vip/bronze/": {
+    "hash": "c3e1b5b6b0554005ece521975638292c83631cbdb82d14499bafd6e5dda850cd",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/vip/diamond/": {
+    "hash": "b155dea860217c2f943b20357844e6a6788ea4051d669d1a47e2baf7a76f38d0",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/vip/gold/": {
+    "hash": "f8c9d03d4b6a880ea17130a489591ba837c69a04eb112893176fb819010326da",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/vip/": {
+    "hash": "aa0d17a6f9940d7070efc6f3002660f841504fd92bd6f5376226a91a1aeecd93",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/vip/platinum-i/": {
+    "hash": "5509ef34dcfb2c81ca1e7414214e8903cadbbf15a37e5dcbce4a004aa113e7ea",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/vip/platinum-ii/": {
+    "hash": "f8ef80f8025f9c99c2897b834df5afcd4bc6bae23f134256357b8bc3e6dfac10",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/vip/platinum-iii/": {
+    "hash": "430a849b1c91f159d02de4c656f34c095b4d7b1aa59715574de7a1bb3a3542a4",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/vip/platinum-iv-vi/": {
+    "hash": "7411b5fa71dc50cd3172e6d9b356ff69f7a9da5378dd50194f2a7def7cf148a9",
+    "lastmod": "2026-10-25"
+  },
+  "https://stakebonus.co/uz/vip/silver/": {
+    "hash": "7f3b156a81ca283610149d00fb05aa3526bb5de21746c4331b81a556aa346ac0",
+    "lastmod": "2026-10-25"
+  }
+}

@@ -89,4 +89,25 @@ for(const locale of locales){
 
 const sitemap=await fs.readFile(path.join(dist,'sitemap.xml'),'utf8');
 if((sitemap.match(/<url>/g)||[]).length!==1210||!/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(sitemap)) throw new Error('Sitemap URL count or lastmod is incorrect');
+
+// Cross-page indexability and metadata integrity checks.
+const sitemapLocs=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
+if(new Set(sitemapLocs).size!==sitemapLocs.length) throw new Error('Duplicate sitemap loc URLs');
+const seenCanonicals=new Set();
+for(const file of html){
+  const source=await fs.readFile(file,'utf8');
+  const relative=path.relative(dist,file).split(path.sep).join('/');
+  if(relative==='index.html') continue;
+  const expected='https://stakebonus.co/'+relative.replace(/index\.html$/,'');
+  const canonical=source.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+  if(canonical!==expected) throw new Error(`Unexpected canonical in ${relative}: ${canonical} (expected ${expected})`);
+  if(seenCanonicals.has(canonical)) throw new Error(`Duplicate canonical: ${canonical}`);
+  seenCanonicals.add(canonical);
+  if(!sitemapLocs.includes(expected)) throw new Error(`Canonical missing from sitemap: ${expected}`);
+  const headings=[...source.matchAll(/<h1(?:\\s[^>]*)?>([\\s\\S]*?)<\\/h1>/g)];
+  if(headings.length!==1) throw new Error(`Expected one H1 in ${relative}, got ${headings.length}`);
+  const robots=source.match(/<meta name="robots" content="([^"]+)"/)?.[1]||'';
+  if(/noindex/i.test(robots)) throw new Error(`Sitemap URL unexpectedly noindex: ${relative}`);
+}
+for(const loc of sitemapLocs) if(!seenCanonicals.has(loc)) throw new Error(`Sitemap URL without canonical HTML: ${loc}`);
 console.log(`Validated ${html.length} HTML pages, 1210 indexable URLs, ${banners.length} branded localized banners, authentic catalog assets and all editorial depth floors`);

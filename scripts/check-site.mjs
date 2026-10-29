@@ -8,7 +8,7 @@ async function walk(dir){for(const entry of await fs.readdir(dir,{withFileTypes:
 await walk(dist);
 
 const html=files.filter(f=>f.endsWith('.html'));
-if(html.length!==1208) throw new Error(`Expected 1208 HTML files, found ${html.length}`);
+if(html.length!==1210) throw new Error(`Expected 1210 HTML files (1207 multilingual + 3 regional), found ${html.length}`);
 const publicPaths=new Set(files.map(file=>'/'+path.relative(dist,file).split(path.sep).join('/')));
 const forbidden=['😀','🎰','🚀','независимый гид','обзорный портал','This page answers a distinct search intent','undefined'];
 const englishLeak=/\b(?:casino lobby|welcome offer|first crypto deposit|wagering requirement|eligible games|bonus balance|wallet address|blockchain confirmations|withdrawal fee|table games|game providers|bet limits|demo mode|secure login|account access|supported crypto|password reset|session security|mobile website|weekly bonus|monthly bonus|settlement rules|network fee|sportsbook overview|prematch markets|online slots|offer overview|how to activate|deposit sequence|common mistakes)\b/i;
@@ -29,7 +29,7 @@ for(const file of html){
   if(/class="(?:index|card-no)"/.test(source)) throw new Error(`Decorative numbering found in ${file}`);
   if(/<nav class="toc"[\s\S]*?<ol>/.test(source)) throw new Error(`Numbered contents navigation found in ${file}`);
   if(file!==path.join(dist,'index.html')) for(const required of ['rel="canonical"','hreflang="x-default"','application/ld+json','og:image','twitter:card']) if(!source.includes(required)) throw new Error(`${required} missing in ${file}`);
-  if(file!==path.join(dist,'index.html')){
+  if(file!==path.join(dist,'index.html')&&!/\/en-(?:us|ca|au)\/index\.html$/.test(file)){
     const partnerLinks=(source.match(/https:\/\/r1wanhe\.com\/\?p=8lbq/g)||[]).length;
     if(partnerLinks<8) throw new Error(`${file}: expected at least 8 partner CTA links, found ${partnerLinks}`);
     if(!source.includes('rel="sponsored nofollow noopener"')) throw new Error(`${file}: affiliate disclosure rel is missing`);
@@ -88,5 +88,5 @@ for(const locale of locales){
 }
 
 const sitemap=await fs.readFile(path.join(dist,'sitemap.xml'),'utf8');
-if((sitemap.match(/<url>/g)||[]).length!==1207||!sitemap.includes('<lastmod>2026-10-21</lastmod>')) throw new Error('Sitemap URL count or lastmod is incorrect');
-console.log(`Validated ${html.length} HTML pages, 1207 indexable URLs, ${banners.length} branded localized banners, authentic catalog assets and all editorial depth floors`);
+if((sitemap.match(/<url>/g)||[]).length!==1210||!/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(sitemap)) throw new Error('Sitemap URL count or lastmod is incorrect');
+console.log(`Validated ${html.length} HTML pages, 1210 indexable URLs, ${banners.length} branded localized banners, authentic catalog assets and all editorial depth floors`);

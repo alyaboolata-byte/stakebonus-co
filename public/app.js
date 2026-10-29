@@ -5,6 +5,3 @@ if (menu && nav) menu.addEventListener('click', () => {
   menu.setAttribute('aria-expanded', String(!open));
   nav.classList.toggle('open', !open);
 });
-document.querySelectorAll('[data-partner]').forEach(link => {
-  if (link.getAttribute('href')?.includes('/bonus/')) link.dataset.pending = 'true';
-});

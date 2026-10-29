@@ -1,0 +1,43 @@
+# StakeBonus
+
+> StakeBonus is a multilingual informational guide covering Stake casino, sportsbook, account access, payment methods, games and promotional terms. This is an independent information website, not an official Stake operator or a guarantee of bonus eligibility.
+
+## Main pages
+
+- [English homepage](https://stakebonus.co/en/)
+- [Bonus information](https://stakebonus.co/en/bonus/)
+- [Casino guide](https://stakebonus.co/en/casino/)
+- [Sports betting guide](https://stakebonus.co/en/sports/)
+- [Crypto payment guide](https://stakebonus.co/en/crypto/)
+- [Account registration](https://stakebonus.co/en/registration/)
+- [Login information](https://stakebonus.co/en/login/)
+- [Mobile access](https://stakebonus.co/en/app/)
+- [VIP program](https://stakebonus.co/en/vip/)
+- [Questions and answers](https://stakebonus.co/en/faq/)
+
+## Regional English editions
+
+- [International English](https://stakebonus.co/en/)
+- [United States](https://stakebonus.co/en-us/): Stake.us is a distinct social casino product; international crypto casino offers do not automatically apply.
+- [Canada](https://stakebonus.co/en-ca/): Availability and offer eligibility depend on province and current operator terms.
+- [Australia](https://stakebonus.co/en-au/): Stake.com terms list Australia as a prohibited jurisdiction; localised information does not imply eligibility.
+
+## Other language editions
+
+- [Russian](https://stakebonus.co/ru/)
+- [German](https://stakebonus.co/de/)
+- [Portuguese](https://stakebonus.co/pt/)
+- [Spanish](https://stakebonus.co/es/)
+- [French](https://stakebonus.co/fr/)
+- [Italian](https://stakebonus.co/it/)
+- [Turkish](https://stakebonus.co/tr/)
+- [Polish](https://stakebonus.co/pl/)
+
+## Crawling
+
+- [XML sitemap](https://stakebonus.co/sitemap.xml)
+- [Robots instructions](https://stakebonus.co/robots.txt)
+
+## Editorial notes
+
+Bonuses, restrictions, payout rules and payment methods may change. Verify all conditions against current operator terms. No offer is guaranteed on the basis of this guide.

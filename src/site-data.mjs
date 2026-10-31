@@ -1,6 +1,6 @@
 export const site = {
   domain: 'https://stakebonus.co',
-  partnerUrl: 'https://r1wanhe.com/?p=8lbq',
+  partnerUrl: 'https://go.apswatchbracelet.com/stakebonus-co',
   brand: 'Stake',
   pages: [
     ['home', ''], ['bonus', 'bonus'], ['crypto', 'crypto'], ['casino', 'casino'],

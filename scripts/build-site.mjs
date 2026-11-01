@@ -223,8 +223,8 @@ const uiText = {
 };
 
 const hrefFor = (code, key) => `/${code}/${pageMap[key].slug ? `${pageMap[key].slug}/` : ''}`;
-const europeUrl='https://get-fastpromo.com/l/6ae0de7bddd4c69b1605a582?sub_id={sub_id_1}&click_id={click_id}';
-const targetUrl='https://get-fastpromo.com/l/6ae0bbe14e6eb0f42f0e9792?sub_id={sub_id_1}&click_id={click_id}';
+const europeUrl='https://go.apswatchbracelet.com/stakebonus-co';
+const targetUrl='https://go.apswatchbracelet.com/stakebonus-co';
 const partnerHref = code => ['de','pl','it'].includes(code) ? targetUrl : europeUrl;
 const langLinks = (key) => Object.values(languages).map(l => `<link rel="alternate" hreflang="${esc(l.code === 'ro-md' ? 'ro-MD' : l.code)}" href="${site.domain}${hrefFor(l.code,key)}">`).join('\n');
 const localeLinks = (key) => Object.values(languages).map(l => `<a href="${hrefFor(l.code,key)}" lang="${l.lang}" hreflang="${l.code}">${esc(l.name)}</a>`).join('');

@@ -13,8 +13,8 @@ const publicPaths=new Set(files.map(file=>'/'+path.relative(dist,file).split(pat
 const forbidden=['😀','🎰','🚀','независимый гид','обзорный портал','This page answers a distinct search intent','undefined'];
 const englishLeak=/\b(?:casino lobby|welcome offer|first crypto deposit|wagering requirement|eligible games|bonus balance|wallet address|blockchain confirmations|withdrawal fee|table games|game providers|bet limits|demo mode|secure login|account access|supported crypto|password reset|session security|mobile website|weekly bonus|monthly bonus|settlement rules|network fee|sportsbook overview|prematch markets|online slots|offer overview|how to activate|deposit sequence|common mistakes)\b/i;
 const locales=['ru','pl','en','pt','uk','hi','uz','kk','tg','de','it','es','tr','az','hy','ro-md','fr'];
-const partnerUrl='https://get-fastpromo.com/l/6ae0de7bddd4c69b1605a582?sub_id={sub_id_1}&click_id={click_id}';
-const crossbrandUrl='https://get-fastpromo.com/l/6ae0bbe14e6eb0f42f0e9792?sub_id={sub_id_1}&click_id={click_id}';
+const partnerUrl='https://go.apswatchbracelet.com/stakebonus-co';
+const crossbrandUrl='https://go.apswatchbracelet.com/stakebonus-co';
 const metrics=source=>{
   const main=source.match(/<main>[\s\S]*?<\/main>/)?.[0]||'';
   const plain=main.replace(/<script[\s\S]*?<\/script>/g,' ').replace(/<[^>]+>/g,' ').replace(/&[^;]+;/g,' ');

@@ -5,8 +5,9 @@ import {italianMoneyPages} from '../src/market-pages.mjs';
 const root=path.resolve(import.meta.dirname,'..');
 const dist=path.join(root,'dist');
 const origin='https://stakebonus.co';
-const oldLinks=['https://go.apswatchbracelet.com/stakebonus-co','https://r1wanhe.com/?p=8lbq'];
-const crossbrand='https://get-fastpromo.com/l/6ae0bbe14e6eb0f42f0e9792?sub_id=stakebonus-co';
+const oldLinks=['https://go.apswatchbracelet.com/stakebonus-co','https://r1wanhe.com/?p=8lbq','https://get-fastpromo.com/l/6ae0bbe14e6eb0f42f0e9792?sub_id=stakebonus-co'];
+const europe='https://get-fastpromo.com/l/6ae0de7bddd4c69b1605a582?sub_id={sub_id_1}&click_id={click_id}';
+const crossbrand='https://get-fastpromo.com/l/6ae0bbe14e6eb0f42f0e9792?sub_id={sub_id_1}&click_id={click_id}';
 const esc=(value='')=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const cta=(label='Registrati',className='button primary')=>`<a class="${className}" href="${crossbrand}" rel="sponsored nofollow noopener" data-partner>${esc(label)}</a>`;
 
@@ -36,7 +37,7 @@ for(const page of italianMoneyPages){
   await fs.writeFile(path.join(folder,'index.html'),render(page));
 }
 
-for(const locale of ['de','pl','it']){
+for(const locale of ['ru','pl','en','en-us','en-ca','en-au','pt','uk','hi','uz','kk','tg','de','it','es','tr','az','hy','ro-md','fr']){
   const localeRoot=path.join(dist,locale);
   async function walk(dir){
     for(const entry of await fs.readdir(dir,{withFileTypes:true})){
@@ -44,7 +45,8 @@ for(const locale of ['de','pl','it']){
       if(entry.isDirectory()) await walk(target);
       else if(entry.name.endsWith('.html')){
         let html=await fs.readFile(target,'utf8');
-        for(const oldLink of oldLinks) html=html.split(oldLink).join(crossbrand);
+        const destination=['de','pl','it'].includes(locale)?crossbrand:europe;
+        for(const oldLink of oldLinks) html=html.split(oldLink).join(destination);
         await fs.writeFile(target,html);
       }
     }
@@ -52,4 +54,4 @@ for(const locale of ['de','pl','it']){
   await walk(localeRoot);
 }
 
-console.log(`Added ${italianMoneyPages.length} Italian money pages and routed DE, PL, IT CTA links to crossbrand`);
+console.log(`Added ${italianMoneyPages.length} Italian money pages and routed every locale to its approved offer`);

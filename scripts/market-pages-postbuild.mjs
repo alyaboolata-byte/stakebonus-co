@@ -37,7 +37,7 @@ for(const page of italianMoneyPages){
   await fs.writeFile(path.join(folder,'index.html'),render(page));
 }
 
-for(const locale of ['ru','pl','en','en-us','en-ca','en-au','pt','uk','hi','uz','kk','tg','de','it','es','tr','az','hy','ro-md','fr']){
+for(const locale of ['ru','pl','en','pt','uk','hi','uz','kk','tg','de','it','es','tr','az','hy','ro-md','fr']){
   const localeRoot=path.join(dist,locale);
   async function walk(dir){
     for(const entry of await fs.readdir(dir,{withFileTypes:true})){

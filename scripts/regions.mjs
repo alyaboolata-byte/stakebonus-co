@@ -24,7 +24,7 @@ const state={};const entries=[];
 for(const file of (await walk(dist)).filter(f=>f.endsWith('/index.html')).sort()){
  let html=await fs.readFile(file,'utf8');
  const rel=path.relative(dist,file).replace(/index.html$/,'');
- if(!/^en-(us|ca|au)\//.test(rel)){
+ if(/^en\//.test(rel)){
   html=html.replace(/<\/head>/,`${alternate}</head>`).replace(/href="https:\/\/stakebonus.co\/en\/">(?=\s*\n?)/g,'href="https://stakebonus.co/en/">');
   html=html.replace(/(<link rel="alternate" hreflang="x-default" href=")[^"]+/, '$1https://stakebonus.co/en/');
   html=html.replace('<main>','<main><nav aria-label="Country" style="display:flex;gap:20px;padding:16px;flex-wrap:wrap">'+links+'</nav>');

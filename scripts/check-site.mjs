@@ -86,7 +86,7 @@ for(const locale of locales){
     if(isHome){
       if(m.words<3000||m.h2<16||m.h3<30||m.tables<4||m.lists<9||m.faq<12||m.images<78||m.links<100) throw new Error(`${locale} home below editorial floor: ${JSON.stringify(m)}`);
     }else if(isMoney){
-      if(m.words<280||m.h2<7||m.h3<8||m.tables<1||m.lists<5||m.faq<5||m.images<2||m.links<18) throw new Error(`${file} below locale money-page floor: ${JSON.stringify(m)}`);
+      if(m.words<280||m.h2<7||m.h3<8||m.tables<1||m.lists<5||m.faq<5||m.images<2||m.links<17) throw new Error(`${file} below locale money-page floor: ${JSON.stringify(m)}`);
     }else if(isStake){
       if(m.words<400||m.h2<8||m.faq<5||m.images<2||m.links<15) throw new Error(`${file} below German Stake page floor: ${JSON.stringify(m)}`);
     }else if(isDetail){

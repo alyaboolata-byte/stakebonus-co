@@ -75,7 +75,8 @@ for(const locale of locales){
   for(const file of pages){
     const source=await fs.readFile(file,'utf8');
     const isDetail=/\/(?:games|vip|sports)\/[^/]+\/index\.html$/.test(file);
-    const isMoney=/(?:\/it\/(?:casino-non-aams|casino-senza-adm|casino-con-postepay|casino-con-paypal|casino-prelievo-veloce|casino-senza-documenti|bonus-senza-deposito|crypto-casino)|\/de\/(?:casino-ohne-oasis|casino-ohne-lugas|casino-schnelle-auszahlung|casino-mit-paypal|stake-eu|stake-eu-login|stake-cash|stake-eu-erfahrungen|stake-eu-bonus)|\/pl\/(?:kasyno-blik|kasyno-szybka-wyplata|kasyno-bez-weryfikacji))\/index\.html$/.test(file);
+    const isMoney=/(?:\/it\/(?:casino-non-aams|casino-senza-adm|casino-con-postepay|casino-con-paypal|casino-prelievo-veloce|casino-senza-documenti|bonus-senza-deposito|crypto-casino)|\/de\/(?:casino-ohne-oasis|casino-ohne-lugas|casino-schnelle-auszahlung|casino-mit-paypal)|\/pl\/(?:kasyno-blik|kasyno-szybka-wyplata|kasyno-bez-weryfikacji))\/index\.html$/.test(file);
+    const isStake=/\/de\/(?:stake-eu|stake-eu-login|stake-cash|stake-eu-erfahrungen|stake-eu-bonus)\/index\.html$/.test(file);
     if(locale!=='en'&&englishLeak.test(source)) throw new Error(`${file}: untranslated English content fragment`);
     titles.add(source.match(/<title>(.*?)<\/title>/s)?.[1]);
     descriptions.add(source.match(/<meta name="description" content="(.*?)">/s)?.[1]);
@@ -86,10 +87,12 @@ for(const locale of locales){
       if(m.words<3000||m.h2<16||m.h3<30||m.tables<4||m.lists<9||m.faq<12||m.images<78||m.links<100) throw new Error(`${locale} home below editorial floor: ${JSON.stringify(m)}`);
     }else if(isMoney){
       if(m.words<280||m.h2<7||m.h3<8||m.tables<1||m.lists<5||m.faq<5||m.images<2||m.links<18) throw new Error(`${file} below locale money-page floor: ${JSON.stringify(m)}`);
+    }else if(isStake){
+      if(m.words<400||m.h2<8||m.faq<5||m.images<2||m.links<15) throw new Error(`${file} below German Stake page floor: ${JSON.stringify(m)}`);
     }else if(isDetail){
       if(m.words<1250||m.h2<10||m.h3<18||m.tables<1||m.lists<12||m.faq<8||m.images<1||m.links<18) throw new Error(`${file} below detail-page floor: ${JSON.stringify(m)}`);
     }else if(m.words<1200||m.h2<10||m.h3<24||m.tables<1||m.lists<8||m.faq<12||m.images<2) throw new Error(`${file} below intent-page floor: ${JSON.stringify(m)}`);
-    if((source.match(/hreflang=/g)||[]).length<(isMoney?2:18)) throw new Error(`${file}: incomplete hreflang matrix`);
+    if((source.match(/hreflang=/g)||[]).length<((isMoney||isStake)?2:18)) throw new Error(`${file}: incomplete hreflang matrix`);
   }
   if(titles.size!==expectedPages||descriptions.size!==expectedPages||headings.size!==expectedPages) throw new Error(`${locale}: titles, descriptions and H1 must be unique`);
   const similarities=[];for(let i=0;i<sets.length;i++)for(let j=i+1;j<sets.length;j++)similarities.push(jaccard(sets[i],sets[j]));

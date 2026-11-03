@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const dist = path.resolve('dist');
 const origin = 'https://stakebonus.co';
-const partner = 'https://go.apswatchbracelet.com/stakebonus-co';
+const partner = 'https://get-fastpromo.com/l/6ae0bbe14e6eb0f42f0e9792?sub_id={sub_id_1}&click_id={click_id}';
 
 const pages = [
   {

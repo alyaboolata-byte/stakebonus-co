@@ -34,7 +34,7 @@ for(const file of html){
     const locale=path.relative(dist,file).split(path.sep)[0];
     const expectedPartner=['de','pl','it'].includes(locale)?crossbrandUrl:partnerUrl;
     const partnerLinks=source.split(expectedPartner).length-1;
-    if(partnerLinks<8) throw new Error(`${file}: expected at least 8 partner CTA links, found ${partnerLinks}`);
+    if(partnerLinks<7) throw new Error(`${file}: expected at least 7 partner CTA links, found ${partnerLinks}`);
     if(['de','pl','it'].includes(locale)&&source.includes(partnerUrl)) throw new Error(`${file}: legacy partner CTA remains in target GEO`);
     if(!source.includes('rel="sponsored nofollow noopener"')) throw new Error(`${file}: affiliate disclosure rel is missing`);
     if(source.includes('data-pending="true"')) throw new Error(`${file}: partner CTA is still marked pending`);

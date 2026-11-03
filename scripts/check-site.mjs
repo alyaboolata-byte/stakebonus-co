@@ -8,7 +8,7 @@ async function walk(dir){for(const entry of await fs.readdir(dir,{withFileTypes:
 await walk(dist);
 
 const html=files.filter(f=>f.endsWith('.html'));
-if(html.length!==1230) throw new Error(`Expected 1230 HTML files (1227 multilingual + 3 regional), found ${html.length}`);
+if(html.length!==1232) throw new Error(`Expected 1232 HTML files (1230 indexable + 2 utility), found ${html.length}`);
 const publicPaths=new Set(files.map(file=>'/'+path.relative(dist,file).split(path.sep).join('/')));
 const forbidden=['😀','🎰','🚀','независимый гид','обзорный портал','This page answers a distinct search intent','undefined'];
 const englishLeak=/\b(?:casino lobby|welcome offer|first crypto deposit|wagering requirement|eligible games|bonus balance|wallet address|blockchain confirmations|withdrawal fee|table games|game providers|bet limits|demo mode|secure login|account access|supported crypto|password reset|session security|mobile website|weekly bonus|monthly bonus|settlement rules|network fee|sportsbook overview|prematch markets|online slots|offer overview|how to activate|deposit sequence|common mistakes)\b/i;

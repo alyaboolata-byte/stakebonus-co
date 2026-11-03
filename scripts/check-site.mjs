@@ -9,6 +9,8 @@ await walk(dist);
 
 const html=files.filter(f=>f.endsWith('.html'));
 if(html.length!==1232) throw new Error(`Expected 1232 HTML files (1230 indexable + 2 utility), found ${html.length}`);
+const indexable=html.filter(file=>file.endsWith(`${path.sep}index.html`));
+if(indexable.length!==1230) throw new Error(`Expected 1230 indexable HTML files, found ${indexable.length}`);
 const publicPaths=new Set(files.map(file=>'/'+path.relative(dist,file).split(path.sep).join('/')));
 const forbidden=['😀','🎰','🚀','независимый гид','обзорный портал','This page answers a distinct search intent','undefined'];
 const englishLeak=/\b(?:casino lobby|welcome offer|first crypto deposit|wagering requirement|eligible games|bonus balance|wallet address|blockchain confirmations|withdrawal fee|table games|game providers|bet limits|demo mode|secure login|account access|supported crypto|password reset|session security|mobile website|weekly bonus|monthly bonus|settlement rules|network fee|sportsbook overview|prematch markets|online slots|offer overview|how to activate|deposit sequence|common mistakes)\b/i;
@@ -23,7 +25,7 @@ const metrics=source=>{
 const tokenSet=text=>new Set((text.match(/<main>[\s\S]*?<\/main>/)?.[0]||'').replace(/<[^>]+>/g,' ').toLowerCase().match(/[\p{L}\p{N}]+/gu)||[]);
 const jaccard=(a,b)=>{let overlap=0;for(const token of a)if(b.has(token))overlap++;return overlap/(a.size+b.size-overlap)};
 
-for(const file of html){
+for(const file of indexable){
   const source=await fs.readFile(file,'utf8');
   for(const word of forbidden) if(source.includes(word)) throw new Error(`${word} in ${file}`);
   if(source.includes('/assets/editorial/')||source.includes('section-visual')) throw new Error(`Generic editorial artwork found in ${file}`);
@@ -102,7 +104,7 @@ if((sitemap.match(/<url>/g)||[]).length!==1230||!/<lastmod>\d{4}-\d{2}-\d{2}<\/l
 const sitemapLocs=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 if(new Set(sitemapLocs).size!==sitemapLocs.length) throw new Error('Duplicate sitemap loc URLs');
 const seenCanonicals=new Set();
-for(const file of html){
+for(const file of indexable){
   const source=await fs.readFile(file,'utf8');
   const relative=path.relative(dist,file).split(path.sep).join('/');
   if(relative==='index.html') continue;

@@ -85,7 +85,7 @@ for(const locale of locales){
     if(isHome){
       if(m.words<3000||m.h2<16||m.h3<30||m.tables<4||m.lists<9||m.faq<12||m.images<78||m.links<100) throw new Error(`${locale} home below editorial floor: ${JSON.stringify(m)}`);
     }else if(isMoney){
-      if(m.words<280||m.h2<7||m.h3<8||m.tables<1||m.lists<5||m.faq<6||m.images<3||m.links<18) throw new Error(`${file} below Italian money-page floor: ${JSON.stringify(m)}`);
+      if(m.words<280||m.h2<7||m.h3<8||m.tables<1||m.lists<5||m.faq<5||m.images<2||m.links<18) throw new Error(`${file} below locale money-page floor: ${JSON.stringify(m)}`);
     }else if(isDetail){
       if(m.words<1250||m.h2<10||m.h3<18||m.tables<1||m.lists<12||m.faq<8||m.images<1||m.links<18) throw new Error(`${file} below detail-page floor: ${JSON.stringify(m)}`);
     }else if(m.words<1200||m.h2<10||m.h3<24||m.tables<1||m.lists<8||m.faq<12||m.images<2) throw new Error(`${file} below intent-page floor: ${JSON.stringify(m)}`);

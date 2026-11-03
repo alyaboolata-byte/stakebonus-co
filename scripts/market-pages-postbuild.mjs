@@ -37,6 +37,18 @@ for(const page of italianMoneyPages){
   await fs.writeFile(path.join(folder,'index.html'),render(page));
 }
 
+const italianDiscovery=`<section class="section" data-money-cluster="it"><div class="section-head"><p class="eyebrow">Italia · ricerche commerciali</p><h2>Casino, pagamenti, prelievi e bonus per l’Italia</h2><p>Guide dedicate a non AAMS, senza ADM, Postepay, PayPal, prelievo veloce, verifica, bonus senza deposito e crypto.</p></div><div class="related-links">${italianMoneyPages.map(page=>`<a href="/it/${page.slug}/">${esc(page.title)}</a>`).join('')}</div></section>`;
+for(const relative of ['it/index.html','it/casino/index.html','it/payments/index.html','it/bonus/index.html','it/crypto/index.html']){
+  const file=path.join(dist,relative);
+  try{
+    let html=await fs.readFile(file,'utf8');
+    if(!html.includes('data-money-cluster="it"')){
+      html=html.replace('</main>',`${italianDiscovery}</main>`);
+      await fs.writeFile(file,html);
+    }
+  }catch{}
+}
+
 for(const locale of ['ru','pl','en','pt','uk','hi','uz','kk','tg','de','it','es','tr','az','hy','ro-md','fr']){
   const localeRoot=path.join(dist,locale);
   async function walk(dir){

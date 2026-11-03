@@ -112,7 +112,7 @@ for(const file of html){
   if(seenCanonicals.has(canonical)) throw new Error(`Duplicate canonical: ${canonical}`);
   seenCanonicals.add(canonical);
   if(!sitemapLocs.includes(expected)) throw new Error(`Canonical missing from sitemap: ${expected}`);
-  const headings=[...source.matchAll(/<h1(?:\\s[^>]*)?>([\\s\\S]*?)<\\/h1>/g)];
+  const headings=[...source.matchAll(/<h1(?:\s[^>]*)?>([\s\S]*?)<\/h1>/g)];
   if(headings.length!==1) throw new Error(`Expected one H1 in ${relative}, got ${headings.length}`);
   const robots=source.match(/<meta name="robots" content="([^"]+)"/)?.[1]||'';
   if(/noindex/i.test(robots)) throw new Error(`Sitemap URL unexpectedly noindex: ${relative}`);

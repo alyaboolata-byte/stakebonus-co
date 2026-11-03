@@ -37,13 +37,20 @@ for(const page of italianMoneyPages){
   await fs.writeFile(path.join(folder,'index.html'),render(page));
 }
 
-const italianDiscovery=`<section class="section" data-money-cluster="it"><div class="section-head"><p class="eyebrow">Italia · ricerche commerciali</p><h2>Casino, pagamenti, prelievi e bonus per l’Italia</h2><p>Guide dedicate a non AAMS, senza ADM, Postepay, PayPal, prelievo veloce, verifica, bonus senza deposito e crypto.</p></div><div class="related-links">${italianMoneyPages.map(page=>`<a href="/it/${page.slug}/">${esc(page.title)}</a>`).join('')}</div></section>`;
-for(const relative of ['it/index.html','it/casino/index.html','it/payments/index.html','it/bonus/index.html','it/crypto/index.html']){
+const italianHubs=[
+  ['it/index.html','Panoramica Italia','Ricerche commerciali per casino, pagamenti e prelievi','Parti dall’intento preciso: licenza non AAMS o senza ADM, metodo di cassa, velocità del prelievo, documenti, bonus gratuito oppure uso delle criptovalute.'],
+  ['it/casino/index.html','Scelta del casino','Confronti per casino non AAMS e senza ADM','Le pagine dedicate separano operatore, licenza, registrazione e verifica. In questo modo il confronto non si ferma al catalogo dei giochi o a una percentuale promozionale.'],
+  ['it/payments/index.html','Cassa italiana','Postepay, PayPal e tempi di prelievo','Controlla disponibilità in entrata e in uscita, titolare, limiti, commissioni e stato della transazione prima di scegliere un metodo di pagamento.'],
+  ['it/bonus/index.html','Promozioni','Bonus senza deposito e saldo prelevabile','Attivazione, rollover, giochi validi, puntata massima, scadenza, limite di vincita e verifica determinano il valore reale di una promozione.'],
+  ['it/crypto/index.html','Pagamenti digitali','Crypto casino: wallet, rete e conferme','Coin, rete, indirizzo, hash, fee e approvazione interna devono coincidere. La pagina crypto distingue il trasferimento blockchain dal credito nel conto.']
+];
+for(const [relative,kicker,heading,copy] of italianHubs){
   const file=path.join(dist,relative);
   try{
     let html=await fs.readFile(file,'utf8');
     if(!html.includes('data-money-cluster="it"')){
-      html=html.replace('</main>',`${italianDiscovery}</main>`);
+      const discovery=`<section class="section" data-money-cluster="it"><div class="section-head"><p class="eyebrow">${esc(kicker)}</p><h2>${esc(heading)}</h2><p>${esc(copy)}</p></div><div class="related-links">${italianMoneyPages.map(page=>`<a href="/it/${page.slug}/">${esc(page.title)}</a>`).join('')}</div></section>`;
+      html=html.replace('</main>',`${discovery}</main>`);
       await fs.writeFile(file,html);
     }
   }catch{}

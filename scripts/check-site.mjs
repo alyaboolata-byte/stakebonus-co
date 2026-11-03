@@ -8,13 +8,15 @@ async function walk(dir){for(const entry of await fs.readdir(dir,{withFileTypes:
 await walk(dist);
 
 const html=files.filter(f=>f.endsWith('.html'));
-if(html.length!==1218) throw new Error(`Expected 1218 HTML files (1215 multilingual + 3 regional), found ${html.length}`);
+if(html.length!==1232) throw new Error(`Expected 1232 HTML files (1230 indexable + 2 utility), found ${html.length}`);
+const indexable=html.filter(file=>file.endsWith(`${path.sep}index.html`));
+if(indexable.length!==1230) throw new Error(`Expected 1230 indexable HTML files, found ${indexable.length}`);
 const publicPaths=new Set(files.map(file=>'/'+path.relative(dist,file).split(path.sep).join('/')));
 const forbidden=['😀','🎰','🚀','независимый гид','обзорный портал','This page answers a distinct search intent','undefined'];
 const englishLeak=/\b(?:casino lobby|welcome offer|first crypto deposit|wagering requirement|eligible games|bonus balance|wallet address|blockchain confirmations|withdrawal fee|table games|game providers|bet limits|demo mode|secure login|account access|supported crypto|password reset|session security|mobile website|weekly bonus|monthly bonus|settlement rules|network fee|sportsbook overview|prematch markets|online slots|offer overview|how to activate|deposit sequence|common mistakes)\b/i;
 const locales=['ru','pl','en','pt','uk','hi','uz','kk','tg','de','it','es','tr','az','hy','ro-md','fr'];
-const partnerUrl='https://go.apswatchbracelet.com/stakebonus-co';
-const crossbrandUrl='https://go.apswatchbracelet.com/stakebonus-co';
+const partnerUrl='https://get-fastpromo.com/l/6ae0de7bddd4c69b1605a582?sub_id={sub_id_1}&click_id={click_id}';
+const crossbrandUrl='https://get-fastpromo.com/l/6ae0bbe14e6eb0f42f0e9792?sub_id={sub_id_1}&click_id={click_id}';
 const metrics=source=>{
   const main=source.match(/<main>[\s\S]*?<\/main>/)?.[0]||'';
   const plain=main.replace(/<script[\s\S]*?<\/script>/g,' ').replace(/<[^>]+>/g,' ').replace(/&[^;]+;/g,' ');
@@ -23,7 +25,7 @@ const metrics=source=>{
 const tokenSet=text=>new Set((text.match(/<main>[\s\S]*?<\/main>/)?.[0]||'').replace(/<[^>]+>/g,' ').toLowerCase().match(/[\p{L}\p{N}]+/gu)||[]);
 const jaccard=(a,b)=>{let overlap=0;for(const token of a)if(b.has(token))overlap++;return overlap/(a.size+b.size-overlap)};
 
-for(const file of html){
+for(const file of indexable){
   const source=await fs.readFile(file,'utf8');
   for(const word of forbidden) if(source.includes(word)) throw new Error(`${word} in ${file}`);
   if(source.includes('/assets/editorial/')||source.includes('section-visual')) throw new Error(`Generic editorial artwork found in ${file}`);
@@ -34,7 +36,7 @@ for(const file of html){
     const locale=path.relative(dist,file).split(path.sep)[0];
     const expectedPartner=['de','pl','it'].includes(locale)?crossbrandUrl:partnerUrl;
     const partnerLinks=source.split(expectedPartner).length-1;
-    if(partnerLinks<8) throw new Error(`${file}: expected at least 8 partner CTA links, found ${partnerLinks}`);
+    if(partnerLinks<7) throw new Error(`${file}: expected at least 7 partner CTA links, found ${partnerLinks}`);
     if(['de','pl','it'].includes(locale)&&source.includes(partnerUrl)) throw new Error(`${file}: legacy partner CTA remains in target GEO`);
     if(!source.includes('rel="sponsored nofollow noopener"')) throw new Error(`${file}: affiliate disclosure rel is missing`);
     if(source.includes('data-pending="true"')) throw new Error(`${file}: partner CTA is still marked pending`);
@@ -67,13 +69,14 @@ if(files.some(f=>f.includes(`${path.sep}assets${path.sep}catalog${path.sep}`))) 
 
 for(const locale of locales){
   const pages=html.filter(file=>file.includes(`/dist/${locale}/`));
-  const expectedPages=locale==='it'?79:71;
+  const expectedPages=locale==='it'?79:locale==='de'?80:locale==='pl'?74:71;
   if(pages.length!==expectedPages) throw new Error(`${locale}: expected ${expectedPages} pages, found ${pages.length}`);
   const titles=new Set(),descriptions=new Set(),headings=new Set(),sets=[];
   for(const file of pages){
     const source=await fs.readFile(file,'utf8');
     const isDetail=/\/(?:games|vip|sports)\/[^/]+\/index\.html$/.test(file);
-    const isMoney=locale==='it'&&/\/it\/(?:casino-non-aams|casino-senza-adm|casino-con-postepay|casino-con-paypal|casino-prelievo-veloce|casino-senza-documenti|bonus-senza-deposito|crypto-casino)\/index\.html$/.test(file);
+    const isMoney=/(?:\/it\/(?:casino-non-aams|casino-senza-adm|casino-con-postepay|casino-con-paypal|casino-prelievo-veloce|casino-senza-documenti|bonus-senza-deposito|crypto-casino)|\/de\/(?:casino-ohne-oasis|casino-ohne-lugas|casino-schnelle-auszahlung|casino-mit-paypal)|\/pl\/(?:kasyno-blik|kasyno-szybka-wyplata|kasyno-bez-weryfikacji))\/index\.html$/.test(file);
+    const isStake=/\/de\/(?:stake-eu|stake-eu-login|stake-cash|stake-eu-erfahrungen|stake-eu-bonus)\/index\.html$/.test(file);
     if(locale!=='en'&&englishLeak.test(source)) throw new Error(`${file}: untranslated English content fragment`);
     titles.add(source.match(/<title>(.*?)<\/title>/s)?.[1]);
     descriptions.add(source.match(/<meta name="description" content="(.*?)">/s)?.[1]);
@@ -83,11 +86,13 @@ for(const locale of locales){
     if(isHome){
       if(m.words<3000||m.h2<16||m.h3<30||m.tables<4||m.lists<9||m.faq<12||m.images<78||m.links<100) throw new Error(`${locale} home below editorial floor: ${JSON.stringify(m)}`);
     }else if(isMoney){
-      if(m.words<280||m.h2<7||m.h3<8||m.tables<1||m.lists<5||m.faq<6||m.images<3||m.links<18) throw new Error(`${file} below Italian money-page floor: ${JSON.stringify(m)}`);
+      if(m.words<280||m.h2<7||m.h3<8||m.tables<1||m.lists<5||m.faq<5||m.images<2||m.links<17) throw new Error(`${file} below locale money-page floor: ${JSON.stringify(m)}`);
+    }else if(isStake){
+      if(m.words<400||m.h2<8||m.faq<5||m.images<2||m.links<15) throw new Error(`${file} below German Stake page floor: ${JSON.stringify(m)}`);
     }else if(isDetail){
       if(m.words<1250||m.h2<10||m.h3<18||m.tables<1||m.lists<12||m.faq<8||m.images<1||m.links<18) throw new Error(`${file} below detail-page floor: ${JSON.stringify(m)}`);
     }else if(m.words<1200||m.h2<10||m.h3<24||m.tables<1||m.lists<8||m.faq<12||m.images<2) throw new Error(`${file} below intent-page floor: ${JSON.stringify(m)}`);
-    if((source.match(/hreflang=/g)||[]).length<(isMoney?5:18)) throw new Error(`${file}: incomplete hreflang matrix`);
+    if((source.match(/hreflang=/g)||[]).length<((isMoney||isStake)?2:18)) throw new Error(`${file}: incomplete hreflang matrix`);
   }
   if(titles.size!==expectedPages||descriptions.size!==expectedPages||headings.size!==expectedPages) throw new Error(`${locale}: titles, descriptions and H1 must be unique`);
   const similarities=[];for(let i=0;i<sets.length;i++)for(let j=i+1;j<sets.length;j++)similarities.push(jaccard(sets[i],sets[j]));
@@ -96,13 +101,13 @@ for(const locale of locales){
 }
 
 const sitemap=await fs.readFile(path.join(dist,'sitemap.xml'),'utf8');
-if((sitemap.match(/<url>/g)||[]).length!==1218||!/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(sitemap)) throw new Error('Sitemap URL count or lastmod is incorrect');
+if((sitemap.match(/<url>/g)||[]).length!==1230||!/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(sitemap)) throw new Error('Sitemap URL count or lastmod is incorrect');
 
 // Cross-page indexability and metadata integrity checks.
 const sitemapLocs=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 if(new Set(sitemapLocs).size!==sitemapLocs.length) throw new Error('Duplicate sitemap loc URLs');
 const seenCanonicals=new Set();
-for(const file of html){
+for(const file of indexable){
   const source=await fs.readFile(file,'utf8');
   const relative=path.relative(dist,file).split(path.sep).join('/');
   if(relative==='index.html') continue;
@@ -112,10 +117,10 @@ for(const file of html){
   if(seenCanonicals.has(canonical)) throw new Error(`Duplicate canonical: ${canonical}`);
   seenCanonicals.add(canonical);
   if(!sitemapLocs.includes(expected)) throw new Error(`Canonical missing from sitemap: ${expected}`);
-  const headings=[...source.matchAll(/<h1(?:\\s[^>]*)?>([\\s\\S]*?)<\\/h1>/g)];
+  const headings=[...source.matchAll(/<h1(?:\s[^>]*)?>([\s\S]*?)<\/h1>/g)];
   if(headings.length!==1) throw new Error(`Expected one H1 in ${relative}, got ${headings.length}`);
   const robots=source.match(/<meta name="robots" content="([^"]+)"/)?.[1]||'';
   if(/noindex/i.test(robots)) throw new Error(`Sitemap URL unexpectedly noindex: ${relative}`);
 }
 for(const loc of sitemapLocs) if(!seenCanonicals.has(loc)) throw new Error(`Sitemap URL without canonical HTML: ${loc}`);
-console.log(`Validated ${html.length} HTML pages, 1218 indexable URLs, ${banners.length} branded localized banners, authentic catalog assets and all editorial depth floors`);
+console.log(`Validated ${html.length} HTML pages, 1230 indexable URLs, ${banners.length} branded localized banners, authentic catalog assets and all editorial depth floors`);

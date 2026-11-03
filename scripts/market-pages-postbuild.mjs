@@ -5,9 +5,9 @@ import {italianMoneyPages} from '../src/market-pages.mjs';
 const root=path.resolve(import.meta.dirname,'..');
 const dist=path.join(root,'dist');
 const origin='https://stakebonus.co';
-const oldLinks=['https://go.apswatchbracelet.com/stakebonus-co','https://go.apswatchbracelet.com/stakebonus-co','https://go.apswatchbracelet.com/stakebonus-co'];
-const europe='https://go.apswatchbracelet.com/stakebonus-co';
-const crossbrand='https://go.apswatchbracelet.com/stakebonus-co';
+const oldLinks=['https://go.apswatchbracelet.com/stakebonus-co','https://get-fastpromo.com/l/6ae0de7bddd4c69b1605a582?sub_id={sub_id_1}&click_id={click_id}','https://get-fastpromo.com/l/6ae0bbe14e6eb0f42f0e9792?sub_id={sub_id_1}&click_id={click_id}'];
+const europe='https://get-fastpromo.com/l/6ae0de7bddd4c69b1605a582?sub_id={sub_id_1}&click_id={click_id}';
+const crossbrand='https://get-fastpromo.com/l/6ae0bbe14e6eb0f42f0e9792?sub_id={sub_id_1}&click_id={click_id}';
 const esc=(value='')=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const cta=(label='Registrati',className='button primary')=>`<a class="${className}" href="${crossbrand}" rel="sponsored nofollow noopener" data-partner>${esc(label)}</a>`;
 

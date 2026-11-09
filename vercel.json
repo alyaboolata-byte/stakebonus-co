@@ -18,7 +18,7 @@
     },
     {
       "source": "/en-ca/casino/games/dice/",
-      "destination": "/en-ca/games/dice/",
+      "destination": "/en-ca/",
       "permanent": true
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "source": "/en-us/casino/games/crash/",
-      "destination": "/en-us/games/crash/",
+      "destination": "/en-us/",
       "permanent": true
     },
     {

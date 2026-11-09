@@ -1,8 +1,88 @@
 {
   "framework": null,
-  "redirects": [{"source":"/","destination":"/en-ca/","permanent":true},{"source":"/index.html","destination":"/en-ca/","permanent":true}],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/en-ca/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/en-ca/",
+      "permanent": true
+    },
+    {
+      "source": "/kk/payments/bitcoin/",
+      "destination": "/kk/payments/",
+      "permanent": true
+    },
+    {
+      "source": "/en-ca/casino/games/dice/",
+      "destination": "/en-ca/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/es/casino/games/crash/",
+      "destination": "/es/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/en-au/login/",
+      "destination": "/en-au/",
+      "permanent": true
+    },
+    {
+      "source": "/uz/casino/games/crazy-time/",
+      "destination": "/uz/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/en-us/casino/games/crash/",
+      "destination": "/en-us/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/ro-md/casino/games/keno/",
+      "destination": "/ro-md/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/casino/games/keno/",
+      "destination": "/uk/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/casino/games/limbo/",
+      "destination": "/uk/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/en/casino/games/blackjack/",
+      "destination": "/en/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/casino/games/blackjack/",
+      "destination": "/fr/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/hi/casino/games/blackjack/",
+      "destination": "/hi/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/en-ca/crypto/",
+      "destination": "/en-ca/",
+      "permanent": true
+    },
+    {
+      "source": "/az/payments/ethereum/",
+      "destination": "/az/payments/",
+      "permanent": true
+    }
+  ],
   "installCommand": "",
   "outputDirectory": "dist",
   "buildCommand": "npm run build && python3 .indexnow/prepare.py dist"
 }
-

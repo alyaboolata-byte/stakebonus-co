@@ -18,12 +18,12 @@
     },
     {
       "source": "/en-ca/casino/games/dice/",
-      "destination": "/en-ca/casino/",
+      "destination": "/en-ca/games/dice/",
       "permanent": true
     },
     {
       "source": "/es/casino/games/crash/",
-      "destination": "/es/casino/",
+      "destination": "/es/games/crash/",
       "permanent": true
     },
     {
@@ -33,42 +33,42 @@
     },
     {
       "source": "/uz/casino/games/crazy-time/",
-      "destination": "/uz/casino/",
+      "destination": "/uz/games/crazy-time/",
       "permanent": true
     },
     {
       "source": "/en-us/casino/games/crash/",
-      "destination": "/en-us/casino/",
+      "destination": "/en-us/games/crash/",
       "permanent": true
     },
     {
       "source": "/ro-md/casino/games/keno/",
-      "destination": "/ro-md/casino/",
+      "destination": "/ro-md/games/keno/",
       "permanent": true
     },
     {
       "source": "/uk/casino/games/keno/",
-      "destination": "/uk/casino/",
+      "destination": "/uk/games/keno/",
       "permanent": true
     },
     {
       "source": "/uk/casino/games/limbo/",
-      "destination": "/uk/casino/",
+      "destination": "/uk/games/limbo/",
       "permanent": true
     },
     {
       "source": "/en/casino/games/blackjack/",
-      "destination": "/en/casino/",
+      "destination": "/en/games/blackjack/",
       "permanent": true
     },
     {
       "source": "/fr/casino/games/blackjack/",
-      "destination": "/fr/casino/",
+      "destination": "/fr/games/blackjack/",
       "permanent": true
     },
     {
       "source": "/hi/casino/games/blackjack/",
-      "destination": "/hi/casino/",
+      "destination": "/hi/games/blackjack/",
       "permanent": true
     },
     {

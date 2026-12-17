@@ -80,6 +80,91 @@
       "source": "/az/payments/ethereum/",
       "destination": "/az/payments/",
       "permanent": true
+    },
+    {
+      "source": "/pt/games/dice/",
+      "destination": "/pt/casino/games/dice/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/crash/",
+      "destination": "/pt/casino/games/crash/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/blackjack/",
+      "destination": "/pt/casino/games/blackjack/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/mines/",
+      "destination": "/pt/casino/games/mines/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/plinko/",
+      "destination": "/pt/casino/games/plinko/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/limbo/",
+      "destination": "/pt/casino/games/limbo/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/baccarat/",
+      "destination": "/pt/live-casino/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/monopoly-live/",
+      "destination": "/pt/live-casino/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/speed-roulette/",
+      "destination": "/pt/live-casino/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/lightning-roulette/",
+      "destination": "/pt/live-casino/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/roulette/",
+      "destination": "/pt/live-casino/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/mega-wheel/",
+      "destination": "/pt/live-casino/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/gonzo-s-quest/",
+      "destination": "/pt/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/money-train/",
+      "destination": "/pt/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/mental/",
+      "destination": "/pt/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/starburst/",
+      "destination": "/pt/casino/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/games/big-bass-bonanza/",
+      "destination": "/pt/casino/",
+      "permanent": true
     }
   ],
   "installCommand": "",
